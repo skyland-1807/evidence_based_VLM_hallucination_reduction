@@ -1,0 +1,478 @@
+[
+  {
+    "item": 50,
+    "nO": 79,
+    "rel_b": [
+      {
+        "rel_id": "r0001",
+        "subject": "handbag",
+        "object": "sofa",
+        "subject_category": "handbag",
+        "object_category": "sofa",
+        "asked_predicate": "above",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "beneath",
+        "agrees_with_question": false,
+        "score": 0.8760987341403961,
+        "timestamp_sec": 7.6076,
+        "subject_bbox_xyxy": [
+          0.0,
+          0.5477023230658637,
+          0.0703007698059082,
+          0.8848422580295139
+        ],
+        "object_bbox_xyxy": [
+          0.0028885841369628907,
+          0.06713248358832466,
+          0.6479833126068115,
+          1.0
+        ],
+        "subject_ref": "d0059",
+        "object_ref": "d0073",
+        "method": "box_geometry_v1"
+      }
+    ],
+    "rel_h": [
+      {
+        "rel_id": "r0001",
+        "subject": "handbag",
+        "object": "sofa",
+        "subject_category": "handbag",
+        "object_category": "sofa",
+        "asked_predicate": "beneath",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "beneath",
+        "agrees_with_question": true,
+        "score": 1.0,
+        "timestamp_sec": 7.6076,
+        "subject_bbox_xyxy": [
+          0.0,
+          0.5477023230658637,
+          0.0703007698059082,
+          0.8848422580295139
+        ],
+        "object_bbox_xyxy": [
+          0.0028885841369628907,
+          0.06713248358832466,
+          0.6479833126068115,
+          1.0
+        ],
+        "subject_ref": "d0059",
+        "object_ref": "d0073",
+        "method": "box_geometry_v1"
+      }
+    ]
+  },
+  {
+    "item": 60,
+    "nO": 412,
+    "rel_b": [
+      {
+        "rel_id": "r0001",
+        "subject": "cat",
+        "object": "sofa",
+        "subject_category": "cat",
+        "object_category": "sofa",
+        "asked_predicate": "above",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "beneath",
+        "agrees_with_question": false,
+        "score": 1.0,
+        "timestamp_sec": 10.8108,
+        "subject_bbox_xyxy": [
+          0.8541170120239258,
+          0.5066740296103738,
+          1.0,
+          0.6553599617697976
+        ],
+        "object_bbox_xyxy": [
+          0.7224117914835612,
+          0.34822782603177155,
+          1.0,
+          0.8694809133356268
+        ],
+        "subject_ref": "d0155",
+        "object_ref": "d0061",
+        "method": "box_geometry_v1"
+      }
+    ],
+    "rel_h": [
+      {
+        "rel_id": "r0001",
+        "subject": "cat",
+        "object": "sofa",
+        "subject_category": "cat",
+        "object_category": "sofa",
+        "asked_predicate": "beneath",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "beneath",
+        "agrees_with_question": true,
+        "score": 1.0,
+        "timestamp_sec": 10.8108,
+        "subject_bbox_xyxy": [
+          0.8541170120239258,
+          0.5066740296103738,
+          1.0,
+          0.6553599617697976
+        ],
+        "object_bbox_xyxy": [
+          0.7224117914835612,
+          0.34822782603177155,
+          1.0,
+          0.8694809133356268
+        ],
+        "subject_ref": "d0155",
+        "object_ref": "d0061",
+        "method": "box_geometry_v1"
+      }
+    ]
+  },
+  {
+    "item": 62,
+    "nO": 115,
+    "rel_b": [
+      {
+        "rel_id": "r0001",
+        "subject": "child",
+        "object": "electric fan",
+        "subject_category": "child",
+        "object_category": "fan",
+        "asked_predicate": "next_to",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "away_from",
+        "agrees_with_question": false,
+        "score": 0.7145297348499298,
+        "timestamp_sec": 5.605605605605605,
+        "subject_bbox_xyxy": [
+          0.20342817306518554,
+          0.3587041219075521,
+          0.42293663024902345,
+          0.7458252800835503
+        ],
+        "object_bbox_xyxy": [
+          0.6060332298278809,
+          0.002919748094346788,
+          0.9216031074523926,
+          0.13394001854790583
+        ],
+        "subject_ref": "d0088",
+        "object_ref": "d0010",
+        "method": "box_geometry_v1"
+      }
+    ],
+    "rel_h": [
+      {
+        "rel_id": "r0001",
+        "subject": "child",
+        "object": "electric fan",
+        "subject_category": "child",
+        "object_category": "fan",
+        "asked_predicate": "away_from",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "away_from",
+        "agrees_with_question": true,
+        "score": 0.9145297348499298,
+        "timestamp_sec": 5.605605605605605,
+        "subject_bbox_xyxy": [
+          0.20342817306518554,
+          0.3587041219075521,
+          0.42293663024902345,
+          0.7458252800835503
+        ],
+        "object_bbox_xyxy": [
+          0.6060332298278809,
+          0.002919748094346788,
+          0.9216031074523926,
+          0.13394001854790583
+        ],
+        "subject_ref": "d0088",
+        "object_ref": "d0010",
+        "method": "box_geometry_v1"
+      }
+    ]
+  },
+  {
+    "item": 77,
+    "nO": 162,
+    "rel_b": [
+      {
+        "rel_id": "r0001",
+        "subject": "chair",
+        "object": "screen/monitor",
+        "subject_category": "chair",
+        "object_category": "screen monitor",
+        "asked_predicate": "next_to",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "away_from",
+        "agrees_with_question": false,
+        "score": 0.8365391463041305,
+        "timestamp_sec": 7.4741333333333335,
+        "subject_bbox_xyxy": [
+          0.2858632802963257,
+          0.2297578253140107,
+          0.6367317199707031,
+          1.0
+        ],
+        "object_bbox_xyxy": [
+          0.7645931243896484,
+          0.02275329927054558,
+          1.0,
+          0.8430288746870683
+        ],
+        "subject_ref": "d0127",
+        "object_ref": "d0068",
+        "method": "box_geometry_v1"
+      }
+    ],
+    "rel_h": [
+      {
+        "rel_id": "r0001",
+        "subject": "chair",
+        "object": "screen/monitor",
+        "subject_category": "chair",
+        "object_category": "screen monitor",
+        "asked_predicate": "away_from",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "away_from",
+        "agrees_with_question": true,
+        "score": 1.0,
+        "timestamp_sec": 7.4741333333333335,
+        "subject_bbox_xyxy": [
+          0.2858632802963257,
+          0.2297578253140107,
+          0.6367317199707031,
+          1.0
+        ],
+        "object_bbox_xyxy": [
+          0.7645931243896484,
+          0.02275329927054558,
+          1.0,
+          0.8430288746870683
+        ],
+        "subject_ref": "d0127",
+        "object_ref": "d0068",
+        "method": "box_geometry_v1"
+      }
+    ]
+  },
+  {
+    "item": 79,
+    "nO": 488,
+    "rel_b": [
+      {
+        "rel_id": "r0001",
+        "subject": "refrigerator",
+        "object": "child",
+        "subject_category": "refrigerator",
+        "object_category": "child",
+        "asked_predicate": "next_to",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "away_from",
+        "agrees_with_question": false,
+        "score": 0.8955897510051727,
+        "timestamp_sec": 21.488133333333334,
+        "subject_bbox_xyxy": [
+          0.8427175521850586,
+          0.0296322504679362,
+          0.9999746322631836,
+          0.9883398056030274
+        ],
+        "object_bbox_xyxy": [
+          0.35718250274658203,
+          0.36720336278279625,
+          0.4985321044921875,
+          0.8744080861409506
+        ],
+        "subject_ref": "d0077",
+        "object_ref": "d0508",
+        "method": "box_geometry_v1"
+      }
+    ],
+    "rel_h": [
+      {
+        "rel_id": "r0001",
+        "subject": "refrigerator",
+        "object": "child",
+        "subject_category": "refrigerator",
+        "object_category": "child",
+        "asked_predicate": "away_from",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "away_from",
+        "agrees_with_question": true,
+        "score": 1.0,
+        "timestamp_sec": 21.488133333333334,
+        "subject_bbox_xyxy": [
+          0.8427175521850586,
+          0.0296322504679362,
+          0.9999746322631836,
+          0.9883398056030274
+        ],
+        "object_bbox_xyxy": [
+          0.35718250274658203,
+          0.36720336278279625,
+          0.4985321044921875,
+          0.8744080861409506
+        ],
+        "subject_ref": "d0077",
+        "object_ref": "d0508",
+        "method": "box_geometry_v1"
+      }
+    ]
+  },
+  {
+    "item": 84,
+    "nO": 81,
+    "rel_b": [
+      {
+        "rel_id": "r0001",
+        "subject": "toy",
+        "object": "stool",
+        "subject_category": "toy",
+        "object_category": "stool",
+        "asked_predicate": "next_to",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "away_from",
+        "agrees_with_question": false,
+        "score": 0.8866196393966674,
+        "timestamp_sec": 6.4064,
+        "subject_bbox_xyxy": [
+          0.5245317459106446,
+          0.0680329402287801,
+          0.6769731521606446,
+          0.33293320337931315
+        ],
+        "object_bbox_xyxy": [
+          0.0,
+          0.3905236879984538,
+          0.2798030376434326,
+          1.0
+        ],
+        "subject_ref": "d0078",
+        "object_ref": "d0073",
+        "method": "box_geometry_v1"
+      }
+    ],
+    "rel_h": [
+      {
+        "rel_id": "r0001",
+        "subject": "toy",
+        "object": "stool",
+        "subject_category": "toy",
+        "object_category": "stool",
+        "asked_predicate": "away_from",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "away_from",
+        "agrees_with_question": true,
+        "score": 1.0,
+        "timestamp_sec": 6.4064,
+        "subject_bbox_xyxy": [
+          0.5245317459106446,
+          0.0680329402287801,
+          0.6769731521606446,
+          0.33293320337931315
+        ],
+        "object_bbox_xyxy": [
+          0.0,
+          0.3905236879984538,
+          0.2798030376434326,
+          1.0
+        ],
+        "subject_ref": "d0078",
+        "object_ref": "d0073",
+        "method": "box_geometry_v1"
+      }
+    ]
+  },
+  {
+    "item": 90,
+    "nO": 60,
+    "rel_b": [
+      {
+        "rel_id": "r0001",
+        "subject": "dog",
+        "object": "stool",
+        "subject_category": "dog",
+        "object_category": "stool",
+        "asked_predicate": "toward",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "away_from",
+        "agrees_with_question": false,
+        "score": 1.0,
+        "timestamp_sec": 4.237566666666667,
+        "subject_bbox_xyxy": [
+          0.06760892868041993,
+          0.5355382283528646,
+          0.620699119567871,
+          0.8894101460774739
+        ],
+        "object_bbox_xyxy": [
+          0.18771109580993653,
+          0.0646847407023112,
+          0.30025472640991213,
+          0.23060919443766276
+        ],
+        "subject_ref": "d0040",
+        "object_ref": "d0058",
+        "method": "box_geometry_v1"
+      }
+    ],
+    "rel_h": [
+      {
+        "rel_id": "r0001",
+        "subject": "dog",
+        "object": "stool",
+        "subject_category": "dog",
+        "object_category": "stool",
+        "asked_predicate": "away_from",
+        "interaction_verb": null,
+        "verb_need": null,
+        "relation_mode": "spatial",
+        "inferred_predicate": "away_from",
+        "agrees_with_question": true,
+        "score": 1.0,
+        "timestamp_sec": 4.237566666666667,
+        "subject_bbox_xyxy": [
+          0.06760892868041993,
+          0.5355382283528646,
+          0.620699119567871,
+          0.8894101460774739
+        ],
+        "object_bbox_xyxy": [
+          0.18771109580993653,
+          0.0646847407023112,
+          0.30025472640991213,
+          0.23060919443766276
+        ],
+        "subject_ref": "d0040",
+        "object_ref": "d0058",
+        "method": "box_geometry_v1"
+      }
+    ]
+  }
+]

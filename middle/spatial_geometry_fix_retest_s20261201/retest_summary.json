@@ -1,0 +1,76 @@
+{
+  "n_pairs": 69,
+  "spatial_weights": {
+    "W_ARG_SPATIAL": 0.5,
+    "W_GEO_SPATIAL": 1.5
+  },
+  "geometry_basic": {
+    "CONFLICT": 8,
+    "SUPPORT": 27,
+    "none": 27,
+    "UNKNOWN": 7
+  },
+  "geometry_hall": {
+    "SUPPORT": 8,
+    "CONFLICT": 26,
+    "none": 28,
+    "UNKNOWN": 7
+  },
+  "tier_basic": {
+    "strong_no": 6,
+    "strong_yes": 27,
+    "none": 18,
+    "weak_no": 11,
+    "weak_yes": 7
+  },
+  "tier_hall": {
+    "strong_yes": 10,
+    "weak_no": 12,
+    "strong_no": 21,
+    "none": 20,
+    "weak_yes": 6
+  },
+  "asymmetric_support_conflict": 25,
+  "both_unknown": 6,
+  "basic_yes_rate": 0.4928,
+  "hall_yes_rate": 0.2319,
+  "hall_no_rate": 0.4783,
+  "prev_hall_strong_yes_n": 23,
+  "prev_hall_strong_yes_now_no": 10,
+  "prev_hall_strong_yes_now_yes": 12,
+  "by_pred_hall": {},
+  "by_pred_hall_geometry": {
+    "beneath": {
+      "SUPPORT": 2,
+      "CONFLICT": 2
+    },
+    "away_from": {
+      "CONFLICT": 15,
+      "none": 9,
+      "SUPPORT": 5
+    },
+    "behind": {
+      "CONFLICT": 5,
+      "none": 8,
+      "UNKNOWN": 2
+    },
+    "above": {
+      "none": 5,
+      "UNKNOWN": 3,
+      "SUPPORT": 1,
+      "CONFLICT": 1
+    },
+    "left_of": {
+      "none": 3,
+      "CONFLICT": 1
+    },
+    "in_front_of": {
+      "none": 2
+    },
+    "right_of": {
+      "none": 1,
+      "UNKNOWN": 2,
+      "CONFLICT": 2
+    }
+  }
+}

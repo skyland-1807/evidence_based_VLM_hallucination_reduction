@@ -1,0 +1,94 @@
+{
+  "table": {
+    "baseline": {
+      "n_pairs": 200,
+      "n_questions": 400,
+      "both_correct": 121,
+      "both_correct_acc": 0.605,
+      "basic_acc": 0.775,
+      "hall_acc": 0.8,
+      "question_acc": 0.7875,
+      "n_basic_ok": 155,
+      "n_hall_ok": 160
+    },
+    "prefix": {
+      "n_questions": 400,
+      "question_acc": 0.81,
+      "n_correct_questions": 324,
+      "basic_acc": 0.745,
+      "hall_acc": 0.875,
+      "n_pairs": 200,
+      "both_correct": 134,
+      "both_correct_acc": 0.67,
+      "baseline_both_correct": 121,
+      "baseline_both_correct_acc": 0.605,
+      "question_agree_with_baseline": 0.7525,
+      "n_compared_to_baseline": 400,
+      "evidence_fixes_baseline": 54,
+      "evidence_breaks_baseline": 45,
+      "net_question_delta": 9
+    },
+    "cd": {
+      "n_questions": 400,
+      "question_acc": 0.785,
+      "n_correct_questions": 314,
+      "basic_acc": 0.82,
+      "hall_acc": 0.75,
+      "n_pairs": 200,
+      "both_correct": 119,
+      "both_correct_acc": 0.595,
+      "baseline_both_correct": 121,
+      "baseline_both_correct_acc": 0.605,
+      "question_agree_with_baseline": 0.8925,
+      "n_compared_to_baseline": 400,
+      "evidence_fixes_baseline": 21,
+      "evidence_breaks_baseline": 22,
+      "net_question_delta": -1
+    },
+    "prefix_cd": {
+      "n_questions": 400,
+      "question_acc": 0.8275,
+      "n_correct_questions": 331,
+      "basic_acc": 0.815,
+      "hall_acc": 0.84,
+      "n_pairs": 200,
+      "both_correct": 138,
+      "both_correct_acc": 0.69,
+      "baseline_both_correct": 121,
+      "baseline_both_correct_acc": 0.605,
+      "question_agree_with_baseline": 0.775,
+      "n_compared_to_baseline": 400,
+      "evidence_fixes_baseline": 53,
+      "evidence_breaks_baseline": 37,
+      "net_question_delta": 16
+    }
+  },
+  "analysis": {
+    "cd_vs_baseline": {
+      "pair_delta": -0.010000000000000009,
+      "hall_delta": -0.050000000000000044,
+      "basic_delta": 0.04499999999999993
+    },
+    "prefix_cd_vs_prefix": {
+      "pair_delta": 0.019999999999999907,
+      "hall_delta": -0.03500000000000003,
+      "basic_delta": 0.06999999999999995
+    },
+    "prefix_cd_vs_cd": {
+      "pair_delta": 0.09499999999999997,
+      "hall_delta": 0.08999999999999997,
+      "basic_delta": -0.0050000000000000044
+    },
+    "prefix_vs_baseline": {
+      "pair_delta": 0.06500000000000006,
+      "hall_delta": 0.07499999999999996,
+      "basic_delta": -0.030000000000000027
+    }
+  },
+  "sources": {
+    "baseline": "E:\\Essay\\result\\video_hallucer\\object_relation\\baseline_qwen2.5_3B_f32_p307200.json",
+    "prefix": "E:\\Essay\\result\\video_hallucer\\object_relation\\evidence_prefix_full_spatial_geo_s20261201\\results.json",
+    "cd": "E:\\Essay\\result\\video_hallucer\\object_relation\\cd_s2a_full_s20261126\\results.json",
+    "prefix_cd": "E:\\Essay\\result\\video_hallucer\\object_relation\\prefix_cd_s2a_full_s20261126\\results.json"
+  }
+}

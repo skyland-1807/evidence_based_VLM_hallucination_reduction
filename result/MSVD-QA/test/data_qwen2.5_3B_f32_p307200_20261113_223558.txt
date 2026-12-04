@@ -1,0 +1,14 @@
+MSVD-QA open-ended baseline
+split: test
+model: Qwen2.5-VL-3B-Instruct
+frames: 32
+max_pixels: 307200
+time: 2026-11-13 22:35:58
+questions: 13157
+
+Accuracy is exact match of the first predicted word against the gold word.
+Rates use the number of questions as the denominator.
+
+accuracy: 3192/13157 (0.2426)
+wrong: 9965/13157 (0.7574)
+unparsed: 0/13157 (0.0000)

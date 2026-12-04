@@ -1,0 +1,14 @@
+MSVD-QA DeepSeek semantic evaluation (Video-ChatGPT prompt)
+time: 2026-11-16 09:48:00
+baseline: E:\Essay\result\MSVD-QA\test\baseline_qwen2.5_3B_f32_p307200.json
+judge_model: deepseek-chat
+sample_size: 1000
+seed: 42
+population_size: 13157
+yes: 442
+no: 558
+semantic_accuracy: 0.4420
+semantic_accuracy_ci95: [0.4124, 0.4716]
+average_score: 2.2820
+exact_match_accuracy_on_sample: 0.2330
+estimated_full_correct_count: 5815/13157

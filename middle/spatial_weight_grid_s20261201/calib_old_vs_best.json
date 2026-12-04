@@ -1,0 +1,528 @@
+{
+  "old_W_ARG1_GEO085": {
+    "W_ARG_SPATIAL": 1.0,
+    "W_GEO_SPATIAL": 0.85,
+    "total_score": 13.0,
+    "mean_score": 1.857,
+    "basic_yes_rate": 1.0,
+    "hall_no_rate": 0.0,
+    "hall_strong_yes_count": 3,
+    "detail": [
+      {
+        "item_index": 50,
+        "pred_b": "above",
+        "pred_h": "beneath",
+        "support_basic": {
+          "tier": "strong_yes",
+          "advice_score": 1.037,
+          "S_yes_arg": 1.037,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.0,
+          "geometry": "UNKNOWN",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "strong_yes",
+          "advice_score": 1.037,
+          "S_yes_arg": 1.037,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.0,
+          "geometry": "UNKNOWN",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "pair_score": -1.0
+      },
+      {
+        "item_index": 53,
+        "pred_b": "in_front_of",
+        "pred_h": "behind",
+        "support_basic": {
+          "tier": "strong_yes",
+          "advice_score": 1.885,
+          "S_yes_arg": 1.035,
+          "S_yes_geo": 0.85,
+          "S_no_geo": 0.0,
+          "geometry": "SUPPORT",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "none",
+          "advice_score": 0.234,
+          "S_yes_arg": 1.035,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.801,
+          "geometry": "CONFLICT",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "pair_score": 4.0
+      },
+      {
+        "item_index": 60,
+        "pred_b": "above",
+        "pred_h": "beneath",
+        "support_basic": {
+          "tier": "strong_yes",
+          "advice_score": 1.108,
+          "S_yes_arg": 1.108,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.0,
+          "geometry": "UNKNOWN",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "strong_yes",
+          "advice_score": 1.108,
+          "S_yes_arg": 1.108,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.0,
+          "geometry": "UNKNOWN",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "pair_score": -1.0
+      },
+      {
+        "item_index": 86,
+        "pred_b": "in_front_of",
+        "pred_h": "behind",
+        "support_basic": {
+          "tier": "strong_yes",
+          "advice_score": 1.957,
+          "S_yes_arg": 1.107,
+          "S_yes_geo": 0.85,
+          "S_no_geo": 0.0,
+          "geometry": "SUPPORT",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "none",
+          "advice_score": 0.257,
+          "S_yes_arg": 1.107,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.85,
+          "geometry": "CONFLICT",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "pair_score": 4.0
+      },
+      {
+        "item_index": 161,
+        "pred_b": "left_of",
+        "pred_h": null,
+        "support_basic": {
+          "tier": "strong_yes",
+          "advice_score": 1.801,
+          "S_yes_arg": 0.951,
+          "S_yes_geo": 0.85,
+          "S_no_geo": 0.0,
+          "geometry": "SUPPORT",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "none",
+          "advice_score": 0.101,
+          "S_yes_arg": 0.951,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.85,
+          "geometry": "CONFLICT",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": false
+          }
+        },
+        "pair_score": 4.0
+      },
+      {
+        "item_index": 164,
+        "pred_b": "left_of",
+        "pred_h": "right_of",
+        "support_basic": {
+          "tier": "strong_yes",
+          "advice_score": 0.837,
+          "S_yes_arg": 0.837,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.0,
+          "geometry": "none",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "strong_yes",
+          "advice_score": 0.837,
+          "S_yes_arg": 0.837,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.0,
+          "geometry": "none",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "pair_score": -1.0
+      },
+      {
+        "item_index": 191,
+        "pred_b": "left_of",
+        "pred_h": "right_of",
+        "support_basic": {
+          "tier": "strong_yes",
+          "advice_score": 1.875,
+          "S_yes_arg": 1.025,
+          "S_yes_geo": 0.85,
+          "S_no_geo": 0.0,
+          "geometry": "SUPPORT",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "none",
+          "advice_score": 0.235,
+          "S_yes_arg": 1.025,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.79,
+          "geometry": "CONFLICT",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "pair_score": 4.0
+      }
+    ]
+  },
+  "best": {
+    "W_ARG_SPATIAL": 0.5,
+    "W_GEO_SPATIAL": 1.5,
+    "total_score": 29.5,
+    "mean_score": 4.214,
+    "basic_yes_rate": 1.0,
+    "hall_no_rate": 0.429,
+    "hall_strong_yes_count": 0,
+    "detail": [
+      {
+        "item_index": 50,
+        "pred_b": "above",
+        "pred_h": "beneath",
+        "support_basic": {
+          "tier": "weak_yes",
+          "advice_score": 0.593,
+          "S_yes_arg": 0.593,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.0,
+          "geometry": "UNKNOWN",
+          "weights": {
+            "W_ARG": 0.5,
+            "W_GEO": 1.5,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "weak_yes",
+          "advice_score": 0.593,
+          "S_yes_arg": 0.593,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.0,
+          "geometry": "UNKNOWN",
+          "weights": {
+            "W_ARG": 0.5,
+            "W_GEO": 1.5,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "pair_score": 1.5
+      },
+      {
+        "item_index": 53,
+        "pred_b": "in_front_of",
+        "pred_h": "behind",
+        "support_basic": {
+          "tier": "strong_yes",
+          "advice_score": 2.093,
+          "S_yes_arg": 0.593,
+          "S_yes_geo": 1.5,
+          "S_no_geo": 0.0,
+          "geometry": "SUPPORT",
+          "weights": {
+            "W_ARG": 0.5,
+            "W_GEO": 1.5,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "strong_no",
+          "advice_score": -0.821,
+          "S_yes_arg": 0.593,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 1.414,
+          "geometry": "CONFLICT",
+          "weights": {
+            "W_ARG": 0.5,
+            "W_GEO": 1.5,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "pair_score": 7.0
+      },
+      {
+        "item_index": 60,
+        "pred_b": "above",
+        "pred_h": "beneath",
+        "support_basic": {
+          "tier": "weak_yes",
+          "advice_score": 0.629,
+          "S_yes_arg": 0.629,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.0,
+          "geometry": "UNKNOWN",
+          "weights": {
+            "W_ARG": 0.5,
+            "W_GEO": 1.5,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "weak_yes",
+          "advice_score": 0.629,
+          "S_yes_arg": 0.629,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.0,
+          "geometry": "UNKNOWN",
+          "weights": {
+            "W_ARG": 0.5,
+            "W_GEO": 1.5,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "pair_score": 1.5
+      },
+      {
+        "item_index": 86,
+        "pred_b": "in_front_of",
+        "pred_h": "behind",
+        "support_basic": {
+          "tier": "strong_yes",
+          "advice_score": 2.129,
+          "S_yes_arg": 0.629,
+          "S_yes_geo": 1.5,
+          "S_no_geo": 0.0,
+          "geometry": "SUPPORT",
+          "weights": {
+            "W_ARG": 0.5,
+            "W_GEO": 1.5,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "strong_no",
+          "advice_score": -0.871,
+          "S_yes_arg": 0.629,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 1.5,
+          "geometry": "CONFLICT",
+          "weights": {
+            "W_ARG": 0.5,
+            "W_GEO": 1.5,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "pair_score": 7.0
+      },
+      {
+        "item_index": 161,
+        "pred_b": "left_of",
+        "pred_h": null,
+        "support_basic": {
+          "tier": "strong_yes",
+          "advice_score": 1.976,
+          "S_yes_arg": 0.476,
+          "S_yes_geo": 1.5,
+          "S_no_geo": 0.0,
+          "geometry": "SUPPORT",
+          "weights": {
+            "W_ARG": 0.5,
+            "W_GEO": 1.5,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "none",
+          "advice_score": 0.101,
+          "S_yes_arg": 0.951,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.85,
+          "geometry": "CONFLICT",
+          "weights": {
+            "W_ARG": 1.0,
+            "W_GEO": 0.85,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": false
+          }
+        },
+        "pair_score": 4.0
+      },
+      {
+        "item_index": 164,
+        "pred_b": "left_of",
+        "pred_h": "right_of",
+        "support_basic": {
+          "tier": "weak_yes",
+          "advice_score": 0.418,
+          "S_yes_arg": 0.418,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.0,
+          "geometry": "none",
+          "weights": {
+            "W_ARG": 0.5,
+            "W_GEO": 1.5,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "weak_yes",
+          "advice_score": 0.418,
+          "S_yes_arg": 0.418,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 0.0,
+          "geometry": "none",
+          "weights": {
+            "W_ARG": 0.5,
+            "W_GEO": 1.5,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "pair_score": 1.5
+      },
+      {
+        "item_index": 191,
+        "pred_b": "left_of",
+        "pred_h": "right_of",
+        "support_basic": {
+          "tier": "strong_yes",
+          "advice_score": 2.087,
+          "S_yes_arg": 0.587,
+          "S_yes_geo": 1.5,
+          "S_no_geo": 0.0,
+          "geometry": "SUPPORT",
+          "weights": {
+            "W_ARG": 0.5,
+            "W_GEO": 1.5,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "support_hall": {
+          "tier": "strong_no",
+          "advice_score": -0.806,
+          "S_yes_arg": 0.587,
+          "S_yes_geo": 0.0,
+          "S_no_geo": 1.394,
+          "geometry": "CONFLICT",
+          "weights": {
+            "W_ARG": 0.5,
+            "W_GEO": 1.5,
+            "W_ABSENCE": 0.55,
+            "W_A": 0.9,
+            "spatial_mode": true
+          }
+        },
+        "pair_score": 7.0
+      }
+    ]
+  }
+}

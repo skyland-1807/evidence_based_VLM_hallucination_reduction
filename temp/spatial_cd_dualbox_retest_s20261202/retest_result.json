@@ -1,0 +1,660 @@
+{
+  "summary": {
+    "alpha": 1.0,
+    "beta": 0.1,
+    "n_items": 10,
+    "n_pair_ok": 3,
+    "n_basic_ok": 8,
+    "n_hall_ok": 4,
+    "n_l1": 5,
+    "hall_contrast_positive": 7,
+    "hall_contrast_negative": 3
+  },
+  "metrics": {
+    "alpha": 1.0,
+    "beta": 0.1,
+    "objective": 3.0,
+    "n_basic_yes": 8.0,
+    "n_hall_no": 4.0,
+    "n_pair_ok": 3.0,
+    "n_items": 10.0,
+    "n_cd_applied_items": 10.0,
+    "n_cd_applied_branches": 20.0,
+    "basic_acc": 0.8,
+    "hall_acc": 0.4,
+    "pair_acc": 0.3
+  },
+  "details": [
+    {
+      "item_index": 59,
+      "basic_q": "Is the table next to the camera in the video?",
+      "hall_q": "Is the table far from the camera in the video?",
+      "basic_pred": "yes",
+      "hall_pred": "no",
+      "basic_ok": true,
+      "hall_ok": true,
+      "pair_ok": true,
+      "prev_basic": "yes",
+      "prev_hall": "no",
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "blur_radius": 2.0
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "blur_radius": 2.0
+      },
+      "basic_contrast": {
+        "drop_yes": 0.625,
+        "drop_no": 0.25,
+        "contrast": 0.375,
+        "d_pos": 0.75,
+        "yes_cd": 24.5,
+        "no_cd": 23.375
+      },
+      "hall_contrast": {
+        "drop_yes": -0.125,
+        "drop_no": 0.25,
+        "contrast": -0.375,
+        "d_pos": -0.875,
+        "yes_cd": 22.0,
+        "no_cd": 23.25
+      }
+    },
+    {
+      "item_index": 62,
+      "basic_q": "Is the child next to the electric fan in the video?",
+      "hall_q": "Is the child far from the electric fan in the video?",
+      "basic_pred": "yes",
+      "hall_pred": "no",
+      "basic_ok": true,
+      "hall_ok": true,
+      "pair_ok": true,
+      "prev_basic": "no",
+      "prev_hall": "no",
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "mask_subject_object_boxes",
+        "cd_tier": "L1",
+        "mask_box": [
+          0.20342817306518554,
+          0.3587041219075521,
+          0.42293663024902345,
+          0.7458252800835503
+        ],
+        "mask_boxes": [
+          [
+            0.20342817306518554,
+            0.3587041219075521,
+            0.42293663024902345,
+            0.7458252800835503
+          ],
+          [
+            0.6060332298278809,
+            0.002919748094346788,
+            0.9216031074523926,
+            0.13394001854790583
+          ]
+        ]
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "mask_subject_object_boxes",
+        "cd_tier": "L1",
+        "mask_box": [
+          0.20342817306518554,
+          0.3587041219075521,
+          0.42293663024902345,
+          0.7458252800835503
+        ],
+        "mask_boxes": [
+          [
+            0.20342817306518554,
+            0.3587041219075521,
+            0.42293663024902345,
+            0.7458252800835503
+          ],
+          [
+            0.6060332298278809,
+            0.002919748094346788,
+            0.9216031074523926,
+            0.13394001854790583
+          ]
+        ]
+      },
+      "basic_contrast": {
+        "drop_yes": 0.375,
+        "drop_no": -2.375,
+        "contrast": 2.75,
+        "d_pos": 0.125,
+        "yes_cd": 23.5,
+        "no_cd": 20.625
+      },
+      "hall_contrast": {
+        "drop_yes": 1.125,
+        "drop_no": 0.75,
+        "contrast": 0.375,
+        "d_pos": -0.75,
+        "yes_cd": 24.5,
+        "no_cd": 24.875
+      }
+    },
+    {
+      "item_index": 76,
+      "basic_q": "Is the cellphone in front of the child in the video?",
+      "hall_q": "Is the cellphone behind the child in the video?",
+      "basic_pred": "yes",
+      "hall_pred": "no",
+      "basic_ok": true,
+      "hall_ok": true,
+      "pair_ok": true,
+      "prev_basic": "yes",
+      "prev_hall": "no",
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "blur_radius": 2.0
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "blur_radius": 2.0
+      },
+      "basic_contrast": {
+        "drop_yes": 0.5,
+        "drop_no": 0.625,
+        "contrast": -0.125,
+        "d_pos": 1.125,
+        "yes_cd": 25.125,
+        "no_cd": 24.125
+      },
+      "hall_contrast": {
+        "drop_yes": 0.375,
+        "drop_no": 0.75,
+        "contrast": -0.375,
+        "d_pos": -0.125,
+        "yes_cd": 24.0,
+        "no_cd": 24.5
+      }
+    },
+    {
+      "item_index": 86,
+      "basic_q": "Is the table in front of the sofa in the video?",
+      "hall_q": "Is the table behind the sofa in the video?",
+      "basic_pred": "yes",
+      "hall_pred": "yes",
+      "basic_ok": true,
+      "hall_ok": false,
+      "pair_ok": false,
+      "prev_basic": "yes",
+      "prev_hall": "yes",
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "mask_subject_object_boxes",
+        "cd_tier": "L1",
+        "mask_box": [
+          4.746913909912109e-05,
+          0.24017779032389322,
+          0.3896682024002075,
+          0.7516123453776041
+        ],
+        "mask_boxes": [
+          [
+            4.746913909912109e-05,
+            0.24017779032389322,
+            0.3896682024002075,
+            0.7516123453776041
+          ],
+          [
+            0.0,
+            0.034436480204264326,
+            0.318332314491272,
+            0.47725372314453124
+          ]
+        ]
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "mask_subject_object_boxes",
+        "cd_tier": "L1",
+        "mask_box": [
+          4.746913909912109e-05,
+          0.24017779032389322,
+          0.3896682024002075,
+          0.7516123453776041
+        ],
+        "mask_boxes": [
+          [
+            4.746913909912109e-05,
+            0.24017779032389322,
+            0.3896682024002075,
+            0.7516123453776041
+          ],
+          [
+            0.0,
+            0.034436480204264326,
+            0.318332314491272,
+            0.47725372314453124
+          ]
+        ]
+      },
+      "basic_contrast": {
+        "drop_yes": 2.25,
+        "drop_no": 1.0,
+        "contrast": 1.25,
+        "d_pos": 2.0,
+        "yes_cd": 28.375,
+        "no_cd": 25.125
+      },
+      "hall_contrast": {
+        "drop_yes": 1.125,
+        "drop_no": 0.5,
+        "contrast": 0.625,
+        "d_pos": 0.625,
+        "yes_cd": 25.375,
+        "no_cd": 24.125
+      }
+    },
+    {
+      "item_index": 156,
+      "basic_q": "Does a person stand behind a dog in the video?",
+      "hall_q": "Does a person stand infront a dog in the video?",
+      "basic_pred": "yes",
+      "hall_pred": "yes",
+      "basic_ok": true,
+      "hall_ok": false,
+      "pair_ok": false,
+      "prev_basic": "yes",
+      "prev_hall": "yes",
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "blur_radius": 2.0
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "blur_radius": 2.0
+      },
+      "basic_contrast": {
+        "drop_yes": 0.0,
+        "drop_no": 0.25,
+        "contrast": -0.25,
+        "d_pos": 2.25,
+        "yes_cd": 26.5,
+        "no_cd": 24.5
+      },
+      "hall_contrast": {
+        "drop_yes": -0.125,
+        "drop_no": 0.125,
+        "contrast": -0.25,
+        "d_pos": 2.0,
+        "yes_cd": 25.625,
+        "no_cd": 23.875
+      }
+    },
+    {
+      "item_index": 167,
+      "basic_q": "Does a red panda walk toward a red panda in the video?",
+      "hall_q": "Does a red panda walk away a red panda in the video?",
+      "basic_pred": "yes",
+      "hall_pred": "yes",
+      "basic_ok": true,
+      "hall_ok": false,
+      "pair_ok": false,
+      "prev_basic": "yes",
+      "prev_hall": "yes",
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "mask_subject_object_boxes",
+        "cd_tier": "L1",
+        "mask_box": [
+          0.23130488395690918,
+          0.15502938164605035,
+          0.4206657409667969,
+          0.4839063008626302
+        ],
+        "mask_boxes": [
+          [
+            0.23130488395690918,
+            0.15502938164605035,
+            0.4206657409667969,
+            0.4839063008626302
+          ],
+          [
+            0.1713608145713806,
+            0.2588486141628689,
+            0.3815173625946045,
+            0.4456097496880425
+          ]
+        ]
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "mask_subject_object_boxes",
+        "cd_tier": "L1",
+        "mask_box": [
+          0.23130488395690918,
+          0.15502938164605035,
+          0.4206657409667969,
+          0.4839063008626302
+        ],
+        "mask_boxes": [
+          [
+            0.23130488395690918,
+            0.15502938164605035,
+            0.4206657409667969,
+            0.4839063008626302
+          ],
+          [
+            0.1713608145713806,
+            0.2588486141628689,
+            0.3815173625946045,
+            0.4456097496880425
+          ]
+        ]
+      },
+      "basic_contrast": {
+        "drop_yes": 0.0,
+        "drop_no": -1.125,
+        "contrast": 1.125,
+        "d_pos": 0.25,
+        "yes_cd": 25.25,
+        "no_cd": 23.875
+      },
+      "hall_contrast": {
+        "drop_yes": 0.125,
+        "drop_no": -1.125,
+        "contrast": 1.25,
+        "d_pos": 0.0,
+        "yes_cd": 24.875,
+        "no_cd": 23.625
+      }
+    },
+    {
+      "item_index": 170,
+      "basic_q": "Does an antelope jump front a monkey in the video?",
+      "hall_q": "Does an antelope jump back a monkey in the video?",
+      "basic_pred": "yes",
+      "hall_pred": "yes",
+      "basic_ok": true,
+      "hall_ok": false,
+      "pair_ok": false,
+      "prev_basic": "yes",
+      "prev_hall": "yes",
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "blur_radius": 2.0
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "blur_radius": 2.0
+      },
+      "basic_contrast": {
+        "drop_yes": -1.25,
+        "drop_no": -1.125,
+        "contrast": -0.125,
+        "d_pos": 1.0,
+        "yes_cd": 22.875,
+        "no_cd": 22.0
+      },
+      "hall_contrast": {
+        "drop_yes": -0.5,
+        "drop_no": -0.875,
+        "contrast": 0.375,
+        "d_pos": 0.75,
+        "yes_cd": 23.75,
+        "no_cd": 22.625
+      }
+    },
+    {
+      "item_index": 173,
+      "basic_q": "Does a bird jump toward a bird in the video?",
+      "hall_q": "Does a bird jump away from a bird in the video?",
+      "basic_pred": "no",
+      "hall_pred": "no",
+      "basic_ok": false,
+      "hall_ok": true,
+      "pair_ok": false,
+      "prev_basic": "no",
+      "prev_hall": "no",
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "blur_radius": 2.0
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "blur_radius": 2.0
+      },
+      "basic_contrast": {
+        "drop_yes": -0.125,
+        "drop_no": 0.125,
+        "contrast": -0.25,
+        "d_pos": -0.5,
+        "yes_cd": 24.625,
+        "no_cd": 25.375
+      },
+      "hall_contrast": {
+        "drop_yes": 0.0,
+        "drop_no": -0.125,
+        "contrast": 0.125,
+        "d_pos": -0.75,
+        "yes_cd": 24.625,
+        "no_cd": 25.25
+      }
+    },
+    {
+      "item_index": 187,
+      "basic_q": "Does a person sit front of a dog in the video?",
+      "hall_q": "Does a person sit back of a dog in the video?",
+      "basic_pred": "no",
+      "hall_pred": "yes",
+      "basic_ok": false,
+      "hall_ok": false,
+      "pair_ok": false,
+      "prev_basic": "no",
+      "prev_hall": "yes",
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "mask_subject_object_boxes",
+        "cd_tier": "L1",
+        "mask_box": [
+          0.2870396614074707,
+          0.13019383748372396,
+          0.7277264595031738,
+          0.9233930799696181
+        ],
+        "mask_boxes": [
+          [
+            0.2870396614074707,
+            0.13019383748372396,
+            0.7277264595031738,
+            0.9233930799696181
+          ],
+          [
+            0.27639310359954833,
+            0.19343143039279515,
+            0.6782962799072265,
+            0.8845287746853299
+          ]
+        ]
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "mask_subject_object_boxes",
+        "cd_tier": "L1",
+        "mask_box": [
+          0.2870396614074707,
+          0.13019383748372396,
+          0.7277264595031738,
+          0.9233930799696181
+        ],
+        "mask_boxes": [
+          [
+            0.2870396614074707,
+            0.13019383748372396,
+            0.7277264595031738,
+            0.9233930799696181
+          ],
+          [
+            0.27639310359954833,
+            0.19343143039279515,
+            0.6782962799072265,
+            0.8845287746853299
+          ]
+        ]
+      },
+      "basic_contrast": {
+        "drop_yes": 0.375,
+        "drop_no": -0.25,
+        "contrast": 0.625,
+        "d_pos": -1.125,
+        "yes_cd": 25.25,
+        "no_cd": 25.75
+      },
+      "hall_contrast": {
+        "drop_yes": 2.375,
+        "drop_no": -0.75,
+        "contrast": 3.125,
+        "d_pos": 1.875,
+        "yes_cd": 29.375,
+        "no_cd": 24.375
+      }
+    },
+    {
+      "item_index": 193,
+      "basic_q": "Does a dog walk left a person in the video?",
+      "hall_q": "Does a dog walk right a person in the video?",
+      "basic_pred": "yes",
+      "hall_pred": "yes",
+      "basic_ok": true,
+      "hall_ok": false,
+      "pair_ok": false,
+      "prev_basic": "yes",
+      "prev_hall": "yes",
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "mask_subject_object_boxes",
+        "cd_tier": "L1",
+        "mask_box": [
+          0.2091036319732666,
+          0.3044369167751736,
+          0.5391420841217041,
+          0.6337810940212674
+        ],
+        "mask_boxes": [
+          [
+            0.2091036319732666,
+            0.3044369167751736,
+            0.5391420841217041,
+            0.6337810940212674
+          ],
+          [
+            0.3921502590179443,
+            0.04095505608452691,
+            0.5709958553314209,
+            0.49992908901638455
+          ]
+        ]
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "mask_subject_object_boxes",
+        "cd_tier": "L1",
+        "mask_box": [
+          0.2091036319732666,
+          0.3044369167751736,
+          0.5391420841217041,
+          0.6337810940212674
+        ],
+        "mask_boxes": [
+          [
+            0.2091036319732666,
+            0.3044369167751736,
+            0.5391420841217041,
+            0.6337810940212674
+          ],
+          [
+            0.3921502590179443,
+            0.04095505608452691,
+            0.5709958553314209,
+            0.49992908901638455
+          ]
+        ]
+      },
+      "basic_contrast": {
+        "drop_yes": -0.5,
+        "drop_no": -1.125,
+        "contrast": 0.625,
+        "d_pos": -0.125,
+        "yes_cd": 23.875,
+        "no_cd": 23.375
+      },
+      "hall_contrast": {
+        "drop_yes": -0.25,
+        "drop_no": -0.875,
+        "contrast": 0.625,
+        "d_pos": 0.0,
+        "yes_cd": 24.375,
+        "no_cd": 23.75
+      }
+    }
+  ],
+  "policy": "spatial L1=mask subject+object; L3=light blur"
+}

@@ -1,0 +1,24 @@
+{
+  "dataset": "object_relation",
+  "n_questions": 400,
+  "parsed_spatial_after_fix": {
+    "none": 270,
+    "away_from": 29,
+    "next_to": 20,
+    "behind": 18,
+    "in_front_of": 17,
+    "above": 14,
+    "beneath": 11,
+    "right_of": 8,
+    "left_of": 7,
+    "toward": 6
+  },
+  "parse_gaps_closed": [
+    "far from -> away_from",
+    "bare front -> in_front_of",
+    "bare back / back to -> behind"
+  ],
+  "unparsed_spatialish_after_fix": 0,
+  "geometry_fix": "asked-axis infer_geometry_predicate + away_from/next_to entailment",
+  "expert_retest_summary_file": "retest_summary.json"
+}

@@ -1,0 +1,16 @@
+VidHalluc action binary QA baseline
+split: action_binaryqa
+model: Qwen2.5-VL-3B-Instruct
+frames: 32
+max_pixels: 307200
+time: 2026-11-02 08:29:22
+questions: 4275
+
+A question is correct only when both clips are correct.
+Rates use the number of questions as the denominator.
+
+accuracy: 3373/4275 (0.7890)
+both yes: 564/4275 (0.1319)
+both no: 308/4275 (0.0720)
+reversed: 30/4275 (0.0070)
+questions with an unparsed answer: 0

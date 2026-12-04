@@ -1,0 +1,4007 @@
+[
+    {
+        "id": "oL3BcY3CbYg_cp8t27oT_ww",
+        "video": "oL3BcY3CbYg_cp8t27oT_ww",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Brooklyn Bridge Park to New York City.",
+        "raw_answer": "Scene change: Yes, Locations: from Brooklyn Bridge Park to New York City.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the street to by the river."
+    },
+    {
+        "id": "NAypGTZJhyE_Cis2EFd9m2U",
+        "video": "NAypGTZJhyE_Cis2EFd9m2U",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Car engine compartment to Inside a car.",
+        "raw_answer": "Scene change: Yes, Locations: from Car engine compartment to Inside a car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from under a car to inside a car."
+    },
+    {
+        "id": "9kZgaZbDuqI_clip_1_5",
+        "video": "9kZgaZbDuqI_clip_1_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "0T45fkKkCCk_ABCUrbSmLuo",
+        "video": "0T45fkKkCCk_ABCUrbSmLuo",
+        "llm_scene_change": "yes",
+        "llm_locations": "from car interior to living room.",
+        "raw_answer": "Scene change: Yes, Locations: from car interior to living room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to in a living room."
+    },
+    {
+        "id": "Ztlcnd14Kn4_eFsDYomfkaQ",
+        "video": "Ztlcnd14Kn4_eFsDYomfkaQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [outdoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [outdoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a stage to in the woods."
+    },
+    {
+        "id": "5GQW_-DdCUg_pBpR17oDT8M",
+        "video": "5GQW_-DdCUg_pBpR17oDT8M",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a hallway to inside a car."
+    },
+    {
+        "id": "c87PnAWDbOA_clip_3_7",
+        "video": "c87PnAWDbOA_clip_3_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen counter] to [blue woven surface].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen counter] to [blue woven surface].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "fVxcaUv0jPE_jJBgSsVyQns",
+        "video": "fVxcaUv0jPE_jJBgSsVyQns",
+        "llm_scene_change": "yes",
+        "llm_locations": "from park to living room.",
+        "raw_answer": "Scene change: Yes, Locations: from park to living room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the outdoor lawn to in a room."
+    },
+    {
+        "id": "Be0koDmxrtQ_clip_1_3",
+        "video": "Be0koDmxrtQ_clip_1_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "liuwUS5H1qY_clip_1_2",
+        "video": "liuwUS5H1qY_clip_1_2",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "-UGmXiQ8yiY_baADET8QDUA",
+        "video": "-UGmXiQ8yiY_baADET8QDUA",
+        "llm_scene_change": "yes",
+        "llm_locations": "from bathtub to swimming pool.",
+        "raw_answer": "Scene change: Yes, Locations: from bathtub to swimming pool.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathtub to in a swimming pool."
+    },
+    {
+        "id": "baADET8QDUA_-1EXhfqLLwQ",
+        "video": "baADET8QDUA_-1EXhfqLLwQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from swimming pool to bathtub.",
+        "raw_answer": "Scene change: Yes, Locations: from swimming pool to bathtub.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a swimming pool to in the bathroom."
+    },
+    {
+        "id": "LnlYlMuX1Cc_clip_3_5",
+        "video": "LnlYlMuX1Cc_clip_3_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen counter to stove top.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen counter to stove top.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "4GGUH7ykdCg_TYFkiyNIDWU",
+        "video": "4GGUH7ykdCg_TYFkiyNIDWU",
+        "llm_scene_change": "yes",
+        "llm_locations": "from grass to water.",
+        "raw_answer": "Scene change: Yes, Locations: from grass to water.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the grass to on the water."
+    },
+    {
+        "id": "1xjsM-I-KLI_clip_2_7",
+        "video": "1xjsM-I-KLI_clip_2_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "aOVPHKqKjyQ_NAypGTZJhyE",
+        "video": "aOVPHKqKjyQ_NAypGTZJhyE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside the car to under the car.",
+        "raw_answer": "Scene change: Yes, Locations: from inside the car to under the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to under a car."
+    },
+    {
+        "id": "7Fd7DjXMeaQ_clip_2_5",
+        "video": "7Fd7DjXMeaQ_clip_2_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "okJ-HfG41YQ_X1PrlTv4_jw",
+        "video": "okJ-HfG41YQ_X1PrlTv4_jw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Outside to Inside.",
+        "raw_answer": "Scene change: Yes, Locations: from Outside to Inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the side of a road to in a room."
+    },
+    {
+        "id": "K6Uk5vNi1_Q_clip_1_8",
+        "video": "K6Uk5vNi1_Q_clip_1_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from stove to kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from stove to kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "SMbC5fOIsok_Z2rMIZs3j8M",
+        "video": "SMbC5fOIsok_Z2rMIZs3j8M",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [dark room] to [concert stage].",
+        "raw_answer": "Scene change: Yes, Locations: from [dark room] to [concert stage].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a stage to in a room."
+    },
+    {
+        "id": "-UYmhq3Rjtc_dB31Es7Z-iU",
+        "video": "-UYmhq3Rjtc_dB31Es7Z-iU",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [outside] to [bathroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [outside] to [bathroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a stage to in a bathroom."
+    },
+    {
+        "id": "YY8r5R_scho_-kkTpMU4QS8",
+        "video": "YY8r5R_scho_-kkTpMU4QS8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [outdoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [outdoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a street."
+    },
+    {
+        "id": "p1-07VdP__Q_9UYLuL1Z1YQ",
+        "video": "p1-07VdP__Q_9UYLuL1Z1YQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Park to Bathroom.",
+        "raw_answer": "Scene change: Yes, Locations: from Park to Bathroom.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a park to inside a house."
+    },
+    {
+        "id": "US3ZL2zhXgI_D1Ck6nksu8s",
+        "video": "US3ZL2zhXgI_D1Ck6nksu8s",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [street].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [street].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in the streets."
+    },
+    {
+        "id": "k7EVFW1nCNI_clip_2_3",
+        "video": "k7EVFW1nCNI_clip_2_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "Aww5-8rdUaU_Cis2EFd9m2U",
+        "video": "Aww5-8rdUaU_Cis2EFd9m2U",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside the vehicle to inside the vehicle.",
+        "raw_answer": "Scene change: Yes, Locations: from outside the vehicle to inside the vehicle.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside a car to inside a car."
+    },
+    {
+        "id": "P7u38mPg_t0_7UyMHUvallQ",
+        "video": "P7u38mPg_t0_7UyMHUvallQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bedroom] to [bathroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [bedroom] to [bathroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in a bathtub."
+    },
+    {
+        "id": "12hZKc3FZOY_d6BOwxt0jg0",
+        "video": "12hZKc3FZOY_d6BOwxt0jg0",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Car interior to Elevator.",
+        "raw_answer": "Scene change: Yes, Locations: from Car interior to Elevator.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to in an elevator."
+    },
+    {
+        "id": "EzGGJLGgSl8_clip_4_6",
+        "video": "EzGGJLGgSl8_clip_4_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "d6BOwxt0jg0_UF9tmT1Cqg8",
+        "video": "d6BOwxt0jg0_UF9tmT1Cqg8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Elevator to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Elevator to Kitchen.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in an elevator to in a room."
+    },
+    {
+        "id": "KUL6f9Q5ER4_clip_2_5",
+        "video": "KUL6f9Q5ER4_clip_2_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [kitchen].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [kitchen].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "erFcYsC6JaY_YY8r5R_scho",
+        "video": "erFcYsC6JaY_YY8r5R_scho",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [space] to [indoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [space] to [indoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in space to in a room."
+    },
+    {
+        "id": "pBpR17oDT8M_5akzQ9B7na8",
+        "video": "pBpR17oDT8M_5akzQ9B7na8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from car interior to living room.",
+        "raw_answer": "Scene change: Yes, Locations: from car interior to living room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to inside a house."
+    },
+    {
+        "id": "JQl2zaUGNSU_clip_1_3",
+        "video": "JQl2zaUGNSU_clip_1_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "G-vY8T7pSTM_clip_2_6",
+        "video": "G-vY8T7pSTM_clip_2_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen counter to Cutting board.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen counter to Cutting board.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "kIYqf7kHzFU_56oHsMiQ8QY",
+        "video": "kIYqf7kHzFU_56oHsMiQ8QY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from indoor setting to outdoor setting.",
+        "raw_answer": "Scene change: Yes, Locations: from indoor setting to outdoor setting.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to outside."
+    },
+    {
+        "id": "KCIGy7lt_Og_clip_1_3",
+        "video": "KCIGy7lt_Og_clip_1_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "1eI2-vhs0YY_2N8j_VGCrbs",
+        "video": "1eI2-vhs0YY_2N8j_VGCrbs",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the street to in a room."
+    },
+    {
+        "id": "tKWl-njXhP0_clip_3_8",
+        "video": "tKWl-njXhP0_clip_3_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "80C4GZenjZY_JVByRyvvPNk",
+        "video": "80C4GZenjZY_JVByRyvvPNk",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Underwater to Garden.",
+        "raw_answer": "Scene change: Yes, Locations: from Underwater to Garden.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the sea to in a jungle."
+    },
+    {
+        "id": "cso2AXHdCOg_2N8j_VGCrbs",
+        "video": "cso2AXHdCOg_2N8j_VGCrbs",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [outdoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [outdoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside to in a room."
+    },
+    {
+        "id": "zWHu95io9B4_clip_1_7",
+        "video": "zWHu95io9B4_clip_1_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "tcPeQKJMTOk_clip_1_4",
+        "video": "tcPeQKJMTOk_clip_1_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "Fa1c4qfBqzE_jYTg7dmsrpo",
+        "video": "Fa1c4qfBqzE_jYTg7dmsrpo",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Swimming Pool.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Swimming Pool.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in a pool."
+    },
+    {
+        "id": "fVxcaUv0jPE_phcb_32Cmbo",
+        "video": "fVxcaUv0jPE_phcb_32Cmbo",
+        "llm_scene_change": "yes",
+        "llm_locations": "from park to bedroom.",
+        "raw_answer": "Scene change: Yes, Locations: from park to bedroom.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the outdoor lawn to in a bedroom."
+    },
+    {
+        "id": "BBFNKdwEA5w_M61Lfr2fI9s",
+        "video": "BBFNKdwEA5w_M61Lfr2fI9s",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [bedroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [bedroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the bathroom to in a living room."
+    },
+    {
+        "id": "d6BOwxt0jg0_12hZKc3FZOY",
+        "video": "d6BOwxt0jg0_12hZKc3FZOY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Elevator to Outside.",
+        "raw_answer": "Scene change: Yes, Locations: from Elevator to Outside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in an elevator to inside a car."
+    },
+    {
+        "id": "zbOnhbcikz0_clip_11_6",
+        "video": "zbOnhbcikz0_clip_11_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "9-hB_1taG0o_clip_4_5",
+        "video": "9-hB_1taG0o_clip_4_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "cCAct_Q8QTw_clip_1_2",
+        "video": "cCAct_Q8QTw_clip_1_2",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "wJ4b37dPlgI_clip_1_3",
+        "video": "wJ4b37dPlgI_clip_1_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [orange table] to [white countertop].",
+        "raw_answer": "Scene change: Yes, Locations: from [orange table] to [white countertop].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "SwaMPxI4Nck_w575zJlpH5c",
+        "video": "SwaMPxI4Nck_w575zJlpH5c",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Bedroom to Bathroom.",
+        "raw_answer": "Scene change: Yes, Locations: from Bedroom to Bathroom.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a living room to in a bathroom."
+    },
+    {
+        "id": "Ek9VKTa-5gI_o9nKX542J9c",
+        "video": "Ek9VKTa-5gI_o9nKX542J9c",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside a cage to a bedroom.",
+        "raw_answer": "Scene change: Yes, Locations: from inside a cage to a bedroom.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a cage to in a bedroom."
+    },
+    {
+        "id": "SRdsaqpnfd4_clip_4_8",
+        "video": "SRdsaqpnfd4_clip_4_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "Z2rMIZs3j8M_SMbC5fOIsok",
+        "video": "Z2rMIZs3j8M_SMbC5fOIsok",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [dark room].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [dark room].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a stage."
+    },
+    {
+        "id": "BkjvDGA8_94_WkU6zXSeKH8",
+        "video": "BkjvDGA8_94_WkU6zXSeKH8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from indoors to outdoors.",
+        "raw_answer": "Scene change: Yes, Locations: from indoors to outdoors.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a field of grass."
+    },
+    {
+        "id": "6psjy93yoTA_n9hp1D7WulI",
+        "video": "6psjy93yoTA_n9hp1D7WulI",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [outdoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [outdoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a house to outside a house."
+    },
+    {
+        "id": "8Aw2iv6edkk_clip_2_9",
+        "video": "8Aw2iv6edkk_clip_2_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "yQW_wdSNINc_Cbp2CE9Zkeg",
+        "video": "yQW_wdSNINc_Cbp2CE9Zkeg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Red light room to Forest.",
+        "raw_answer": "Scene change: Yes, Locations: from Red light room to Forest.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathroom to in a forest."
+    },
+    {
+        "id": "Aww5-8rdUaU_aOVPHKqKjyQ",
+        "video": "Aww5-8rdUaU_aOVPHKqKjyQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside the truck to inside the truck.",
+        "raw_answer": "Scene change: Yes, Locations: from outside the truck to inside the truck.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside a car to inside a car."
+    },
+    {
+        "id": "zQFbu9kMk94_lQZKiYQjMro",
+        "video": "zQFbu9kMk94_lQZKiYQjMro",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Bathroom.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Bathroom.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a kitchen to in a bathroom."
+    },
+    {
+        "id": "ksSC0Fnjg00_clip_5_7",
+        "video": "ksSC0Fnjg00_clip_5_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "PQpX_4LEFKA_enxoWn8D8Ts",
+        "video": "PQpX_4LEFKA_enxoWn8D8Ts",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [sidewalk] to [bedroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [sidewalk] to [bedroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a road to in a room."
+    },
+    {
+        "id": "E0OTIGSB090_M61Lfr2fI9s",
+        "video": "E0OTIGSB090_M61Lfr2fI9s",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the grass to in a room."
+    },
+    {
+        "id": "Vyrq2i3R_Sk_clip_3_9",
+        "video": "Vyrq2i3R_Sk_clip_3_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "C1O7V0jiiNw_OJpQgSZ49tk",
+        "video": "C1O7V0jiiNw_OJpQgSZ49tk",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [outside car] to [concert].",
+        "raw_answer": "Scene change: Yes, Locations: from [outside car] to [concert].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on an outdoor road to on the stage in the hall."
+    },
+    {
+        "id": "8PFyEtZgSUs_clip_4_6",
+        "video": "8PFyEtZgSUs_clip_4_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "a33P6Woqnsk_clip_2_7",
+        "video": "a33P6Woqnsk_clip_2_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "uUqFphdLQ6g_clip_1_4",
+        "video": "uUqFphdLQ6g_clip_1_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "aLnpHdhIqWE_gCHF0oBPZv8",
+        "video": "aLnpHdhIqWE_gCHF0oBPZv8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside car to inside house.",
+        "raw_answer": "Scene change: Yes, Locations: from inside car to inside house.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to in a room."
+    },
+    {
+        "id": "I2AbLUtNSMI_clip_5_6",
+        "video": "I2AbLUtNSMI_clip_5_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "xQVmVBO8YJc_ky3NWEfOV4Y",
+        "video": "xQVmVBO8YJc_ky3NWEfOV4Y",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Garage to Street.",
+        "raw_answer": "Scene change: Yes, Locations: from Garage to Street.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a road."
+    },
+    {
+        "id": "ztwD5V4fv54_IZmHbeWdsk8",
+        "video": "ztwD5V4fv54_IZmHbeWdsk8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [outside].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [outside].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in an elevator."
+    },
+    {
+        "id": "VwBJ230pjSk_clip_3_7",
+        "video": "VwBJ230pjSk_clip_3_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Stove.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Stove.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "fhAAzi6MSXw_2Cu_AdrrMks",
+        "video": "fhAAzi6MSXw_2Cu_AdrrMks",
+        "llm_scene_change": "yes",
+        "llm_locations": "from indoors to outdoors.",
+        "raw_answer": "Scene change: Yes, Locations: from indoors to outdoors.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to outside."
+    },
+    {
+        "id": "KOVw582M79I_F0iagDD7iQI",
+        "video": "KOVw582M79I_F0iagDD7iQI",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside bus to outside pool.",
+        "raw_answer": "Scene change: Yes, Locations: from inside bus to outside pool.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to near a pool."
+    },
+    {
+        "id": "qDXFW2kemrE_5GQW_-DdCUg",
+        "video": "qDXFW2kemrE_5GQW_-DdCUg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Outside.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Outside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in a hallway."
+    },
+    {
+        "id": "o9nKX542J9c_Ek9VKTa-5gI",
+        "video": "o9nKX542J9c_Ek9VKTa-5gI",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Bedroom to Bird Cage.",
+        "raw_answer": "Scene change: Yes, Locations: from Bedroom to Bird Cage.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bedroom to in a cage."
+    },
+    {
+        "id": "TvQjlIaAssw_clip_4_5",
+        "video": "TvQjlIaAssw_clip_4_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "2N8j_VGCrbs_cso2AXHdCOg",
+        "video": "2N8j_VGCrbs_cso2AXHdCOg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [outdoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [outdoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to outside."
+    },
+    {
+        "id": "qM87YLq8G8U_s1eMgmzCMDM",
+        "video": "qM87YLq8G8U_s1eMgmzCMDM",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [dark room].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [dark room].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a stage."
+    },
+    {
+        "id": "ynrj3K7SF4E_V23UiMHeJF4",
+        "video": "ynrj3K7SF4E_V23UiMHeJF4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from gym to room.",
+        "raw_answer": "Scene change: Yes, Locations: from gym to room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from at the gym to in a room."
+    },
+    {
+        "id": "6D6wLmnNpY8_TYFkiyNIDWU",
+        "video": "6D6wLmnNpY8_TYFkiyNIDWU",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [grass] to [water].",
+        "raw_answer": "Scene change: Yes, Locations: from [grass] to [water].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the grass to on the water."
+    },
+    {
+        "id": "sq7BX3A3QXQ_LTMCyU1OSi4",
+        "video": "sq7BX3A3QXQ_LTMCyU1OSi4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Garage to Car Interior.",
+        "raw_answer": "Scene change: Yes, Locations: from Garage to Car Interior.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to inside a car."
+    },
+    {
+        "id": "ofaghkdG2pU_clip_3_6",
+        "video": "ofaghkdG2pU_clip_3_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [kitchen].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [kitchen].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "IZmHbeWdsk8_oZAgHL9zpGM",
+        "video": "IZmHbeWdsk8_oZAgHL9zpGM",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in an elevator to in a bathroom."
+    },
+    {
+        "id": "0he6VV5Y9Bg_NOZsDTFLm7M",
+        "video": "0he6VV5Y9Bg_NOZsDTFLm7M",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Car exterior to Car interior.",
+        "raw_answer": "Scene change: Yes, Locations: from Car exterior to Car interior.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside a car to inside a car."
+    },
+    {
+        "id": "zMrDtnzoSiw_clip_11_4",
+        "video": "zMrDtnzoSiw_clip_11_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "5akzQ9B7na8_pBpR17oDT8M",
+        "video": "5akzQ9B7na8_pBpR17oDT8M",
+        "llm_scene_change": "yes",
+        "llm_locations": "from living room to car interior.",
+        "raw_answer": "Scene change: Yes, Locations: from living room to car interior.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a house to inside a car."
+    },
+    {
+        "id": "elenxCpnd3M_1eI2-vhs0YY",
+        "video": "elenxCpnd3M_1eI2-vhs0YY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside the house to outside the house.",
+        "raw_answer": "Scene change: Yes, Locations: from inside the house to outside the house.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in the street."
+    },
+    {
+        "id": "qxSUbk742Ag_clip_4_6",
+        "video": "qxSUbk742Ag_clip_4_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "2N8j_VGCrbs_1eI2-vhs0YY",
+        "video": "2N8j_VGCrbs_1eI2-vhs0YY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from indoors to outdoors.",
+        "raw_answer": "Scene change: Yes, Locations: from indoors to outdoors.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in the street."
+    },
+    {
+        "id": "UHmKlQ2OkTM_clip_10_4",
+        "video": "UHmKlQ2OkTM_clip_10_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "VqhadF_q2Tw_5E_8bEnP43Y",
+        "video": "VqhadF_q2Tw_5E_8bEnP43Y",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside car to outside car.",
+        "raw_answer": "Scene change: Yes, Locations: from inside car to outside car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to outside a car."
+    },
+    {
+        "id": "ux7HhOxMRE4_Cu3D2_yZsls",
+        "video": "ux7HhOxMRE4_Cu3D2_yZsls",
+        "llm_scene_change": "yes",
+        "llm_locations": "from living room to backyard.",
+        "raw_answer": "Scene change: Yes, Locations: from living room to backyard.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to outside."
+    },
+    {
+        "id": "F0iagDD7iQI_KOVw582M79I",
+        "video": "F0iagDD7iQI_KOVw582M79I",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Swimming pool to Bus interior.",
+        "raw_answer": "Scene change: Yes, Locations: from Swimming pool to Bus interior.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from near a pool to inside a car."
+    },
+    {
+        "id": "D95guPY38bc_clip_1_6",
+        "video": "D95guPY38bc_clip_1_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "cwsDQ7M5OTI_clip_3_6",
+        "video": "cwsDQ7M5OTI_clip_3_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "JNmvpzXCISY_um4-iLnrrXw",
+        "video": "JNmvpzXCISY_um4-iLnrrXw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from backyard to swimming pool.",
+        "raw_answer": "Scene change: Yes, Locations: from backyard to swimming pool.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in an outdoor courtyard to in the water."
+    },
+    {
+        "id": "Cu3D2_yZsls_ux7HhOxMRE4",
+        "video": "Cu3D2_yZsls_ux7HhOxMRE4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside to in a room."
+    },
+    {
+        "id": "-RZ01HFrafg_kjRaoBHgWXQ",
+        "video": "-RZ01HFrafg_kjRaoBHgWXQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Dark to Clear blue sky.",
+        "raw_answer": "Scene change: Yes, Locations: from Dark to Clear blue sky.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a dark street to in the sky."
+    },
+    {
+        "id": "okJ-HfG41YQ_dIMdZ0USZsI",
+        "video": "okJ-HfG41YQ_dIMdZ0USZsI",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside playground.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside playground.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the side of a road to in a park."
+    },
+    {
+        "id": "R96CUaMwGME_clip_1_3",
+        "video": "R96CUaMwGME_clip_1_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "2VzLjiTGU9g_clip_1_6",
+        "video": "2VzLjiTGU9g_clip_1_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "jgeZjmXCDiw_clip_7_9",
+        "video": "jgeZjmXCDiw_clip_7_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "nzH74JoLMPI_clip_6_9",
+        "video": "nzH74JoLMPI_clip_6_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [stove] to [stove].",
+        "raw_answer": "Scene change: Yes, Locations: from [stove] to [stove].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "hRHKxyErgZw_do1y1bkL14M",
+        "video": "hRHKxyErgZw_do1y1bkL14M",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Sky to Forest.",
+        "raw_answer": "Scene change: Yes, Locations: from Sky to Forest.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the sky to in the woods."
+    },
+    {
+        "id": "qwmcAKJ_Cew_s7XlNkUd-Kk",
+        "video": "qwmcAKJ_Cew_s7XlNkUd-Kk",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Parking lot to Classroom.",
+        "raw_answer": "Scene change: Yes, Locations: from Parking lot to Classroom.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a parking lot to in a room."
+    },
+    {
+        "id": "V23UiMHeJF4_ynrj3K7SF4E",
+        "video": "V23UiMHeJF4_ynrj3K7SF4E",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [gym].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [gym].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to at the gym."
+    },
+    {
+        "id": "esqgBv1AG1Q_clip_3_8",
+        "video": "esqgBv1AG1Q_clip_3_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "9RRHAydI_xk_clip_3_5",
+        "video": "9RRHAydI_xk_clip_3_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "8-D_LgbKshE_B3q2wHpzhoM",
+        "video": "8-D_LgbKshE_B3q2wHpzhoM",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Hallway to Bedroom.",
+        "raw_answer": "Scene change: Yes, Locations: from Hallway to Bedroom.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a hallway to in a bedroom."
+    },
+    {
+        "id": "C_6yMh3tEQk_clip_1_7",
+        "video": "C_6yMh3tEQk_clip_1_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [kitchen].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [kitchen].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "umveZyJ1h1s_clip_12_2",
+        "video": "umveZyJ1h1s_clip_12_2",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "EizSoy7Ztto_clip_6_8",
+        "video": "EizSoy7Ztto_clip_6_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "DsKNKsXCLJw_clip_4_9",
+        "video": "DsKNKsXCLJw_clip_4_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Table.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Table.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "IZmHbeWdsk8_PcyETECSXGM",
+        "video": "IZmHbeWdsk8_PcyETECSXGM",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside the gate to inside a room.",
+        "raw_answer": "Scene change: Yes, Locations: from outside the gate to inside a room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in an elevator to in a room."
+    },
+    {
+        "id": "tqwlTctyIEI_ABCUrbSmLuo",
+        "video": "tqwlTctyIEI_ABCUrbSmLuo",
+        "llm_scene_change": "yes",
+        "llm_locations": "from backyard to living room.",
+        "raw_answer": "Scene change: Yes, Locations: from backyard to living room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside to in a living room."
+    },
+    {
+        "id": "xiiu9ua4MPE_clip_2_9",
+        "video": "xiiu9ua4MPE_clip_2_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "5WXA1R5jCvs_5akzQ9B7na8",
+        "video": "5WXA1R5jCvs_5akzQ9B7na8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from bus to living room.",
+        "raw_answer": "Scene change: Yes, Locations: from bus to living room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a bus to inside a house."
+    },
+    {
+        "id": "6c7WtnF5XWg_clip_1_3",
+        "video": "6c7WtnF5XWg_clip_1_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "1BgVCXxPjIc_clip_3_4",
+        "video": "1BgVCXxPjIc_clip_3_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "-kkTpMU4QS8_qDXFW2kemrE",
+        "video": "-kkTpMU4QS8_qDXFW2kemrE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a street to in a room."
+    },
+    {
+        "id": "dlZ8WXf3e_g_IZmHbeWdsk8",
+        "video": "dlZ8WXf3e_g_IZmHbeWdsk8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Doorway.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Doorway.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in an elevator."
+    },
+    {
+        "id": "0VaYabFg-6E_clip_11_6",
+        "video": "0VaYabFg-6E_clip_11_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [kitchen].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [kitchen].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "Cis2EFd9m2U_NAypGTZJhyE",
+        "video": "Cis2EFd9m2U_NAypGTZJhyE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside the car to under the car.",
+        "raw_answer": "Scene change: Yes, Locations: from inside the car to under the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to under a car."
+    },
+    {
+        "id": "11Pn3yJifSQ_9_rQrzfoKGU",
+        "video": "11Pn3yJifSQ_9_rQrzfoKGU",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside the car to outside the car.",
+        "raw_answer": "Scene change: Yes, Locations: from inside the car to outside the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to next to a car."
+    },
+    {
+        "id": "LqCDIssigHo_clip_12_7",
+        "video": "LqCDIssigHo_clip_12_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "OJpQgSZ49tk_C1O7V0jiiNw",
+        "video": "OJpQgSZ49tk_C1O7V0jiiNw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [crowd at concert] to [car driving on road].",
+        "raw_answer": "Scene change: Yes, Locations: from [crowd at concert] to [car driving on road].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the stage in the hall to on an outdoor road."
+    },
+    {
+        "id": "_7biIt2WwFA_clip_1_3",
+        "video": "_7biIt2WwFA_clip_1_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "v-GtKLHLmsU_clip_1_4",
+        "video": "v-GtKLHLmsU_clip_1_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen counter] to [kitchen counter].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen counter] to [kitchen counter].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "q838lUfyL-E_BvQz8thsH1A",
+        "video": "q838lUfyL-E_BvQz8thsH1A",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside bus to bathroom.",
+        "raw_answer": "Scene change: Yes, Locations: from inside bus to bathroom.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a bus to in a bathroom."
+    },
+    {
+        "id": "mYuaLETWuHo_5MFIVBfcVFE",
+        "video": "mYuaLETWuHo_5MFIVBfcVFE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from basketball court to garage.",
+        "raw_answer": "Scene change: Yes, Locations: from basketball court to garage.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from indoor basketball court to outside."
+    },
+    {
+        "id": "u2AaeUx5cMw_dB31Es7Z-iU",
+        "video": "u2AaeUx5cMw_dB31Es7Z-iU",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside to in a bathroom."
+    },
+    {
+        "id": "J6j0B9hK2Sk_clip_3_8",
+        "video": "J6j0B9hK2Sk_clip_3_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "WkU6zXSeKH8_BkjvDGA8_94",
+        "video": "WkU6zXSeKH8_BkjvDGA8_94",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a field of grass to in a room."
+    },
+    {
+        "id": "-kkTpMU4QS8_VXgDXrF6wKM",
+        "video": "-kkTpMU4QS8_VXgDXrF6wKM",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside a building to inside a hospital room.",
+        "raw_answer": "Scene change: Yes, Locations: from outside a building to inside a hospital room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a street to in a hospital room."
+    },
+    {
+        "id": "HbeeisFR014_ynrj3K7SF4E",
+        "video": "HbeeisFR014_ynrj3K7SF4E",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Hallway to Gym.",
+        "raw_answer": "Scene change: Yes, Locations: from Hallway to Gym.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the hallway to at the gym."
+    },
+    {
+        "id": "CkBZ2aNBA0E_9Ijpv6e57a4",
+        "video": "CkBZ2aNBA0E_9Ijpv6e57a4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Indoor table tennis game to Skateboarding at night.",
+        "raw_answer": "Scene change: Yes, Locations: from Indoor table tennis game to Skateboarding at night.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to outside."
+    },
+    {
+        "id": "AEpS4UBE6ds_clip_3_8",
+        "video": "AEpS4UBE6ds_clip_3_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "XMX_DmycSY0_clip_2_5",
+        "video": "XMX_DmycSY0_clip_2_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "GpvxsJ4afaQ_kIYqf7kHzFU",
+        "video": "GpvxsJ4afaQ_kIYqf7kHzFU",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bed] to [floor].",
+        "raw_answer": "Scene change: Yes, Locations: from [bed] to [floor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a sofa to on the carpet."
+    },
+    {
+        "id": "L4tdvpago7s_clip_3_4",
+        "video": "L4tdvpago7s_clip_3_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "Fx4Ao1oF2kI_gvnuZxPdwPc",
+        "video": "Fx4Ao1oF2kI_gvnuZxPdwPc",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bedroom] to [bathroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [bedroom] to [bathroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to inside a car."
+    },
+    {
+        "id": "45mgcWx16mM_clip_1_4",
+        "video": "45mgcWx16mM_clip_1_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "8OKAwDv20R8_Qt1aCUq51ns",
+        "video": "8OKAwDv20R8_Qt1aCUq51ns",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [living room] to [cat show stage].",
+        "raw_answer": "Scene change: Yes, Locations: from [living room] to [cat show stage].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a stage."
+    },
+    {
+        "id": "56oHsMiQ8QY_kIYqf7kHzFU",
+        "video": "56oHsMiQ8QY_kIYqf7kHzFU",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside to in a room."
+    },
+    {
+        "id": "Cis2EFd9m2U_Aww5-8rdUaU",
+        "video": "Cis2EFd9m2U_Aww5-8rdUaU",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside the car to outside the car.",
+        "raw_answer": "Scene change: Yes, Locations: from inside the car to outside the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to outside a car."
+    },
+    {
+        "id": "B3q2wHpzhoM_8-D_LgbKshE",
+        "video": "B3q2wHpzhoM_8-D_LgbKshE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bedroom] to [elevator].",
+        "raw_answer": "Scene change: Yes, Locations: from [bedroom] to [elevator].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bedroom to in a hallway."
+    },
+    {
+        "id": "Cgyi5kaU7Qc_clip_11_7",
+        "video": "Cgyi5kaU7Qc_clip_11_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "MIexFfOsuJs_xNn2UdI-kvA",
+        "video": "MIexFfOsuJs_xNn2UdI-kvA",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bedroom] to [beach].",
+        "raw_answer": "Scene change: Yes, Locations: from [bedroom] to [beach].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bedroom to by the sea."
+    },
+    {
+        "id": "M61Lfr2fI9s_BBFNKdwEA5w",
+        "video": "M61Lfr2fI9s_BBFNKdwEA5w",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [living room] to [bathroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [living room] to [bathroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a living room to in the bathroom."
+    },
+    {
+        "id": "C67CT1mdkzI_clip_4_9",
+        "video": "C67CT1mdkzI_clip_4_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "M61Lfr2fI9s_E0OTIGSB090",
+        "video": "M61Lfr2fI9s_E0OTIGSB090",
+        "llm_scene_change": "yes",
+        "llm_locations": "from indoors to outdoors.",
+        "raw_answer": "Scene change: Yes, Locations: from indoors to outdoors.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on the grass."
+    },
+    {
+        "id": "2aFTuTVFkEw_cp8t27oT_ww",
+        "video": "2aFTuTVFkEw_cp8t27oT_ww",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Brooklyn to New York.",
+        "raw_answer": "Scene change: Yes, Locations: from Brooklyn to New York.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the street to by the river."
+    },
+    {
+        "id": "_HYoidFnb5w_clip_1_5",
+        "video": "_HYoidFnb5w_clip_1_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to wok.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to wok.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "seLgqS2A_y0_clip_11_3",
+        "video": "seLgqS2A_y0_clip_11_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "yLJMpYQg_gA_clip_2_4",
+        "video": "yLJMpYQg_gA_clip_2_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "-r1H8hBeYmw_s1eMgmzCMDM",
+        "video": "-r1H8hBeYmw_s1eMgmzCMDM",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [dark room].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [dark room].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a stage."
+    },
+    {
+        "id": "ABCUrbSmLuo_0T45fkKkCCk",
+        "video": "ABCUrbSmLuo_0T45fkKkCCk",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [living room] to [car].",
+        "raw_answer": "Scene change: Yes, Locations: from [living room] to [car].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a living room to inside a car."
+    },
+    {
+        "id": "UfWND-lc4sc_clip_4_6",
+        "video": "UfWND-lc4sc_clip_4_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to table.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to table.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "YY8r5R_scho_z6M5q5DhPQk",
+        "video": "YY8r5R_scho_z6M5q5DhPQk",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [outdoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [outdoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to outside."
+    },
+    {
+        "id": "baADET8QDUA_-UGmXiQ8yiY",
+        "video": "baADET8QDUA_-UGmXiQ8yiY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from swimming pool to bathtub.",
+        "raw_answer": "Scene change: Yes, Locations: from swimming pool to bathtub.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a swimming pool to in a bathtub."
+    },
+    {
+        "id": "Tfd2Fhr1HrQ_qwmcAKJ_Cew",
+        "video": "Tfd2Fhr1HrQ_qwmcAKJ_Cew",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside car to outside parking lot.",
+        "raw_answer": "Scene change: Yes, Locations: from inside car to outside parking lot.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to in a parking lot."
+    },
+    {
+        "id": "mOl9Z3ophZA_y9na4SXQfFE",
+        "video": "mOl9Z3ophZA_y9na4SXQfFE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Outdoor to Indoor.",
+        "raw_answer": "Scene change: Yes, Locations: from Outdoor to Indoor.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside to in a room."
+    },
+    {
+        "id": "B3SkK0wuOhY_y4rNFGnJKHc",
+        "video": "B3SkK0wuOhY_y4rNFGnJKHc",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside the car to inside the car.",
+        "raw_answer": "Scene change: Yes, Locations: from outside the car to inside the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside a car to inside a car."
+    },
+    {
+        "id": "PcyETECSXGM_IZmHbeWdsk8",
+        "video": "PcyETECSXGM_IZmHbeWdsk8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Doorway.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Doorway.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in an elevator."
+    },
+    {
+        "id": "y4rNFGnJKHc_9_rQrzfoKGU",
+        "video": "y4rNFGnJKHc_9_rQrzfoKGU",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside the car to outside the car.",
+        "raw_answer": "Scene change: Yes, Locations: from inside the car to outside the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to outside a car."
+    },
+    {
+        "id": "AC4ITIdiccw_zj2G-KVw4N4",
+        "video": "AC4ITIdiccw_zj2G-KVw4N4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from indoor setting to outdoor setting.",
+        "raw_answer": "Scene change: Yes, Locations: from indoor setting to outdoor setting.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a stage to on a road."
+    },
+    {
+        "id": "gCHF0oBPZv8_aLnpHdhIqWE",
+        "video": "gCHF0oBPZv8_aLnpHdhIqWE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [car].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [car].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to inside a car."
+    },
+    {
+        "id": "kjRaoBHgWXQ_-RZ01HFrafg",
+        "video": "kjRaoBHgWXQ_-RZ01HFrafg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Sky to Dark.",
+        "raw_answer": "Scene change: Yes, Locations: from Sky to Dark.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the sky to in a street."
+    },
+    {
+        "id": "M8E0XaX0tR0_clip_1_7",
+        "video": "M8E0XaX0tR0_clip_1_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "2Cu_AdrrMks_fhAAzi6MSXw",
+        "video": "2Cu_AdrrMks_fhAAzi6MSXw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from backyard to room.",
+        "raw_answer": "Scene change: Yes, Locations: from backyard to room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside to in a room."
+    },
+    {
+        "id": "OJpQgSZ49tk_AiGGDpbgp6I",
+        "video": "OJpQgSZ49tk_AiGGDpbgp6I",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [crowd at concert] to [man playing guitar].",
+        "raw_answer": "Scene change: Yes, Locations: from [crowd at concert] to [man playing guitar].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the stage to in a room."
+    },
+    {
+        "id": "BYoZz07Y_CY_clip_11_6",
+        "video": "BYoZz07Y_CY_clip_11_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from 'MARY'S TEST KITCHEN' to 'a brown plate'.",
+        "raw_answer": "Scene change: Yes, Locations: from 'MARY'S TEST KITCHEN' to 'a brown plate'.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "2Q-Nq6kxpfg_clip_3_9",
+        "video": "2Q-Nq6kxpfg_clip_3_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [wooden surface].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [wooden surface].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "ByNnZshszLM_yQDWqmzQ7RQ",
+        "video": "ByNnZshszLM_yQDWqmzQ7RQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [waterfall] to [river].",
+        "raw_answer": "Scene change: Yes, Locations: from [waterfall] to [river].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from next to a waterfall to next to a river."
+    },
+    {
+        "id": "7oa5-ALkGY4_5akzQ9B7na8",
+        "video": "7oa5-ALkGY4_5akzQ9B7na8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from car interior to living room.",
+        "raw_answer": "Scene change: Yes, Locations: from car interior to living room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to in a living room."
+    },
+    {
+        "id": "LTMCyU1OSi4_sq7BX3A3QXQ",
+        "video": "LTMCyU1OSi4_sq7BX3A3QXQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Garage to Inside a Car.",
+        "raw_answer": "Scene change: Yes, Locations: from Garage to Inside a Car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to in a room."
+    },
+    {
+        "id": "D1pNWjRvzFs_clip_3_6",
+        "video": "D1pNWjRvzFs_clip_3_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to frying pan.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to frying pan.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "Cu3D2_yZsls_9ZHO8OLj8Mg",
+        "video": "Cu3D2_yZsls_9ZHO8OLj8Mg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside to in a bathtub."
+    },
+    {
+        "id": "3T9vSTxmwD0_WdIsOZQHeBY",
+        "video": "3T9vSTxmwD0_WdIsOZQHeBY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [outdoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [outdoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in a yard."
+    },
+    {
+        "id": "3rb_cevHS3c_clip_2_5",
+        "video": "3rb_cevHS3c_clip_2_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Oven.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Oven.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "zia8N3EN69s_clip_10_2",
+        "video": "zia8N3EN69s_clip_10_2",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "M5TwnzHdT2Q_clip_1_6",
+        "video": "M5TwnzHdT2Q_clip_1_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [stove] to [kitchen counter].",
+        "raw_answer": "Scene change: Yes, Locations: from [stove] to [kitchen counter].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "AzhAMscTxyc_2N8j_VGCrbs",
+        "video": "AzhAMscTxyc_2N8j_VGCrbs",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [boat] to [indoor setting].",
+        "raw_answer": "Scene change: Yes, Locations: from [boat] to [indoor setting].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a river to in a room."
+    },
+    {
+        "id": "zJoy52YuVXs_clip_1_5",
+        "video": "zJoy52YuVXs_clip_1_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "GJzuTXdVQcE_clip_12_9",
+        "video": "GJzuTXdVQcE_clip_12_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "cxijjHcz70Q_clip_11_3",
+        "video": "cxijjHcz70Q_clip_11_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [stove].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [stove].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "u7xQLvrmRUg_clip_4_5",
+        "video": "u7xQLvrmRUg_clip_4_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "enxoWn8D8Ts_PQpX_4LEFKA",
+        "video": "enxoWn8D8Ts_PQpX_4LEFKA",
+        "llm_scene_change": "yes",
+        "llm_locations": "from indoors to outdoors.",
+        "raw_answer": "Scene change: Yes, Locations: from indoors to outdoors.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a road."
+    },
+    {
+        "id": "aotPPzd8T_c_clip_11_5",
+        "video": "aotPPzd8T_c_clip_11_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "eWR6fgNWfqw_clip_4_6",
+        "video": "eWR6fgNWfqw_clip_4_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "H_9oM1Y60lU_clip_3_5",
+        "video": "H_9oM1Y60lU_clip_3_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "7UyMHUvallQ_P7u38mPg_t0",
+        "video": "7UyMHUvallQ_P7u38mPg_t0",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [bedroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [bedroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathtub to in a room."
+    },
+    {
+        "id": "22qauL6BO8E_clip_3_4",
+        "video": "22qauL6BO8E_clip_3_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "aOVPHKqKjyQ_Aww5-8rdUaU",
+        "video": "aOVPHKqKjyQ_Aww5-8rdUaU",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside the car to outside the car.",
+        "raw_answer": "Scene change: Yes, Locations: from inside the car to outside the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to outside a car."
+    },
+    {
+        "id": "TOle-ziRKN4_clip_4_6",
+        "video": "TOle-ziRKN4_clip_4_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "qDXFW2kemrE_PQpX_4LEFKA",
+        "video": "qDXFW2kemrE_PQpX_4LEFKA",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Street.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Street.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a road."
+    },
+    {
+        "id": "yQDWqmzQ7RQ_ByNnZshszLM",
+        "video": "yQDWqmzQ7RQ_ByNnZshszLM",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Riverbank to Waterfall.",
+        "raw_answer": "Scene change: Yes, Locations: from Riverbank to Waterfall.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from next to a river to next to a waterfall."
+    },
+    {
+        "id": "VJh-hIt_Oc0_clip_1_5",
+        "video": "VJh-hIt_Oc0_clip_1_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Table.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Table.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "9_rQrzfoKGU_p4M4MV2IT88",
+        "video": "9_rQrzfoKGU_p4M4MV2IT88",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside the car to inside the car.",
+        "raw_answer": "Scene change: Yes, Locations: from outside the car to inside the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside a car to inside a car."
+    },
+    {
+        "id": "NOZsDTFLm7M_0he6VV5Y9Bg",
+        "video": "NOZsDTFLm7M_0he6VV5Y9Bg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside the car to outside the car.",
+        "raw_answer": "Scene change: Yes, Locations: from inside the car to outside the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to outside a car."
+    },
+    {
+        "id": "N00bYlxRgnE_QFnwnAHcttY",
+        "video": "N00bYlxRgnE_QFnwnAHcttY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from bedroom to bathroom.",
+        "raw_answer": "Scene change: Yes, Locations: from bedroom to bathroom.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bedroom to in a bathroom."
+    },
+    {
+        "id": "s1eMgmzCMDM_-r1H8hBeYmw",
+        "video": "s1eMgmzCMDM_-r1H8hBeYmw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [stage] to [bathroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [stage] to [bathroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a stage to in a room."
+    },
+    {
+        "id": "X1PrlTv4_jw_okJ-HfG41YQ",
+        "video": "X1PrlTv4_jw_okJ-HfG41YQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [outside].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [outside].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on the side of a road."
+    },
+    {
+        "id": "m20wLqgdmLY_clip_2_5",
+        "video": "m20wLqgdmLY_clip_2_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "o4gTZoW0SXI_clip_1_3",
+        "video": "o4gTZoW0SXI_clip_1_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen counter] to [stove].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen counter] to [stove].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "9_rQrzfoKGU_y4rNFGnJKHc",
+        "video": "9_rQrzfoKGU_y4rNFGnJKHc",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside the car to inside the car.",
+        "raw_answer": "Scene change: Yes, Locations: from outside the car to inside the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside a car to inside a car."
+    },
+    {
+        "id": "gvnuZxPdwPc_R7xk7Dyruq4",
+        "video": "gvnuZxPdwPc_R7xk7Dyruq4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from airplane to recording studio.",
+        "raw_answer": "Scene change: Yes, Locations: from airplane to recording studio.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to in a studio."
+    },
+    {
+        "id": "dB4SW9-y13U_clip_5_6",
+        "video": "dB4SW9-y13U_clip_5_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bowl] to [pan].",
+        "raw_answer": "Scene change: Yes, Locations: from [bowl] to [pan].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "vNMdRjAdXPU_j4cF8QaWJGo",
+        "video": "vNMdRjAdXPU_j4cF8QaWJGo",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [underwater] to [outside].",
+        "raw_answer": "Scene change: Yes, Locations: from [underwater] to [outside].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the water to on a window."
+    },
+    {
+        "id": "Q3QQ8PbHwXo_P7u38mPg_t0",
+        "video": "Q3QQ8PbHwXo_P7u38mPg_t0",
+        "llm_scene_change": "yes",
+        "llm_locations": "from bathtub to living room.",
+        "raw_answer": "Scene change: Yes, Locations: from bathtub to living room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in an bathtub to in a room."
+    },
+    {
+        "id": "a0g9OPuNcwI_clip_5_9",
+        "video": "a0g9OPuNcwI_clip_5_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Table.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Table.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "Qt1aCUq51ns_8OKAwDv20R8",
+        "video": "Qt1aCUq51ns_8OKAwDv20R8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [orange couch] to [living room].",
+        "raw_answer": "Scene change: Yes, Locations: from [orange couch] to [living room].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a stage to in a room."
+    },
+    {
+        "id": "9DyTx0hvmqE__hi0fw2p5Gs",
+        "video": "9DyTx0hvmqE__hi0fw2p5Gs",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Outside.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Outside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a house to on the grass."
+    },
+    {
+        "id": "IXaxTWwVXzo_Crv2VsMzfaE",
+        "video": "IXaxTWwVXzo_Crv2VsMzfaE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Pond.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Pond.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to outside."
+    },
+    {
+        "id": "3iUxnUL_2tg_09aRpEfUxT0",
+        "video": "3iUxnUL_2tg_09aRpEfUxT0",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside car to outside parking lot.",
+        "raw_answer": "Scene change: Yes, Locations: from inside car to outside parking lot.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to on an open square."
+    },
+    {
+        "id": "I8ckIq2-j0k_clip_11_3",
+        "video": "I8ckIq2-j0k_clip_11_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "k_PX3Pa5GdY_clip_10_12",
+        "video": "k_PX3Pa5GdY_clip_10_12",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "A68bBM_5wUY_clip_4_9",
+        "video": "A68bBM_5wUY_clip_4_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "LRjJqoeprqg_clip_1_7",
+        "video": "LRjJqoeprqg_clip_1_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "gvnuZxPdwPc_Fx4Ao1oF2kI",
+        "video": "gvnuZxPdwPc_Fx4Ao1oF2kI",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [office] to [bathroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [office] to [bathroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to in a room."
+    },
+    {
+        "id": "E-J9vzpZFn4_sBPkw3u6yNg",
+        "video": "E-J9vzpZFn4_sBPkw3u6yNg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [outside] to [indoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [outside] to [indoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the grass to in a room."
+    },
+    {
+        "id": "PQpX_4LEFKA_qDXFW2kemrE",
+        "video": "PQpX_4LEFKA_qDXFW2kemrE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a road to in a room."
+    },
+    {
+        "id": "jpQBWsR3HHs_clip_1_9",
+        "video": "jpQBWsR3HHs_clip_1_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen counter] to [stove].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen counter] to [stove].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "KF6W7hSjLYI_clip_1_2",
+        "video": "KF6W7hSjLYI_clip_1_2",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "p4M4MV2IT88_9_rQrzfoKGU",
+        "video": "p4M4MV2IT88_9_rQrzfoKGU",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside car to outside car.",
+        "raw_answer": "Scene change: Yes, Locations: from inside car to outside car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to outside a car."
+    },
+    {
+        "id": "a4CrC2VFi_w_clip_1_7",
+        "video": "a4CrC2VFi_w_clip_1_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "hT8dAeHe7Ow_c9tRbWSk7c4",
+        "video": "hT8dAeHe7Ow_c9tRbWSk7c4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [piano] to [stage].",
+        "raw_answer": "Scene change: Yes, Locations: from [piano] to [stage].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a stage."
+    },
+    {
+        "id": "-1EXhfqLLwQ_baADET8QDUA",
+        "video": "-1EXhfqLLwQ_baADET8QDUA",
+        "llm_scene_change": "yes",
+        "llm_locations": "from bathtub to swimming pool.",
+        "raw_answer": "Scene change: Yes, Locations: from bathtub to swimming pool.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathroom to in a swimming pool."
+    },
+    {
+        "id": "Sg0RKVJm-94_clip_1_7",
+        "video": "Sg0RKVJm-94_clip_1_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "B7-kMmC8Tj8_clip_5_7",
+        "video": "B7-kMmC8Tj8_clip_5_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "n9hp1D7WulI_6psjy93yoTA",
+        "video": "n9hp1D7WulI_6psjy93yoTA",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Living Room.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Living Room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside a house to inside a house."
+    },
+    {
+        "id": "IZmHbeWdsk8_xaYfs3lr1jI",
+        "video": "IZmHbeWdsk8_xaYfs3lr1jI",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Hallway to Wall.",
+        "raw_answer": "Scene change: Yes, Locations: from Hallway to Wall.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in an elevator to in a room."
+    },
+    {
+        "id": "8W82WdRBx4E_QFnwnAHcttY",
+        "video": "8W82WdRBx4E_QFnwnAHcttY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from bedroom to bathroom.",
+        "raw_answer": "Scene change: Yes, Locations: from bedroom to bathroom.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bedroom to in a bathroom."
+    },
+    {
+        "id": "HxehEvClhQI_clip_4_5",
+        "video": "HxehEvClhQI_clip_4_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "ky3NWEfOV4Y_xQVmVBO8YJc",
+        "video": "ky3NWEfOV4Y_xQVmVBO8YJc",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside the car to inside the garage.",
+        "raw_answer": "Scene change: Yes, Locations: from outside the car to inside the garage.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a road to in a room."
+    },
+    {
+        "id": "jGlA7jMqfl0_FzdZ5lPvQEw",
+        "video": "jGlA7jMqfl0_FzdZ5lPvQEw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [floor].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [floor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathroom to in a kitchen."
+    },
+    {
+        "id": "gB6Fd4D697s_clip_2_5",
+        "video": "gB6Fd4D697s_clip_2_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "cp8t27oT_ww_2aFTuTVFkEw",
+        "video": "cp8t27oT_ww_2aFTuTVFkEw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Brooklyn Bridge Park to Brooklyn Heights.",
+        "raw_answer": "Scene change: Yes, Locations: from Brooklyn Bridge Park to Brooklyn Heights.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from by the river to on the street."
+    },
+    {
+        "id": "Crv2VsMzfaE_IXaxTWwVXzo",
+        "video": "Crv2VsMzfaE_IXaxTWwVXzo",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [outside] to [indoors].",
+        "raw_answer": "Scene change: Yes, Locations: from [outside] to [indoors].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside to in a room."
+    },
+    {
+        "id": "xfiIOUS6FpQ_clip_3_6",
+        "video": "xfiIOUS6FpQ_clip_3_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [blue plate] to [stirring food].",
+        "raw_answer": "Scene change: Yes, Locations: from [blue plate] to [stirring food].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "-kkTpMU4QS8_YY8r5R_scho",
+        "video": "-kkTpMU4QS8_YY8r5R_scho",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a street to in a room."
+    },
+    {
+        "id": "v8WXRJNOt5w_56oHsMiQ8QY",
+        "video": "v8WXRJNOt5w_56oHsMiQ8QY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside a house to outside on a grassy area.",
+        "raw_answer": "Scene change: Yes, Locations: from inside a house to outside on a grassy area.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a house to in the grass."
+    },
+    {
+        "id": "EOc8Xiezg8U_clip_2_8",
+        "video": "EOc8Xiezg8U_clip_2_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Dining table.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Dining table.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "oZAgHL9zpGM_IZmHbeWdsk8",
+        "video": "oZAgHL9zpGM_IZmHbeWdsk8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Doorway.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Doorway.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathroom to in an elevator."
+    },
+    {
+        "id": "zW4yoTwjtJs_clip_6_8",
+        "video": "zW4yoTwjtJs_clip_6_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [cooking area].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [cooking area].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "q8tvmz6bD1I_nyjXFx0GSX8",
+        "video": "q8tvmz6bD1I_nyjXFx0GSX8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [outdoor area].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [outdoor area].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in a yard."
+    },
+    {
+        "id": "9Ijpv6e57a4_CkBZ2aNBA0E",
+        "video": "9Ijpv6e57a4_CkBZ2aNBA0E",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside to in a room."
+    },
+    {
+        "id": "NwiypvZAymk_clip_11_6",
+        "video": "NwiypvZAymk_clip_11_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [kitchen].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [kitchen].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "Z_RF6ppPVKM_Q91SlWV-gqk",
+        "video": "Z_RF6ppPVKM_Q91SlWV-gqk",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Garage to Indoor hallway.",
+        "raw_answer": "Scene change: Yes, Locations: from Garage to Indoor hallway.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a hallway to in a room."
+    },
+    {
+        "id": "_AZ5jo3y7V4_clip_2_5",
+        "video": "_AZ5jo3y7V4_clip_2_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "5xogySLxeWQ_clip_2_9",
+        "video": "5xogySLxeWQ_clip_2_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "sBPkw3u6yNg_E-J9vzpZFn4",
+        "video": "sBPkw3u6yNg_E-J9vzpZFn4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Laboratory to Field.",
+        "raw_answer": "Scene change: Yes, Locations: from Laboratory to Field.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on the grass."
+    },
+    {
+        "id": "MZj3qmpbXo8_clip_5_8",
+        "video": "MZj3qmpbXo8_clip_5_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "UF9tmT1Cqg8_d6BOwxt0jg0",
+        "video": "UF9tmT1Cqg8_d6BOwxt0jg0",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Elevator.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Elevator.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in an elevator."
+    },
+    {
+        "id": "hRHKxyErgZw_pNrjoDwCnik",
+        "video": "hRHKxyErgZw_pNrjoDwCnik",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Sky to Garden.",
+        "raw_answer": "Scene change: Yes, Locations: from Sky to Garden.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the sky to in the grass."
+    },
+    {
+        "id": "fSY-uG_uayI_clip_1_6",
+        "video": "fSY-uG_uayI_clip_1_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "0xYOUNfzIn8_clip_14_5",
+        "video": "0xYOUNfzIn8_clip_14_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "VXgDXrF6wKM_-kkTpMU4QS8",
+        "video": "VXgDXrF6wKM_-kkTpMU4QS8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [hospital room] to [street].",
+        "raw_answer": "Scene change: Yes, Locations: from [hospital room] to [street].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a hospital room to on a street."
+    },
+    {
+        "id": "UUlfKJ9M_pQ_clip_1_7",
+        "video": "UUlfKJ9M_pQ_clip_1_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "do1y1bkL14M_hRHKxyErgZw",
+        "video": "do1y1bkL14M_hRHKxyErgZw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [beehive] to [sky].",
+        "raw_answer": "Scene change: Yes, Locations: from [beehive] to [sky].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the woods to in the sky."
+    },
+    {
+        "id": "lQZKiYQjMro_zQFbu9kMk94",
+        "video": "lQZKiYQjMro_zQFbu9kMk94",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [kitchen].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [kitchen].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathroom to in a kitchen."
+    },
+    {
+        "id": "R7xk7Dyruq4_gvnuZxPdwPc",
+        "video": "R7xk7Dyruq4_gvnuZxPdwPc",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [indoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [indoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a studio to inside a car."
+    },
+    {
+        "id": "Lp7-GR1vLwA_bqehV09nnKQ",
+        "video": "Lp7-GR1vLwA_bqehV09nnKQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Living room to Backyard.",
+        "raw_answer": "Scene change: Yes, Locations: from Living room to Backyard.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bright room to on the grass."
+    },
+    {
+        "id": "qwmcAKJ_Cew_Tfd2Fhr1HrQ",
+        "video": "qwmcAKJ_Cew_Tfd2Fhr1HrQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from parking lot to inside car.",
+        "raw_answer": "Scene change: Yes, Locations: from parking lot to inside car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a parking lot to inside a car."
+    },
+    {
+        "id": "xNn2UdI-kvA_MIexFfOsuJs",
+        "video": "xNn2UdI-kvA_MIexFfOsuJs",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Beach to Bedroom.",
+        "raw_answer": "Scene change: Yes, Locations: from Beach to Bedroom.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from by the sea to in a bedroom."
+    },
+    {
+        "id": "kAD8FSnkm50_clip_4_9",
+        "video": "kAD8FSnkm50_clip_4_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "FzdZ5lPvQEw_jGlA7jMqfl0",
+        "video": "FzdZ5lPvQEw_jGlA7jMqfl0",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Bathroom.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Bathroom.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a kitchen to in a bathroom."
+    },
+    {
+        "id": "IZmHbeWdsk8_dlZ8WXf3e_g",
+        "video": "IZmHbeWdsk8_dlZ8WXf3e_g",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [outside] to [inside].",
+        "raw_answer": "Scene change: Yes, Locations: from [outside] to [inside].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in an elevator to in a room."
+    },
+    {
+        "id": "n9hp1D7WulI_szbrqFCLr1c",
+        "video": "n9hp1D7WulI_szbrqFCLr1c",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Indoor to Outdoor.",
+        "raw_answer": "Scene change: Yes, Locations: from Indoor to Outdoor.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside a house to in a river."
+    },
+    {
+        "id": "5GQW_-DdCUg_qDXFW2kemrE",
+        "video": "5GQW_-DdCUg_qDXFW2kemrE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a hallway to in a room."
+    },
+    {
+        "id": "xK8bGXuXO_Y_clip_1_2",
+        "video": "xK8bGXuXO_Y_clip_1_2",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "1r7N-G4kYG8_clip_14_7",
+        "video": "1r7N-G4kYG8_clip_14_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "5MFIVBfcVFE_mYuaLETWuHo",
+        "video": "5MFIVBfcVFE_mYuaLETWuHo",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside to indoor basketball court."
+    },
+    {
+        "id": "MgxOW8WLXh0_clip_2_6",
+        "video": "MgxOW8WLXh0_clip_2_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [kitchen].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [kitchen].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "_hi0fw2p5Gs_9DyTx0hvmqE",
+        "video": "_hi0fw2p5Gs_9DyTx0hvmqE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the grass to inside a house."
+    },
+    {
+        "id": "xPn1SPvHim8_YY8r5R_scho",
+        "video": "xPn1SPvHim8_YY8r5R_scho",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Outside to Inside.",
+        "raw_answer": "Scene change: Yes, Locations: from Outside to Inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the sky to in a room."
+    },
+    {
+        "id": "QVIrvIjknv4_clip_5_9",
+        "video": "QVIrvIjknv4_clip_5_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "jGC0VhFCk5Y_clip_2_4",
+        "video": "jGC0VhFCk5Y_clip_2_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "dIMdZ0USZsI_okJ-HfG41YQ",
+        "video": "dIMdZ0USZsI_okJ-HfG41YQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from amusement park to outside building.",
+        "raw_answer": "Scene change: Yes, Locations: from amusement park to outside building.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in an amusement park to on the side of a road."
+    },
+    {
+        "id": "9zqwA2munL0_clip_10_3",
+        "video": "9zqwA2munL0_clip_10_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "APKue3kxJmg_clip_1_3",
+        "video": "APKue3kxJmg_clip_1_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "yQzUEWyn6SM_clip_1_3",
+        "video": "yQzUEWyn6SM_clip_1_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "J5d1-encXPk_mOl9Z3ophZA",
+        "video": "J5d1-encXPk_mOl9Z3ophZA",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [living room] to [outdoor area].",
+        "raw_answer": "Scene change: Yes, Locations: from [living room] to [outdoor area].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a living room to outside."
+    },
+    {
+        "id": "oKjZW0WTbNI_clip_2_3",
+        "video": "oKjZW0WTbNI_clip_2_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [wooden cutting board] to [wooden cutting board].",
+        "raw_answer": "Scene change: Yes, Locations: from [wooden cutting board] to [wooden cutting board].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "0yT6ihPVX54_YY8r5R_scho",
+        "video": "0yT6ihPVX54_YY8r5R_scho",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [concert stage] to [air purifier].",
+        "raw_answer": "Scene change: Yes, Locations: from [concert stage] to [air purifier].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a stage to in a room."
+    },
+    {
+        "id": "sBPkw3u6yNg_SMbC5fOIsok",
+        "video": "sBPkw3u6yNg_SMbC5fOIsok",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor workspace] to [dark room].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor workspace] to [dark room].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a stage."
+    },
+    {
+        "id": "w575zJlpH5c_SwaMPxI4Nck",
+        "video": "w575zJlpH5c_SwaMPxI4Nck",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [playroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [playroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathroom to in a living room."
+    },
+    {
+        "id": "TeB5y-QmIHY_clip_1_6",
+        "video": "TeB5y-QmIHY_clip_1_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "a8oSlp9PCMg_clip_1_4",
+        "video": "a8oSlp9PCMg_clip_1_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "33OD9eIiTPI_clip_3_7",
+        "video": "33OD9eIiTPI_clip_3_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen counter] to [stovetop].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen counter] to [stovetop].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "YY8r5R_scho_xPn1SPvHim8",
+        "video": "YY8r5R_scho_xPn1SPvHim8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [outdoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [outdoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in the sky."
+    },
+    {
+        "id": "KAQ6pA9r4wk_clip_2_6",
+        "video": "KAQ6pA9r4wk_clip_2_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "QWhn9Ncvvso_clip_1_2",
+        "video": "QWhn9Ncvvso_clip_1_2",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [kitchen].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [kitchen].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "9UYLuL1Z1YQ_p1-07VdP__Q",
+        "video": "9UYLuL1Z1YQ_p1-07VdP__Q",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [park].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [park].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a house to in a park."
+    },
+    {
+        "id": "P2kW_zbZEyc_9YSvwsbk9Dw",
+        "video": "P2kW_zbZEyc_9YSvwsbk9Dw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Forest to Waterfall.",
+        "raw_answer": "Scene change: Yes, Locations: from Forest to Waterfall.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a forest to in front of the waterfall."
+    },
+    {
+        "id": "um4-iLnrrXw_JNmvpzXCISY",
+        "video": "um4-iLnrrXw_JNmvpzXCISY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from swimming pool to backyard.",
+        "raw_answer": "Scene change: Yes, Locations: from swimming pool to backyard.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the water to in an outdoor courtyard."
+    },
+    {
+        "id": "IZmHbeWdsk8_ztwD5V4fv54",
+        "video": "IZmHbeWdsk8_ztwD5V4fv54",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside the gate to inside a room.",
+        "raw_answer": "Scene change: Yes, Locations: from outside the gate to inside a room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in an elevator to in a room."
+    },
+    {
+        "id": "OT-kq11Q8fU_clip_10_7",
+        "video": "OT-kq11Q8fU_clip_10_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "5E_8bEnP43Y_FlR5CqxP9Bw",
+        "video": "5E_8bEnP43Y_FlR5CqxP9Bw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [outside car] to [inside car].",
+        "raw_answer": "Scene change: Yes, Locations: from [outside car] to [inside car].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside near a car to inside a car."
+    },
+    {
+        "id": "E0OTIGSB090_EakI8v4Ztt4",
+        "video": "E0OTIGSB090_EakI8v4Ztt4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from yard to snow.",
+        "raw_answer": "Scene change: Yes, Locations: from yard to snow.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the grass to in the snow."
+    },
+    {
+        "id": "Hq1VpGlNuTk_dOKfGfiqJns",
+        "video": "Hq1VpGlNuTk_dOKfGfiqJns",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside the house to inside the house.",
+        "raw_answer": "Scene change: Yes, Locations: from outside the house to inside the house.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a parking lot to in a room."
+    },
+    {
+        "id": "dxSSb3tv5ZM_clip_10_8",
+        "video": "dxSSb3tv5ZM_clip_10_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "s1eMgmzCMDM_qM87YLq8G8U",
+        "video": "s1eMgmzCMDM_qM87YLq8G8U",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [stage] to [bathroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [stage] to [bathroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a stage to in a room."
+    },
+    {
+        "id": "pBpR17oDT8M_5GQW_-DdCUg",
+        "video": "pBpR17oDT8M_5GQW_-DdCUg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside car to outside on bridge.",
+        "raw_answer": "Scene change: Yes, Locations: from inside car to outside on bridge.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to in a hallway."
+    },
+    {
+        "id": "5E_8bEnP43Y_VqhadF_q2Tw",
+        "video": "5E_8bEnP43Y_VqhadF_q2Tw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Car interior to Street view.",
+        "raw_answer": "Scene change: Yes, Locations: from Car interior to Street view.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside a car to inside a car."
+    },
+    {
+        "id": "56oHsMiQ8QY_v8WXRJNOt5w",
+        "video": "56oHsMiQ8QY_v8WXRJNOt5w",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the grass to in a house."
+    },
+    {
+        "id": "ucky1nWb7LY_clip_11_5",
+        "video": "ucky1nWb7LY_clip_11_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "3UvluD_TEPg_clip_3_5",
+        "video": "3UvluD_TEPg_clip_3_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "WdIsOZQHeBY_3T9vSTxmwD0",
+        "video": "WdIsOZQHeBY_3T9vSTxmwD0",
+        "llm_scene_change": "yes",
+        "llm_locations": "from backyard to indoor setting.",
+        "raw_answer": "Scene change: Yes, Locations: from backyard to indoor setting.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the yard to in a room."
+    },
+    {
+        "id": "QFnwnAHcttY_N00bYlxRgnE",
+        "video": "QFnwnAHcttY_N00bYlxRgnE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [bedroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [bedroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathroom to in a bedroom."
+    },
+    {
+        "id": "7slwSfbxVQ8_clip_1_8",
+        "video": "7slwSfbxVQ8_clip_1_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Table.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Table.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "SZ7TtauNFRU_clip_13_7",
+        "video": "SZ7TtauNFRU_clip_13_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "afkfqCzgSzc_fqr6r501TLI",
+        "video": "afkfqCzgSzc_fqr6r501TLI",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Outside.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Outside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to outside of a house."
+    },
+    {
+        "id": "dB31Es7Z-iU_u2AaeUx5cMw",
+        "video": "dB31Es7Z-iU_u2AaeUx5cMw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Bathroom to Outside.",
+        "raw_answer": "Scene change: Yes, Locations: from Bathroom to Outside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathroom to outside."
+    },
+    {
+        "id": "IdEZ7LvLZPE_clip_1_3",
+        "video": "IdEZ7LvLZPE_clip_1_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "SlgRjEPUgnM_clip_2_4",
+        "video": "SlgRjEPUgnM_clip_2_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "BvQz8thsH1A_q838lUfyL-E",
+        "video": "BvQz8thsH1A_q838lUfyL-E",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Bathroom to Bus Interior.",
+        "raw_answer": "Scene change: Yes, Locations: from Bathroom to Bus Interior.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathroom to on a bus."
+    },
+    {
+        "id": "zFKhct4g8as_clip_1_2",
+        "video": "zFKhct4g8as_clip_1_2",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "NAypGTZJhyE_aOVPHKqKjyQ",
+        "video": "NAypGTZJhyE_aOVPHKqKjyQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Car interior to Car exterior.",
+        "raw_answer": "Scene change: Yes, Locations: from Car interior to Car exterior.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from under a car to inside a car."
+    },
+    {
+        "id": "-jZ_U3neOcI_clip_1_10",
+        "video": "-jZ_U3neOcI_clip_1_10",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [kitchen].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [kitchen].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "MBDYDoIbt5M_clip_2_9",
+        "video": "MBDYDoIbt5M_clip_2_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [wooden table] to [wooden surface].",
+        "raw_answer": "Scene change: Yes, Locations: from [wooden table] to [wooden surface].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "phcb_32Cmbo_fVxcaUv0jPE",
+        "video": "phcb_32Cmbo_fVxcaUv0jPE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from indoors to outdoors.",
+        "raw_answer": "Scene change: Yes, Locations: from indoors to outdoors.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bedroom to on the outdoor lawn."
+    },
+    {
+        "id": "foTy--iKmQ0_clip_1_7",
+        "video": "foTy--iKmQ0_clip_1_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [cutting-board] to [bowl].",
+        "raw_answer": "Scene change: Yes, Locations: from [cutting-board] to [bowl].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "oZAgHL9zpGM_cTHEyhCnf6M",
+        "video": "oZAgHL9zpGM_cTHEyhCnf6M",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathroom to in a kitchen."
+    },
+    {
+        "id": "PrcZfyxcmwo_5GQW_-DdCUg",
+        "video": "PrcZfyxcmwo_5GQW_-DdCUg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [outdoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [outdoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in a hallway."
+    },
+    {
+        "id": "lgg6luYfQ1w_clip_1_8",
+        "video": "lgg6luYfQ1w_clip_1_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to table.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to table.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "0O4bxhpFX9o_clip_1_4",
+        "video": "0O4bxhpFX9o_clip_1_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "EakI8v4Ztt4_E0OTIGSB090",
+        "video": "EakI8v4Ztt4_E0OTIGSB090",
+        "llm_scene_change": "yes",
+        "llm_locations": "from snowy ground to grassy yard.",
+        "raw_answer": "Scene change: Yes, Locations: from snowy ground to grassy yard.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the snow to on the grass."
+    },
+    {
+        "id": "TYFkiyNIDWU_6D6wLmnNpY8",
+        "video": "TYFkiyNIDWU_6D6wLmnNpY8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from lake to grassy area.",
+        "raw_answer": "Scene change: Yes, Locations: from lake to grassy area.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the water to on the grass."
+    },
+    {
+        "id": "_5T4SAo7S-E_clip_2_8",
+        "video": "_5T4SAo7S-E_clip_2_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "WkU6zXSeKH8_-qGd1JwYLbQ",
+        "video": "WkU6zXSeKH8_-qGd1JwYLbQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a field of grass to in a room."
+    },
+    {
+        "id": "nyjXFx0GSX8_q8tvmz6bD1I",
+        "video": "nyjXFx0GSX8_q8tvmz6bD1I",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Outdoor to Indoor.",
+        "raw_answer": "Scene change: Yes, Locations: from Outdoor to Indoor.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a yard to in a room."
+    },
+    {
+        "id": "COKrOqleb1k_clip_2_8",
+        "video": "COKrOqleb1k_clip_2_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Pan.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Pan.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "uroWqWuW97s_yBc60WlhyGo",
+        "video": "uroWqWuW97s_yBc60WlhyGo",
+        "llm_scene_change": "yes",
+        "llm_locations": "from indoors to outdoors.",
+        "raw_answer": "Scene change: Yes, Locations: from indoors to outdoors.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bedroom to on the grass."
+    },
+    {
+        "id": "kIYqf7kHzFU_GpvxsJ4afaQ",
+        "video": "kIYqf7kHzFU_GpvxsJ4afaQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [floor] to [bed].",
+        "raw_answer": "Scene change: Yes, Locations: from [floor] to [bed].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the carpet to on a sofa."
+    },
+    {
+        "id": "y9na4SXQfFE_mOl9Z3ophZA",
+        "video": "y9na4SXQfFE_mOl9Z3ophZA",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Outside.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Outside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to outside."
+    },
+    {
+        "id": "1eI2-vhs0YY_elenxCpnd3M",
+        "video": "1eI2-vhs0YY_elenxCpnd3M",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the street to in a room."
+    },
+    {
+        "id": "2N8j_VGCrbs_AzhAMscTxyc",
+        "video": "2N8j_VGCrbs_AzhAMscTxyc",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [outdoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [outdoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a river."
+    },
+    {
+        "id": "c9tRbWSk7c4_hT8dAeHe7Ow",
+        "video": "c9tRbWSk7c4_hT8dAeHe7Ow",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [stage] to [piano].",
+        "raw_answer": "Scene change: Yes, Locations: from [stage] to [piano].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a stage to in a room."
+    },
+    {
+        "id": "09aRpEfUxT0_3iUxnUL_2tg",
+        "video": "09aRpEfUxT0_3iUxnUL_2tg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Outdoor to Inside car.",
+        "raw_answer": "Scene change: Yes, Locations: from Outdoor to Inside car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the open square to inside a car."
+    },
+    {
+        "id": "bpsKpmyexUs_clip_1_2",
+        "video": "bpsKpmyexUs_clip_1_2",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Table.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Table.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "fqr6r501TLI_afkfqCzgSzc",
+        "video": "fqr6r501TLI_afkfqCzgSzc",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside the house to inside the house.",
+        "raw_answer": "Scene change: Yes, Locations: from outside the house to inside the house.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside of a house to in a room."
+    },
+    {
+        "id": "2STASUlGAjs_0Hz4R_m0hmI",
+        "video": "2STASUlGAjs_0Hz4R_m0hmI",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Car interior to Car exterior.",
+        "raw_answer": "Scene change: Yes, Locations: from Car interior to Car exterior.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside a car to inside a car."
+    },
+    {
+        "id": "e7sUV8nqs3k_clip_1_9",
+        "video": "e7sUV8nqs3k_clip_1_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "YY8r5R_scho_erFcYsC6JaY",
+        "video": "YY8r5R_scho_erFcYsC6JaY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [space].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [space].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in space."
+    },
+    {
+        "id": "yBc60WlhyGo_uroWqWuW97s",
+        "video": "yBc60WlhyGo_uroWqWuW97s",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the grass to in a bedroom."
+    },
+    {
+        "id": "OKyOqfAeARQ_clip_2_9",
+        "video": "OKyOqfAeARQ_clip_2_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to table.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to table.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "TYFkiyNIDWU_4GGUH7ykdCg",
+        "video": "TYFkiyNIDWU_4GGUH7ykdCg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from lake to grassy field.",
+        "raw_answer": "Scene change: Yes, Locations: from lake to grassy field.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the water to on the grass."
+    },
+    {
+        "id": "ynrj3K7SF4E_HbeeisFR014",
+        "video": "ynrj3K7SF4E_HbeeisFR014",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Gym to Hallway.",
+        "raw_answer": "Scene change: Yes, Locations: from Gym to Hallway.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from at the gym to in the hallway."
+    },
+    {
+        "id": "83sNHrKGcqY_clip_1_7",
+        "video": "83sNHrKGcqY_clip_1_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "y0c17Wxj_TI_clip_2_4",
+        "video": "y0c17Wxj_TI_clip_2_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "p8ZGmL-8w6E_clip_1_5",
+        "video": "p8ZGmL-8w6E_clip_1_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "cp8t27oT_ww_oL3BcY3CbYg",
+        "video": "cp8t27oT_ww_oL3BcY3CbYg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Brooklyn Bridge Park to New York City streets.",
+        "raw_answer": "Scene change: Yes, Locations: from Brooklyn Bridge Park to New York City streets.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from by the river to on the street."
+    },
+    {
+        "id": "s7XlNkUd-Kk_qwmcAKJ_Cew",
+        "video": "s7XlNkUd-Kk_qwmcAKJ_Cew",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Classroom to Parking lot.",
+        "raw_answer": "Scene change: Yes, Locations: from Classroom to Parking lot.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in a parking lot."
+    },
+    {
+        "id": "yz99rVTwRTg_dIMdZ0USZsI",
+        "video": "yz99rVTwRTg_dIMdZ0USZsI",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Office to Playground.",
+        "raw_answer": "Scene change: Yes, Locations: from Office to Playground.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in an amusement park."
+    },
+    {
+        "id": "AiGGDpbgp6I_OJpQgSZ49tk",
+        "video": "AiGGDpbgp6I_OJpQgSZ49tk",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [living room] to [concert].",
+        "raw_answer": "Scene change: Yes, Locations: from [living room] to [concert].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on the stage in the hall."
+    },
+    {
+        "id": "QtpJZHeoLGs_clip_1_8",
+        "video": "QtpJZHeoLGs_clip_1_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "SMbC5fOIsok_sBPkw3u6yNg",
+        "video": "SMbC5fOIsok_sBPkw3u6yNg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [dark room with blue lights] to [kitchen].",
+        "raw_answer": "Scene change: Yes, Locations: from [dark room with blue lights] to [kitchen].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a stage to in a room."
+    },
+    {
+        "id": "pzbO6YfqYII_kj-ztpj4FO8",
+        "video": "pzbO6YfqYII_kj-ztpj4FO8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [pool].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [pool].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in a swimming pool."
+    },
+    {
+        "id": "Iq1Sn9vERcU_clip_3_5",
+        "video": "Iq1Sn9vERcU_clip_3_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "i_wZnw6f5Fw_clip_3_5",
+        "video": "i_wZnw6f5Fw_clip_3_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "ipcvgAb5y0U_clip_3_8",
+        "video": "ipcvgAb5y0U_clip_3_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Restaurant.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Restaurant.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "56oHsMiQ8QY_4ynKNPBxypA",
+        "video": "56oHsMiQ8QY_4ynKNPBxypA",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [outside] to [bedroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [outside] to [bedroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the grass to in a bedroom."
+    },
+    {
+        "id": "oaOdliOVL6g_clip_2_4",
+        "video": "oaOdliOVL6g_clip_2_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [kitchen].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [kitchen].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "65235CscqdQ_clip_2_4",
+        "video": "65235CscqdQ_clip_2_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "qDXFW2kemrE_-kkTpMU4QS8",
+        "video": "qDXFW2kemrE_-kkTpMU4QS8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Street.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Street.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a street."
+    },
+    {
+        "id": "mOl9Z3ophZA_J5d1-encXPk",
+        "video": "mOl9Z3ophZA_J5d1-encXPk",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [outside] to [indoors].",
+        "raw_answer": "Scene change: Yes, Locations: from [outside] to [indoors].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside to in a living room."
+    },
+    {
+        "id": "9ZHO8OLj8Mg_Cu3D2_yZsls",
+        "video": "9ZHO8OLj8Mg_Cu3D2_yZsls",
+        "llm_scene_change": "yes",
+        "llm_locations": "from bathtub to grassy yard.",
+        "raw_answer": "Scene change: Yes, Locations: from bathtub to grassy yard.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathtub to outside."
+    },
+    {
+        "id": "rT3Esab9zmU_clip_1_8",
+        "video": "rT3Esab9zmU_clip_1_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "dB31Es7Z-iU_-UYmhq3Rjtc",
+        "video": "dB31Es7Z-iU_-UYmhq3Rjtc",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Bathroom to Club.",
+        "raw_answer": "Scene change: Yes, Locations: from Bathroom to Club.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathroom to on a stage."
+    },
+    {
+        "id": "FQRC8urWpew_clip_7_8",
+        "video": "FQRC8urWpew_clip_7_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "xaYfs3lr1jI_IZmHbeWdsk8",
+        "video": "xaYfs3lr1jI_IZmHbeWdsk8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [door] to [room].",
+        "raw_answer": "Scene change: Yes, Locations: from [door] to [room].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in an elevator."
+    },
+    {
+        "id": "Cbp2CE9Zkeg_yQW_wdSNINc",
+        "video": "Cbp2CE9Zkeg_yQW_wdSNINc",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [outside] to [indoors].",
+        "raw_answer": "Scene change: Yes, Locations: from [outside] to [indoors].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a forest to in a bathroom."
+    },
+    {
+        "id": "RlKTsdaVUGQ_NOZsDTFLm7M",
+        "video": "RlKTsdaVUGQ_NOZsDTFLm7M",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Garage to Outside.",
+        "raw_answer": "Scene change: Yes, Locations: from Garage to Outside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside a car to inside a car."
+    },
+    {
+        "id": "0Hz4R_m0hmI_2STASUlGAjs",
+        "video": "0Hz4R_m0hmI_2STASUlGAjs",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside car to outside car.",
+        "raw_answer": "Scene change: Yes, Locations: from inside car to outside car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to outside a car."
+    },
+    {
+        "id": "R-_LEZ41Pt4_clip_2_6",
+        "video": "R-_LEZ41Pt4_clip_2_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [stove].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [stove].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "4u1Cxoke6Co_clip_1_7",
+        "video": "4u1Cxoke6Co_clip_1_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "jJBgSsVyQns_fVxcaUv0jPE",
+        "video": "jJBgSsVyQns_fVxcaUv0jPE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from indoors to outdoors.",
+        "raw_answer": "Scene change: Yes, Locations: from indoors to outdoors.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on the outdoor lawn."
+    },
+    {
+        "id": "Xgp4BTstS20_clip_1_2",
+        "video": "Xgp4BTstS20_clip_1_2",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen counter] to [metal mixing bowl].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen counter] to [metal mixing bowl].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "Ba2xxUXJ90w_clip_10_3",
+        "video": "Ba2xxUXJ90w_clip_10_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "y4rNFGnJKHc_B3SkK0wuOhY",
+        "video": "y4rNFGnJKHc_B3SkK0wuOhY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside the car to outside the car.",
+        "raw_answer": "Scene change: Yes, Locations: from inside the car to outside the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to outside a car."
+    },
+    {
+        "id": "9_rQrzfoKGU_11Pn3yJifSQ",
+        "video": "9_rQrzfoKGU_11Pn3yJifSQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside the car to inside the car.",
+        "raw_answer": "Scene change: Yes, Locations: from outside the car to inside the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside, next to a car to inside a car."
+    },
+    {
+        "id": "sJVn7H0pQRw_clip_1_3",
+        "video": "sJVn7H0pQRw_clip_1_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "cTHEyhCnf6M_oZAgHL9zpGM",
+        "video": "cTHEyhCnf6M_oZAgHL9zpGM",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Bathroom.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Bathroom.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a kitchen to in a bathroom."
+    },
+    {
+        "id": "j4cF8QaWJGo_vNMdRjAdXPU",
+        "video": "j4cF8QaWJGo_vNMdRjAdXPU",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a window to in the water."
+    },
+    {
+        "id": "pUmjiLjhxgc_clip_12_3",
+        "video": "pUmjiLjhxgc_clip_12_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen counter to Kitchen counter.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen counter to Kitchen counter.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "9dheYccfQWo_xHTMsmh7keA",
+        "video": "9dheYccfQWo_xHTMsmh7keA",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [indoor workspace].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [indoor workspace].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to inside a car."
+    },
+    {
+        "id": "QDTCAxyXt80_OJpQgSZ49tk",
+        "video": "QDTCAxyXt80_OJpQgSZ49tk",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Piano playing to Concert crowd.",
+        "raw_answer": "Scene change: Yes, Locations: from Piano playing to Concert crowd.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on the stage in the hall."
+    },
+    {
+        "id": "LSOdpif-DCc_clip_2_9",
+        "video": "LSOdpif-DCc_clip_2_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "29aDIi7qxXY_clip_3_4",
+        "video": "29aDIi7qxXY_clip_3_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "u8mJfN9TBkY_clip_1_6",
+        "video": "u8mJfN9TBkY_clip_1_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "GnbcTbVhG10_clip_2_8",
+        "video": "GnbcTbVhG10_clip_2_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Stove.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Stove.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "Q91SlWV-gqk_Z_RF6ppPVKM",
+        "video": "Q91SlWV-gqk_Z_RF6ppPVKM",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Garage to Hallway.",
+        "raw_answer": "Scene change: Yes, Locations: from Garage to Hallway.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in a hallway."
+    },
+    {
+        "id": "QS0I7mLQIgc_clip_13_2",
+        "video": "QS0I7mLQIgc_clip_13_2",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [kitchen].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [kitchen].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "T9YvpcxCC2I_clip_1_4",
+        "video": "T9YvpcxCC2I_clip_1_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "FlR5CqxP9Bw_5E_8bEnP43Y",
+        "video": "FlR5CqxP9Bw_5E_8bEnP43Y",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside the car to outside the car.",
+        "raw_answer": "Scene change: Yes, Locations: from inside the car to outside the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to outside near a car."
+    },
+    {
+        "id": "EZKU6KK7e-4_clip_2_6",
+        "video": "EZKU6KK7e-4_clip_2_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "jYTg7dmsrpo_Fa1c4qfBqzE",
+        "video": "jYTg7dmsrpo_Fa1c4qfBqzE",
+        "llm_scene_change": "yes",
+        "llm_locations": "from swimming pool to piano.",
+        "raw_answer": "Scene change: Yes, Locations: from swimming pool to piano.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a pool to in a room."
+    },
+    {
+        "id": "s99K_WyajB8_clip_6_8",
+        "video": "s99K_WyajB8_clip_6_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [stove].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [stove].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "szbrqFCLr1c_n9hp1D7WulI",
+        "video": "szbrqFCLr1c_n9hp1D7WulI",
+        "llm_scene_change": "yes",
+        "llm_locations": "from lake to living room.",
+        "raw_answer": "Scene change: Yes, Locations: from lake to living room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a river to outside a house."
+    },
+    {
+        "id": "D1Ck6nksu8s_US3ZL2zhXgI",
+        "video": "D1Ck6nksu8s_US3ZL2zhXgI",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Street to Room.",
+        "raw_answer": "Scene change: Yes, Locations: from Street to Room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the streets to in a room."
+    },
+    {
+        "id": "9YSvwsbk9Dw_P2kW_zbZEyc",
+        "video": "9YSvwsbk9Dw_P2kW_zbZEyc",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Niagara Falls to Forest Pathway.",
+        "raw_answer": "Scene change: Yes, Locations: from Niagara Falls to Forest Pathway.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in front of the waterfall to in a forest."
+    },
+    {
+        "id": "eFsDYomfkaQ_Ztlcnd14Kn4",
+        "video": "eFsDYomfkaQ_Ztlcnd14Kn4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Forest to Stage.",
+        "raw_answer": "Scene change: Yes, Locations: from Forest to Stage.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the woods to on a stage."
+    },
+    {
+        "id": "5akzQ9B7na8_5WXA1R5jCvs",
+        "video": "5akzQ9B7na8_5WXA1R5jCvs",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [bus].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [bus].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a house to on a bus."
+    },
+    {
+        "id": "7ghf2NpsdcM_clip_2_5",
+        "video": "7ghf2NpsdcM_clip_2_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "bqehV09nnKQ_Lp7-GR1vLwA",
+        "video": "bqehV09nnKQ_Lp7-GR1vLwA",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Grass to Living Room.",
+        "raw_answer": "Scene change: Yes, Locations: from Grass to Living Room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the grass to in a bright room."
+    },
+    {
+        "id": "OL_bDVVxmwA_clip_3_8",
+        "video": "OL_bDVVxmwA_clip_3_8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen counter] to [kitchen counter].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen counter] to [kitchen counter].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "dOKfGfiqJns_Hq1VpGlNuTk",
+        "video": "dOKfGfiqJns_Hq1VpGlNuTk",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Street.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Street.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in a parking lot."
+    },
+    {
+        "id": "kj-ztpj4FO8_pzbO6YfqYII",
+        "video": "kj-ztpj4FO8_pzbO6YfqYII",
+        "llm_scene_change": "yes",
+        "llm_locations": "from swimming pool to living room.",
+        "raw_answer": "Scene change: Yes, Locations: from swimming pool to living room.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a swimming pool to in a room."
+    },
+    {
+        "id": "Fp_d1SlbG_0_clip_2_4",
+        "video": "Fp_d1SlbG_0_clip_2_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "xHTMsmh7keA_9dheYccfQWo",
+        "video": "xHTMsmh7keA_9dheYccfQWo",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside a vehicle to a workshop.",
+        "raw_answer": "Scene change: Yes, Locations: from inside a vehicle to a workshop.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to in a room."
+    },
+    {
+        "id": "6KCWzRfFyr4_clip_10_6",
+        "video": "6KCWzRfFyr4_clip_10_6",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "cVUMbDi51ZQ_clip_1_7",
+        "video": "cVUMbDi51ZQ_clip_1_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "JzU12Qf5FPg_clip_3_5",
+        "video": "JzU12Qf5FPg_clip_3_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to dining table.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to dining table.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "4ynKNPBxypA_56oHsMiQ8QY",
+        "video": "4ynKNPBxypA_56oHsMiQ8QY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Bedroom to Yard.",
+        "raw_answer": "Scene change: Yes, Locations: from Bedroom to Yard.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bedroom to in the grass."
+    },
+    {
+        "id": "z6M5q5DhPQk_YY8r5R_scho",
+        "video": "z6M5q5DhPQk_YY8r5R_scho",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [outdoor] to [indoor].",
+        "raw_answer": "Scene change: Yes, Locations: from [outdoor] to [indoor].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from outside to in a room."
+    },
+    {
+        "id": "dIMdZ0USZsI_yz99rVTwRTg",
+        "video": "dIMdZ0USZsI_yz99rVTwRTg",
+        "llm_scene_change": "yes",
+        "llm_locations": "from amusement park to office.",
+        "raw_answer": "Scene change: Yes, Locations: from amusement park to office.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in an amusement park to in a room."
+    },
+    {
+        "id": "zj2G-KVw4N4_AC4ITIdiccw",
+        "video": "zj2G-KVw4N4_AC4ITIdiccw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outdoor setting to indoor setting.",
+        "raw_answer": "Scene change: Yes, Locations: from outdoor setting to indoor setting.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on a road to on a stage."
+    },
+    {
+        "id": "NOZsDTFLm7M_RlKTsdaVUGQ",
+        "video": "NOZsDTFLm7M_RlKTsdaVUGQ",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside the car to outside the car.",
+        "raw_answer": "Scene change: Yes, Locations: from inside the car to outside the car.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from inside a car to outside a car."
+    },
+    {
+        "id": "5akzQ9B7na8_7oa5-ALkGY4",
+        "video": "5akzQ9B7na8_7oa5-ALkGY4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Living room to Car interior.",
+        "raw_answer": "Scene change: Yes, Locations: from Living room to Car interior.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a living room to inside a car."
+    },
+    {
+        "id": "QFnwnAHcttY_8W82WdRBx4E",
+        "video": "QFnwnAHcttY_8W82WdRBx4E",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bathroom] to [bedroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [bathroom] to [bedroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a bathroom to in a bedroom."
+    },
+    {
+        "id": "hXkepSgN_zo_clip_3_5",
+        "video": "hXkepSgN_zo_clip_3_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "IW096cyCuaY_clip_2_4",
+        "video": "IW096cyCuaY_clip_2_4",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "Bts6MvK8f9k_clip_2_7",
+        "video": "Bts6MvK8f9k_clip_2_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from frying pan to bowl of food.",
+        "raw_answer": "Scene change: Yes, Locations: from frying pan to bowl of food.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "WesunejhXFI_clip_4_5",
+        "video": "WesunejhXFI_clip_4_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen] to [kitchen].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen] to [kitchen].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "UVHIuuQ0-nA_clip_2_3",
+        "video": "UVHIuuQ0-nA_clip_2_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "OJpQgSZ49tk_QDTCAxyXt80",
+        "video": "OJpQgSZ49tk_QDTCAxyXt80",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [crowd at concert] to [piano playing].",
+        "raw_answer": "Scene change: Yes, Locations: from [crowd at concert] to [piano playing].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from on the stage in the hall to in a room."
+    },
+    {
+        "id": "RUnYJCdTLiY_clip_3_5",
+        "video": "RUnYJCdTLiY_clip_3_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "CvSyuGqTrqk_clip_5_9",
+        "video": "CvSyuGqTrqk_clip_5_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "JVByRyvvPNk_80C4GZenjZY",
+        "video": "JVByRyvvPNk_80C4GZenjZY",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [outdoor garden] to [underwater ocean].",
+        "raw_answer": "Scene change: Yes, Locations: from [outdoor garden] to [underwater ocean].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a jungle to in the sea."
+    },
+    {
+        "id": "pNrjoDwCnik_hRHKxyErgZw",
+        "video": "pNrjoDwCnik_hRHKxyErgZw",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Garden to Sky.",
+        "raw_answer": "Scene change: Yes, Locations: from Garden to Sky.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in the grass to in the sky."
+    },
+    {
+        "id": "aCZPq6uRZa4_clip_4_5",
+        "video": "aCZPq6uRZa4_clip_4_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bowl] to [stove].",
+        "raw_answer": "Scene change: Yes, Locations: from [bowl] to [stove].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "Zoud8fEbWhE_clip_3_5",
+        "video": "Zoud8fEbWhE_clip_3_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [kitchen counter] to [wooden table].",
+        "raw_answer": "Scene change: Yes, Locations: from [kitchen counter] to [wooden table].",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "5GQW_-DdCUg_PrcZfyxcmwo",
+        "video": "5GQW_-DdCUg_PrcZfyxcmwo",
+        "llm_scene_change": "yes",
+        "llm_locations": "from outside to inside.",
+        "raw_answer": "Scene change: Yes, Locations: from outside to inside.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a hallway to in a room."
+    },
+    {
+        "id": "qtyJmyLVclQ_clip_4_5",
+        "video": "qtyJmyLVclQ_clip_4_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "iEDDZvKZLMk_clip_4_5",
+        "video": "iEDDZvKZLMk_clip_4_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "P7u38mPg_t0_Q3QQ8PbHwXo",
+        "video": "P7u38mPg_t0_Q3QQ8PbHwXo",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [bedroom] to [bathroom].",
+        "raw_answer": "Scene change: Yes, Locations: from [bedroom] to [bathroom].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to in an bathtub."
+    },
+    {
+        "id": "9cDDAEsdb7A_clip_1_7",
+        "video": "9cDDAEsdb7A_clip_1_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from kitchen to stove.",
+        "raw_answer": "Scene change: Yes, Locations: from kitchen to stove.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "DErbTrN8v1M_clip_4_9",
+        "video": "DErbTrN8v1M_clip_4_9",
+        "llm_scene_change": "yes",
+        "llm_locations": "from Kitchen to Kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None"
+    },
+    {
+        "id": "ABCUrbSmLuo_tqwlTctyIEI",
+        "video": "ABCUrbSmLuo_tqwlTctyIEI",
+        "llm_scene_change": "yes",
+        "llm_locations": "from living room to backyard.",
+        "raw_answer": "Scene change: Yes, Locations: from living room to backyard.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a living room to outside."
+    },
+    {
+        "id": "-qGd1JwYLbQ_WkU6zXSeKH8",
+        "video": "-qGd1JwYLbQ_WkU6zXSeKH8",
+        "llm_scene_change": "yes",
+        "llm_locations": "from inside the house to outside on the grass.",
+        "raw_answer": "Scene change: Yes, Locations: from inside the house to outside on the grass.",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on the grass."
+    },
+    {
+        "id": "YY8r5R_scho_0yT6ihPVX54",
+        "video": "YY8r5R_scho_0yT6ihPVX54",
+        "llm_scene_change": "yes",
+        "llm_locations": "from [indoor] to [stage].",
+        "raw_answer": "Scene change: Yes, Locations: from [indoor] to [stage].",
+        "correct_scene_change": "Yes",
+        "correct_locations": "from in a room to on a stage."
+    }
+]

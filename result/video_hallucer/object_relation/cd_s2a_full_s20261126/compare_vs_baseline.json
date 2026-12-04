@@ -1,0 +1,20 @@
+{
+  "metrics": {
+    "n_questions": 400,
+    "question_acc": 0.785,
+    "n_correct_questions": 314,
+    "basic_acc": 0.82,
+    "hall_acc": 0.75,
+    "n_pairs": 200,
+    "both_correct": 119,
+    "both_correct_acc": 0.595,
+    "baseline_both_correct": 121,
+    "baseline_both_correct_acc": 0.605,
+    "question_agree_with_baseline": 0.8925,
+    "n_compared_to_baseline": 400,
+    "evidence_fixes_baseline": 21,
+    "evidence_breaks_baseline": 22,
+    "net_question_delta": -1
+  },
+  "baseline_json": "E:\\Essay\\result\\video_hallucer\\object_relation\\baseline_qwen2.5_3B_f32_p307200.json"
+}

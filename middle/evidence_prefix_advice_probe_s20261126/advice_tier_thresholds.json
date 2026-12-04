@@ -1,0 +1,12 @@
+{
+  "weak": 0.35,
+  "strong": 0.75,
+  "names": {
+    "strong_yes": "evidence clearly leans toward yes",
+    "weak_yes": "evidence mildly leans toward yes",
+    "none": "missing or too weak — rely on the video",
+    "weak_no": "evidence mildly leans toward no",
+    "strong_no": "evidence clearly leans toward no"
+  },
+  "note": "Chosen for clear basic→yes / hall→no tendency on advice probe s20261126 while keeping weak/strong separation. Grid search rates matched; collapsed strong≈weak was rejected."
+}

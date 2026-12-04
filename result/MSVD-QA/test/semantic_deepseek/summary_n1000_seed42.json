@@ -1,0 +1,20 @@
+{
+  "sample_size": 1000,
+  "population_size": 13157,
+  "yes_count": 442,
+  "no_count": 558,
+  "semantic_accuracy": 0.442,
+  "semantic_accuracy_ci95": [
+    0.4124106393385367,
+    0.4715893606614633
+  ],
+  "average_score": 2.282,
+  "exact_match_accuracy_on_sample": 0.233,
+  "estimated_full_correct_count": 5815,
+  "judge_model": "deepseek-chat",
+  "seed": 42,
+  "prompt_source": "Video-ChatGPT quantitative_evaluation/evaluate_activitynet_qa.py",
+  "predicted_field": "raw_answer",
+  "baseline_result": "E:\\Essay\\result\\MSVD-QA\\test\\baseline_qwen2.5_3B_f32_p307200.json",
+  "time": "2026-11-16 09:48:00"
+}

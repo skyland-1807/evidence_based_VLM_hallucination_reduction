@@ -1,0 +1,92 @@
+{
+  "n_rows": 100,
+  "n_grid": 207,
+  "n_accepted": 174,
+  "constraints": {
+    "min_basic_yes": 0.55,
+    "min_hall_no": 0.45,
+    "max_none": 0.65
+  },
+  "best": {
+    "weak": 0.25,
+    "strong": 0.3,
+    "objective": 0.9325,
+    "basic_yes_rate": 0.66,
+    "hall_no_rate": 0.49,
+    "basic_no_rate": 0.12,
+    "hall_yes_rate": 0.17,
+    "none_rate": 0.28,
+    "gap_basic_yes_minus_hall_yes": 0.49,
+    "gap_hall_no_minus_basic_no": 0.37,
+    "accepted": true
+  },
+  "top5": [
+    {
+      "weak": 0.25,
+      "strong": 0.3,
+      "objective": 0.9325,
+      "basic_yes_rate": 0.66,
+      "hall_no_rate": 0.49,
+      "basic_no_rate": 0.12,
+      "hall_yes_rate": 0.17,
+      "none_rate": 0.28,
+      "gap_basic_yes_minus_hall_yes": 0.49,
+      "gap_hall_no_minus_basic_no": 0.37,
+      "accepted": true
+    },
+    {
+      "weak": 0.25,
+      "strong": 0.35,
+      "objective": 0.9325,
+      "basic_yes_rate": 0.66,
+      "hall_no_rate": 0.49,
+      "basic_no_rate": 0.12,
+      "hall_yes_rate": 0.17,
+      "none_rate": 0.28,
+      "gap_basic_yes_minus_hall_yes": 0.49,
+      "gap_hall_no_minus_basic_no": 0.37,
+      "accepted": true
+    },
+    {
+      "weak": 0.25,
+      "strong": 0.4,
+      "objective": 0.9325,
+      "basic_yes_rate": 0.66,
+      "hall_no_rate": 0.49,
+      "basic_no_rate": 0.12,
+      "hall_yes_rate": 0.17,
+      "none_rate": 0.28,
+      "gap_basic_yes_minus_hall_yes": 0.49,
+      "gap_hall_no_minus_basic_no": 0.37,
+      "accepted": true
+    },
+    {
+      "weak": 0.25,
+      "strong": 0.45,
+      "objective": 0.9325,
+      "basic_yes_rate": 0.66,
+      "hall_no_rate": 0.49,
+      "basic_no_rate": 0.12,
+      "hall_yes_rate": 0.17,
+      "none_rate": 0.28,
+      "gap_basic_yes_minus_hall_yes": 0.49,
+      "gap_hall_no_minus_basic_no": 0.37,
+      "accepted": true
+    },
+    {
+      "weak": 0.25,
+      "strong": 0.5,
+      "objective": 0.9325,
+      "basic_yes_rate": 0.66,
+      "hall_no_rate": 0.49,
+      "basic_no_rate": 0.12,
+      "hall_yes_rate": 0.17,
+      "none_rate": 0.28,
+      "gap_basic_yes_minus_hall_yes": 0.49,
+      "gap_hall_no_minus_basic_no": 0.37,
+      "accepted": true
+    }
+  ],
+  "thresholds_path": "E:\\Essay\\temp\\evidence_prefix_advice_probe_s20261126\\advice_tier_thresholds.json",
+  "note": "Retier only; advice_score in probe_rows is unchanged. basic should lean yes-tiers; hallucination should lean no-tiers."
+}

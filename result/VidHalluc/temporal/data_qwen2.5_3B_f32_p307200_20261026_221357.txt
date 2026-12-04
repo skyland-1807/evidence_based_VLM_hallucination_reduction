@@ -1,0 +1,15 @@
+VidHalluc temporal sequence baseline
+split: temporal
+model: Qwen2.5-VL-3B-Instruct
+frames: 32
+max_pixels: 307200
+time: 2026-10-26 22:13:57
+items: 600
+
+An item is correct when the parsed order matches AB or BA.
+Rates use the number of items as the denominator.
+
+accuracy: 492/600 (0.8200)
+reversed order: 84/600 (0.1400)
+only one action: 0/600 (0.0000)
+unparsed: 24/600 (0.0400)

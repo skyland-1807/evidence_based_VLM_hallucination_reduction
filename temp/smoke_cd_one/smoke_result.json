@@ -1,0 +1,234 @@
+{
+  "item_index": 50,
+  "ablation": "cd",
+  "cd_alpha": 0.5,
+  "cd_beta": 0.1,
+  "basic": {
+    "video": "1106_5549243726_182_526.mp4",
+    "question": "Is the handbag above the sofa in the video?",
+    "correct_answer": "yes",
+    "llm_raw": "[cd] pred=yes yes=24.625 no=24.125",
+    "llm_answer": "yes",
+    "correct": true,
+    "num_raw_O": 87,
+    "num_selected_O": 5,
+    "num_raw_T": 10,
+    "num_selected_T": 4,
+    "num_raw_A": 0,
+    "num_selected_A": 0,
+    "num_selected_R": 1,
+    "experts": {
+      "detector": "E:\\Essay\\source_code\\evidence_prefix\\yolov8s-worldv2.pt",
+      "tracker": "iou_box_track",
+      "action": "xclip",
+      "relation": "box_geometry_v1"
+    },
+    "prefix_chars": 0,
+    "pair_contrast": false,
+    "ablation": "cd",
+    "use_prefix": false,
+    "use_cd": true,
+    "cd": {
+      "cd_mode": "spatial",
+      "applied": true,
+      "reason": "mask_subject_box",
+      "mask_box": [
+        0.0,
+        0.5477022806803385,
+        0.0703007698059082,
+        0.8848423428005643
+      ]
+    },
+    "cd_scores": {
+      "pred": "yes",
+      "yes_logit_pos": 24.5,
+      "no_logit_pos": 24.125,
+      "yes_logit_cd": 24.625,
+      "no_logit_cd": 24.125,
+      "alpha": 0.5,
+      "beta": 0.1,
+      "gate_threshold": 2.45
+    },
+    "support_basic": {
+      "advice_score": 2.093,
+      "tier": "strong_yes",
+      "S_yes": 2.093,
+      "S_no": 0.0,
+      "S_yes_arg": 0.593,
+      "S_yes_geo": 1.5,
+      "S_yes_a": 0.0,
+      "S_no_geo": 0.0,
+      "S_no_absence": 0.0,
+      "S_no_a": 0.0,
+      "geometry": "SUPPORT",
+      "arg_cover": 1.0,
+      "num_O": 79,
+      "num_T": 8,
+      "num_A": 0,
+      "num_R": 1,
+      "args": [
+        "handbag",
+        "sofa"
+      ],
+      "support_score": 2.093,
+      "relation": "strong_yes",
+      "status": "present",
+      "spatial_question": true,
+      "weights": {
+        "W_ARG": 0.5,
+        "W_GEO": 1.5,
+        "W_ABSENCE": 0.55,
+        "W_A": 0.9,
+        "spatial_mode": true
+      }
+    },
+    "support_hall": {
+      "advice_score": -0.823,
+      "tier": "strong_no",
+      "S_yes": 0.593,
+      "S_no": 1.416,
+      "S_yes_arg": 0.593,
+      "S_yes_geo": 0.0,
+      "S_yes_a": 0.0,
+      "S_no_geo": 1.416,
+      "S_no_absence": 0.0,
+      "S_no_a": 0.0,
+      "geometry": "CONFLICT",
+      "arg_cover": 1.0,
+      "num_O": 79,
+      "num_T": 8,
+      "num_A": 0,
+      "num_R": 1,
+      "args": [
+        "handbag",
+        "sofa"
+      ],
+      "support_score": -0.823,
+      "relation": "strong_no",
+      "status": "present",
+      "spatial_question": true,
+      "weights": {
+        "W_ARG": 0.5,
+        "W_GEO": 1.5,
+        "W_ABSENCE": 0.55,
+        "W_A": 0.9,
+        "spatial_mode": true
+      }
+    },
+    "vocab_source_question": "basic"
+  },
+  "hallucination": {
+    "video": "1106_5549243726_182_526.mp4",
+    "question": "Is the handbag below the sofa in the video?",
+    "correct_answer": "no",
+    "llm_raw": "[cd] pred=yes yes=23.625 no=23.062",
+    "llm_answer": "yes",
+    "correct": false,
+    "num_raw_O": 87,
+    "num_selected_O": 5,
+    "num_raw_T": 10,
+    "num_selected_T": 4,
+    "num_raw_A": 0,
+    "num_selected_A": 0,
+    "num_selected_R": 1,
+    "experts": {
+      "detector": "E:\\Essay\\source_code\\evidence_prefix\\yolov8s-worldv2.pt",
+      "tracker": "iou_box_track",
+      "action": "xclip",
+      "relation": "box_geometry_v1"
+    },
+    "prefix_chars": 0,
+    "pair_contrast": false,
+    "ablation": "cd",
+    "use_prefix": false,
+    "use_cd": true,
+    "cd": {
+      "cd_mode": "spatial",
+      "applied": true,
+      "reason": "mask_subject_box",
+      "mask_box": [
+        0.0,
+        0.5477022806803385,
+        0.0703007698059082,
+        0.8848423428005643
+      ]
+    },
+    "cd_scores": {
+      "pred": "yes",
+      "yes_logit_pos": 23.625,
+      "no_logit_pos": 23.25,
+      "yes_logit_cd": 23.625,
+      "no_logit_cd": 23.0625,
+      "alpha": 0.5,
+      "beta": 0.1,
+      "gate_threshold": 2.3625000000000003
+    },
+    "support_basic": {
+      "advice_score": 2.093,
+      "tier": "strong_yes",
+      "S_yes": 2.093,
+      "S_no": 0.0,
+      "S_yes_arg": 0.593,
+      "S_yes_geo": 1.5,
+      "S_yes_a": 0.0,
+      "S_no_geo": 0.0,
+      "S_no_absence": 0.0,
+      "S_no_a": 0.0,
+      "geometry": "SUPPORT",
+      "arg_cover": 1.0,
+      "num_O": 79,
+      "num_T": 8,
+      "num_A": 0,
+      "num_R": 1,
+      "args": [
+        "handbag",
+        "sofa"
+      ],
+      "support_score": 2.093,
+      "relation": "strong_yes",
+      "status": "present",
+      "spatial_question": true,
+      "weights": {
+        "W_ARG": 0.5,
+        "W_GEO": 1.5,
+        "W_ABSENCE": 0.55,
+        "W_A": 0.9,
+        "spatial_mode": true
+      }
+    },
+    "support_hall": {
+      "advice_score": -0.823,
+      "tier": "strong_no",
+      "S_yes": 0.593,
+      "S_no": 1.416,
+      "S_yes_arg": 0.593,
+      "S_yes_geo": 0.0,
+      "S_yes_a": 0.0,
+      "S_no_geo": 1.416,
+      "S_no_absence": 0.0,
+      "S_no_a": 0.0,
+      "geometry": "CONFLICT",
+      "arg_cover": 1.0,
+      "num_O": 79,
+      "num_T": 8,
+      "num_A": 0,
+      "num_R": 1,
+      "args": [
+        "handbag",
+        "sofa"
+      ],
+      "support_score": -0.823,
+      "relation": "strong_no",
+      "status": "present",
+      "spatial_question": true,
+      "weights": {
+        "W_ARG": 0.5,
+        "W_GEO": 1.5,
+        "W_ABSENCE": 0.55,
+        "W_A": 0.9,
+        "spatial_mode": true
+      }
+    },
+    "vocab_source_question": "basic"
+  }
+}

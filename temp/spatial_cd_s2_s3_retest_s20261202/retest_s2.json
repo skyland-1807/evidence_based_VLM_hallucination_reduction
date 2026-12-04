@@ -1,0 +1,539 @@
+{
+  "summary": {
+    "scheme": "s2",
+    "n_items": 7,
+    "n_pair_ok": 0,
+    "n_basic_ok": 3,
+    "n_hall_ok": 3,
+    "n_pair_gain_vs_dualbox": 0,
+    "n_pair_loss_vs_dualbox": 0,
+    "n_hall_gain_vs_dualbox": 2,
+    "hall_contrast_negative": 3,
+    "s3_cd_disabled_hall": 0
+  },
+  "details": [
+    {
+      "item_index": 86,
+      "basic_q": "Is the table in front of the sofa in the video?",
+      "hall_q": "Is the table behind the sofa in the video?",
+      "basic_pred": "yes",
+      "hall_pred": "yes",
+      "basic_ok": true,
+      "hall_ok": false,
+      "pair_ok": false,
+      "prev_basic": "yes",
+      "prev_hall": "yes",
+      "prev_pair_ok": false,
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "flip_union_vertical",
+        "cd_tier": "L1",
+        "scheme": "s2_axis",
+        "mask_box": [
+          4.746913909912109e-05,
+          0.2401777426401774,
+          0.3896681547164917,
+          0.7516122817993164
+        ],
+        "mask_boxes": [
+          [
+            4.746913909912109e-05,
+            0.2401777426401774,
+            0.3896681547164917,
+            0.7516122817993164
+          ],
+          [
+            0.0,
+            0.03443644841512044,
+            0.31833229064941404,
+            0.47725372314453124
+          ]
+        ],
+        "union_box": [
+          0.0,
+          0.03443644841512044,
+          0.3896681547164917,
+          0.7516122817993164
+        ],
+        "asked_predicate": "in_front_of"
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "flip_union_vertical",
+        "cd_tier": "L1",
+        "scheme": "s2_axis",
+        "mask_box": [
+          4.746913909912109e-05,
+          0.2401777426401774,
+          0.3896681547164917,
+          0.7516122817993164
+        ],
+        "mask_boxes": [
+          [
+            4.746913909912109e-05,
+            0.2401777426401774,
+            0.3896681547164917,
+            0.7516122817993164
+          ],
+          [
+            0.0,
+            0.03443644841512044,
+            0.31833229064941404,
+            0.47725372314453124
+          ]
+        ],
+        "union_box": [
+          0.0,
+          0.03443644841512044,
+          0.3896681547164917,
+          0.7516122817993164
+        ],
+        "asked_predicate": "behind"
+      },
+      "basic_contrast": 0.625,
+      "hall_contrast": 0.375,
+      "basic_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      },
+      "hall_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      }
+    },
+    {
+      "item_index": 156,
+      "basic_q": "Does a person stand behind a dog in the video?",
+      "hall_q": "Does a person stand infront a dog in the video?",
+      "basic_pred": "yes",
+      "hall_pred": "yes",
+      "basic_ok": true,
+      "hall_ok": false,
+      "pair_ok": false,
+      "prev_basic": "yes",
+      "prev_hall": "yes",
+      "prev_pair_ok": false,
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "scheme": "s2_axis",
+        "blur_radius": 2.0
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "scheme": "s2_axis",
+        "blur_radius": 2.0
+      },
+      "basic_contrast": -0.25,
+      "hall_contrast": -0.25,
+      "basic_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      },
+      "hall_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      }
+    },
+    {
+      "item_index": 167,
+      "basic_q": "Does a red panda walk toward a red panda in the video?",
+      "hall_q": "Does a red panda walk away a red panda in the video?",
+      "basic_pred": "no",
+      "hall_pred": "no",
+      "basic_ok": false,
+      "hall_ok": true,
+      "pair_ok": false,
+      "prev_basic": "yes",
+      "prev_hall": "yes",
+      "prev_pair_ok": false,
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "flip_union_vertical",
+        "cd_tier": "L1",
+        "scheme": "s2_axis",
+        "mask_box": [
+          0.23130488395690918,
+          0.15502938164605035,
+          0.4206657409667969,
+          0.4839063008626302
+        ],
+        "mask_boxes": [
+          [
+            0.23130488395690918,
+            0.15502938164605035,
+            0.4206657409667969,
+            0.4839063008626302
+          ],
+          [
+            0.1713608145713806,
+            0.2588486141628689,
+            0.3815173625946045,
+            0.4456097496880425
+          ]
+        ],
+        "union_box": [
+          0.1713608145713806,
+          0.15502938164605035,
+          0.4206657409667969,
+          0.4839063008626302
+        ],
+        "asked_predicate": "toward"
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "flip_union_vertical",
+        "cd_tier": "L1",
+        "scheme": "s2_axis",
+        "mask_box": [
+          0.23130488395690918,
+          0.15502938164605035,
+          0.4206657409667969,
+          0.4839063008626302
+        ],
+        "mask_boxes": [
+          [
+            0.23130488395690918,
+            0.15502938164605035,
+            0.4206657409667969,
+            0.4839063008626302
+          ],
+          [
+            0.1713608145713806,
+            0.2588486141628689,
+            0.3815173625946045,
+            0.4456097496880425
+          ]
+        ],
+        "union_box": [
+          0.1713608145713806,
+          0.15502938164605035,
+          0.4206657409667969,
+          0.4839063008626302
+        ],
+        "asked_predicate": "away_from"
+      },
+      "basic_contrast": -0.625,
+      "hall_contrast": -0.75,
+      "basic_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      },
+      "hall_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      }
+    },
+    {
+      "item_index": 170,
+      "basic_q": "Does an antelope jump front a monkey in the video?",
+      "hall_q": "Does an antelope jump back a monkey in the video?",
+      "basic_pred": "yes",
+      "hall_pred": "yes",
+      "basic_ok": true,
+      "hall_ok": false,
+      "pair_ok": false,
+      "prev_basic": "yes",
+      "prev_hall": "yes",
+      "prev_pair_ok": false,
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "scheme": "s2_axis",
+        "blur_radius": 2.0
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "scheme": "s2_axis",
+        "blur_radius": 2.0
+      },
+      "basic_contrast": -0.125,
+      "hall_contrast": 0.375,
+      "basic_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      },
+      "hall_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      }
+    },
+    {
+      "item_index": 173,
+      "basic_q": "Does a bird jump toward a bird in the video?",
+      "hall_q": "Does a bird jump away from a bird in the video?",
+      "basic_pred": "no",
+      "hall_pred": "no",
+      "basic_ok": false,
+      "hall_ok": true,
+      "pair_ok": false,
+      "prev_basic": "no",
+      "prev_hall": "no",
+      "prev_pair_ok": false,
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "scheme": "s2_axis",
+        "blur_radius": 2.0
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "l3_light_blur",
+        "cd_tier": "L3",
+        "scheme": "s2_axis",
+        "blur_radius": 2.0
+      },
+      "basic_contrast": -0.25,
+      "hall_contrast": 0.125,
+      "basic_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      },
+      "hall_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      }
+    },
+    {
+      "item_index": 187,
+      "basic_q": "Does a person sit front of a dog in the video?",
+      "hall_q": "Does a person sit back of a dog in the video?",
+      "basic_pred": "no",
+      "hall_pred": "yes",
+      "basic_ok": false,
+      "hall_ok": false,
+      "pair_ok": false,
+      "prev_basic": "no",
+      "prev_hall": "yes",
+      "prev_pair_ok": false,
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "flip_union_vertical",
+        "cd_tier": "L1",
+        "scheme": "s2_axis",
+        "mask_box": [
+          0.2870396375656128,
+          0.1301939222547743,
+          0.7277264595031738,
+          0.9233930799696181
+        ],
+        "mask_boxes": [
+          [
+            0.2870396375656128,
+            0.1301939222547743,
+            0.7277264595031738,
+            0.9233930799696181
+          ],
+          [
+            0.27639312744140626,
+            0.19343143039279515,
+            0.6782962799072265,
+            0.8845287746853299
+          ]
+        ],
+        "union_box": [
+          0.27639312744140626,
+          0.1301939222547743,
+          0.7277264595031738,
+          0.9233930799696181
+        ],
+        "asked_predicate": "in_front_of"
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "flip_union_vertical",
+        "cd_tier": "L1",
+        "scheme": "s2_axis",
+        "mask_box": [
+          0.2870396375656128,
+          0.1301939222547743,
+          0.7277264595031738,
+          0.9233930799696181
+        ],
+        "mask_boxes": [
+          [
+            0.2870396375656128,
+            0.1301939222547743,
+            0.7277264595031738,
+            0.9233930799696181
+          ],
+          [
+            0.27639312744140626,
+            0.19343143039279515,
+            0.6782962799072265,
+            0.8845287746853299
+          ]
+        ],
+        "union_box": [
+          0.27639312744140626,
+          0.1301939222547743,
+          0.7277264595031738,
+          0.9233930799696181
+        ],
+        "asked_predicate": "behind"
+      },
+      "basic_contrast": 0.875,
+      "hall_contrast": 3.5,
+      "basic_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      },
+      "hall_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      }
+    },
+    {
+      "item_index": 193,
+      "basic_q": "Does a dog walk left a person in the video?",
+      "hall_q": "Does a dog walk right a person in the video?",
+      "basic_pred": "no",
+      "hall_pred": "no",
+      "basic_ok": false,
+      "hall_ok": true,
+      "pair_ok": false,
+      "prev_basic": "yes",
+      "prev_hall": "yes",
+      "prev_pair_ok": false,
+      "basic_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "flip_union_horizontal",
+        "cd_tier": "L1",
+        "scheme": "s2_axis",
+        "mask_box": [
+          0.2091036319732666,
+          0.3044369167751736,
+          0.5391420841217041,
+          0.6337810940212674
+        ],
+        "mask_boxes": [
+          [
+            0.2091036319732666,
+            0.3044369167751736,
+            0.5391420841217041,
+            0.6337810940212674
+          ],
+          [
+            0.3921502590179443,
+            0.04095509847005208,
+            0.5709958553314209,
+            0.4999291314019097
+          ]
+        ],
+        "union_box": [
+          0.2091036319732666,
+          0.04095509847005208,
+          0.5709958553314209,
+          0.6337810940212674
+        ],
+        "asked_predicate": "left_of"
+      },
+      "hall_meta": {
+        "question_mode": "spatial",
+        "cd_mode": "spatial",
+        "applied": true,
+        "reason": "flip_union_horizontal",
+        "cd_tier": "L1",
+        "scheme": "s2_axis",
+        "mask_box": [
+          0.2091036319732666,
+          0.3044369167751736,
+          0.5391420841217041,
+          0.6337810940212674
+        ],
+        "mask_boxes": [
+          [
+            0.2091036319732666,
+            0.3044369167751736,
+            0.5391420841217041,
+            0.6337810940212674
+          ],
+          [
+            0.3921502590179443,
+            0.04095509847005208,
+            0.5709958553314209,
+            0.4999291314019097
+          ]
+        ],
+        "union_box": [
+          0.2091036319732666,
+          0.04095509847005208,
+          0.5709958553314209,
+          0.6337810940212674
+        ],
+        "asked_predicate": "right_of"
+      },
+      "basic_contrast": -0.375,
+      "hall_contrast": -0.125,
+      "basic_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      },
+      "hall_score": {
+        "cd_disabled": null,
+        "gate_reason": null,
+        "expert_agrees": null,
+        "contrast": null
+      }
+    }
+  ]
+}

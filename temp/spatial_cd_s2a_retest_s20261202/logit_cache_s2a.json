@@ -1,0 +1,468 @@
+{
+  "scheme": "s2a",
+  "caches": [
+    {
+      "item_index": 86,
+      "basic": {
+        "mode": "fallback",
+        "fallback_pred": "yes",
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": false,
+          "reason": "skip_cd_support_protect",
+          "cd_tier": "skip",
+          "scheme": "s2_asymm",
+          "expert_agrees": true,
+          "vminus_policy": "support_z_plus_only",
+          "asked_predicate": "in_front_of",
+          "mask_boxes": [
+            [
+              4.746913909912109e-05,
+              0.2401777426401774,
+              0.3896681547164917,
+              0.7516122817993164
+            ],
+            [
+              0.0,
+              0.03443644841512044,
+              0.31833229064941404,
+              0.47725372314453124
+            ]
+          ]
+        },
+        "question": "Is the table in front of the sofa in the video?"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.25,
+          "no_logit_pos": 23.625,
+          "yes_logit_neg": 23.375,
+          "no_logit_neg": 23.125,
+          "max_logit_pos": 24.25
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "flip_union_vertical",
+          "cd_tier": "L1",
+          "scheme": "s2_asymm",
+          "expert_agrees": false,
+          "mask_box": [
+            4.746913909912109e-05,
+            0.2401777426401774,
+            0.3896681547164917,
+            0.7516122817993164
+          ],
+          "mask_boxes": [
+            [
+              4.746913909912109e-05,
+              0.2401777426401774,
+              0.3896681547164917,
+              0.7516122817993164
+            ],
+            [
+              0.0,
+              0.03443644841512044,
+              0.31833229064941404,
+              0.47725372314453124
+            ]
+          ],
+          "union_box": [
+            0.0,
+            0.03443644841512044,
+            0.3896681547164917,
+            0.7516122817993164
+          ],
+          "asked_predicate": "behind",
+          "vminus_policy": "conflict_flip"
+        },
+        "question": "Is the table behind the sofa in the video?"
+      }
+    },
+    {
+      "item_index": 156,
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 26.5,
+          "no_logit_pos": 24.25,
+          "yes_logit_neg": 26.5,
+          "no_logit_neg": 24.0,
+          "max_logit_pos": 26.5
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "l3_light_blur",
+          "cd_tier": "L3",
+          "scheme": "s2_asymm",
+          "expert_agrees": null,
+          "blur_radius": 2.0
+        },
+        "question": "Does a person stand behind a dog in the video?"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 25.75,
+          "no_logit_pos": 23.75,
+          "yes_logit_neg": 25.875,
+          "no_logit_neg": 23.625,
+          "max_logit_pos": 25.75
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "l3_light_blur",
+          "cd_tier": "L3",
+          "scheme": "s2_asymm",
+          "expert_agrees": null,
+          "blur_radius": 2.0
+        },
+        "question": "Does a person stand infront a dog in the video?"
+      }
+    },
+    {
+      "item_index": 167,
+      "basic": {
+        "mode": "fallback",
+        "fallback_pred": "yes",
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": false,
+          "reason": "skip_cd_support_protect",
+          "cd_tier": "skip",
+          "scheme": "s2_asymm",
+          "expert_agrees": true,
+          "vminus_policy": "support_z_plus_only",
+          "asked_predicate": "toward",
+          "mask_boxes": [
+            [
+              0.23130488395690918,
+              0.15502938164605035,
+              0.4206657409667969,
+              0.4839063008626302
+            ],
+            [
+              0.1713608145713806,
+              0.2588486141628689,
+              0.3815173625946045,
+              0.4456097496880425
+            ]
+          ]
+        },
+        "question": "Does a red panda walk toward a red panda in the video?"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.75,
+          "no_logit_pos": 24.75,
+          "yes_logit_neg": 25.375,
+          "no_logit_neg": 24.625,
+          "max_logit_pos": 24.75
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "flip_union_vertical",
+          "cd_tier": "L1",
+          "scheme": "s2_asymm",
+          "expert_agrees": false,
+          "mask_box": [
+            0.23130488395690918,
+            0.15502938164605035,
+            0.4206657409667969,
+            0.4839063008626302
+          ],
+          "mask_boxes": [
+            [
+              0.23130488395690918,
+              0.15502938164605035,
+              0.4206657409667969,
+              0.4839063008626302
+            ],
+            [
+              0.1713608145713806,
+              0.2588486141628689,
+              0.3815173625946045,
+              0.4456097496880425
+            ]
+          ],
+          "union_box": [
+            0.1713608145713806,
+            0.15502938164605035,
+            0.4206657409667969,
+            0.4839063008626302
+          ],
+          "asked_predicate": "away_from",
+          "vminus_policy": "conflict_flip"
+        },
+        "question": "Does a red panda walk away a red panda in the video?"
+      }
+    },
+    {
+      "item_index": 170,
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.125,
+          "no_logit_pos": 23.125,
+          "yes_logit_neg": 25.375,
+          "no_logit_neg": 24.25,
+          "max_logit_pos": 24.125
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "l3_light_blur",
+          "cd_tier": "L3",
+          "scheme": "s2_asymm",
+          "expert_agrees": null,
+          "blur_radius": 2.0
+        },
+        "question": "Does an antelope jump front a monkey in the video?"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.25,
+          "no_logit_pos": 23.5,
+          "yes_logit_neg": 24.75,
+          "no_logit_neg": 24.375,
+          "max_logit_pos": 24.25
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "l3_light_blur",
+          "cd_tier": "L3",
+          "scheme": "s2_asymm",
+          "expert_agrees": null,
+          "blur_radius": 2.0
+        },
+        "question": "Does an antelope jump back a monkey in the video?"
+      }
+    },
+    {
+      "item_index": 173,
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.75,
+          "no_logit_pos": 25.25,
+          "yes_logit_neg": 24.875,
+          "no_logit_neg": 25.125,
+          "max_logit_pos": 25.25
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "l3_light_blur",
+          "cd_tier": "L3",
+          "scheme": "s2_asymm",
+          "expert_agrees": null,
+          "blur_radius": 2.0
+        },
+        "question": "Does a bird jump toward a bird in the video?"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.625,
+          "no_logit_pos": 25.375,
+          "yes_logit_neg": 24.625,
+          "no_logit_neg": 25.5,
+          "max_logit_pos": 25.375
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "l3_light_blur",
+          "cd_tier": "L3",
+          "scheme": "s2_asymm",
+          "expert_agrees": null,
+          "blur_radius": 2.0
+        },
+        "question": "Does a bird jump away from a bird in the video?"
+      }
+    },
+    {
+      "item_index": 187,
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.875,
+          "no_logit_pos": 26.0,
+          "yes_logit_neg": 24.5,
+          "no_logit_neg": 26.25,
+          "max_logit_pos": 26.0
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_object_boxes",
+          "cd_tier": "L1",
+          "scheme": "s2_asymm",
+          "expert_agrees": null,
+          "mask_box": [
+            0.2870396614074707,
+            0.13019383748372396,
+            0.7277264595031738,
+            0.9233930799696181
+          ],
+          "mask_boxes": [
+            [
+              0.2870396614074707,
+              0.13019383748372396,
+              0.7277264595031738,
+              0.9233930799696181
+            ],
+            [
+              0.27639310359954833,
+              0.19343143039279515,
+              0.6782962799072265,
+              0.8845287746853299
+            ]
+          ],
+          "vminus_policy": "unknown_dual_mask"
+        },
+        "question": "Does a person sit front of a dog in the video?"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 27.0,
+          "no_logit_pos": 25.125,
+          "yes_logit_neg": 24.625,
+          "no_logit_neg": 25.875,
+          "max_logit_pos": 27.0
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_object_boxes",
+          "cd_tier": "L1",
+          "scheme": "s2_asymm",
+          "expert_agrees": null,
+          "mask_box": [
+            0.2870396614074707,
+            0.13019383748372396,
+            0.7277264595031738,
+            0.9233930799696181
+          ],
+          "mask_boxes": [
+            [
+              0.2870396614074707,
+              0.13019383748372396,
+              0.7277264595031738,
+              0.9233930799696181
+            ],
+            [
+              0.27639310359954833,
+              0.19343143039279515,
+              0.6782962799072265,
+              0.8845287746853299
+            ]
+          ],
+          "vminus_policy": "unknown_dual_mask"
+        },
+        "question": "Does a person sit back of a dog in the video?"
+      }
+    },
+    {
+      "item_index": 193,
+      "basic": {
+        "mode": "fallback",
+        "fallback_pred": "no",
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": false,
+          "reason": "skip_cd_support_protect",
+          "cd_tier": "skip",
+          "scheme": "s2_asymm",
+          "expert_agrees": true,
+          "vminus_policy": "support_z_plus_only",
+          "asked_predicate": "left_of",
+          "mask_boxes": [
+            [
+              0.20910367965698243,
+              0.3044369167751736,
+              0.5391420841217041,
+              0.6337810940212674
+            ],
+            [
+              0.3921502590179443,
+              0.04095505608452691,
+              0.5709958553314209,
+              0.49992908901638455
+            ]
+          ]
+        },
+        "question": "Does a dog walk left a person in the video?"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.625,
+          "no_logit_pos": 24.625,
+          "yes_logit_neg": 24.75,
+          "no_logit_neg": 24.625,
+          "max_logit_pos": 24.625
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "flip_union_horizontal",
+          "cd_tier": "L1",
+          "scheme": "s2_asymm",
+          "expert_agrees": false,
+          "mask_box": [
+            0.20910367965698243,
+            0.3044369167751736,
+            0.5391420841217041,
+            0.6337810940212674
+          ],
+          "mask_boxes": [
+            [
+              0.20910367965698243,
+              0.3044369167751736,
+              0.5391420841217041,
+              0.6337810940212674
+            ],
+            [
+              0.3921502590179443,
+              0.04095505608452691,
+              0.5709958553314209,
+              0.49992908901638455
+            ]
+          ],
+          "union_box": [
+            0.20910367965698243,
+            0.04095505608452691,
+            0.5709958553314209,
+            0.6337810940212674
+          ],
+          "asked_predicate": "right_of",
+          "vminus_policy": "conflict_flip"
+        },
+        "question": "Does a dog walk right a person in the video?"
+      }
+    }
+  ]
+}

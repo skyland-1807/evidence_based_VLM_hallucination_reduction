@@ -1,0 +1,31 @@
+{
+  "indices": [
+    86,
+    156,
+    167,
+    170,
+    173,
+    187,
+    193
+  ],
+  "dualbox_on_errors": {
+    "n": 7,
+    "n_pair_ok": 0,
+    "n_hall_ok": 1,
+    "n_basic_ok": 5
+  },
+  "schemes": {
+    "s2a": {
+      "scheme": "s2a",
+      "n_items": 7,
+      "n_pair_ok": 1,
+      "n_basic_ok": 4,
+      "n_hall_ok": 3,
+      "n_pair_gain_vs_dualbox": 1,
+      "n_pair_loss_vs_dualbox": 0,
+      "n_hall_gain_vs_dualbox": 2,
+      "hall_contrast_negative": 3,
+      "s3_cd_disabled_hall": 0
+    }
+  }
+}

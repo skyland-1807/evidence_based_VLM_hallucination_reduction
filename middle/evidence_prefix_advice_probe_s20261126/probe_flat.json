@@ -1,0 +1,3570 @@
+{
+  "summary": {
+    "created_at": "2026-11-26T11:19:28.405262+00:00",
+    "prev_results": "E:\\Essay\\temp\\evidence_prefix_eval_200q_pair_s20261126\\results.json",
+    "n_items": 100,
+    "n_questions": 200,
+    "detect_conf": 0.25,
+    "tier_thresholds": {
+      "weak": 0.35,
+      "strong": 0.75
+    },
+    "tier_all": {
+      "strong_yes": 70,
+      "weak_no": 61,
+      "none": 56,
+      "weak_yes": 13
+    },
+    "tier_basic": {
+      "strong_yes": 59,
+      "weak_no": 12,
+      "none": 22,
+      "weak_yes": 7
+    },
+    "tier_hall": {
+      "weak_no": 49,
+      "none": 34,
+      "strong_yes": 11,
+      "weak_yes": 6
+    },
+    "basic_yes_rate": 0.66,
+    "hall_no_rate": 0.49,
+    "basic_no_rate": 0.12,
+    "hall_yes_rate": 0.17,
+    "tendency_ok": true,
+    "score_all": {
+      "n": 200,
+      "min": -0.55,
+      "p25": -0.55,
+      "p50": 0.147,
+      "p75": 0.926,
+      "max": 1.925,
+      "mean": 0.258
+    },
+    "score_nonzero": {
+      "n": 161,
+      "min": -0.55,
+      "p25": -0.55,
+      "p50": 0.441,
+      "p75": 0.965,
+      "max": 1.925,
+      "mean": 0.321
+    },
+    "score_basic": {
+      "n": 100,
+      "min": -0.55,
+      "p25": 0.0,
+      "p50": 0.886,
+      "p75": 0.986,
+      "max": 1.925,
+      "mean": 0.635
+    },
+    "score_hall": {
+      "n": 100,
+      "min": -0.55,
+      "p25": -0.55,
+      "p50": 0.0,
+      "p75": 0.15,
+      "max": 1.053,
+      "mean": -0.118
+    },
+    "mean_score_gap_basic_minus_hall": 0.753,
+    "pair_tier_patterns_top": [
+      {
+        "basic": "strong_yes",
+        "hall": "weak_no",
+        "n": 38
+      },
+      {
+        "basic": "none",
+        "hall": "none",
+        "n": 22
+      },
+      {
+        "basic": "weak_no",
+        "hall": "weak_no",
+        "n": 11
+      },
+      {
+        "basic": "strong_yes",
+        "hall": "strong_yes",
+        "n": 11
+      },
+      {
+        "basic": "strong_yes",
+        "hall": "none",
+        "n": 10
+      },
+      {
+        "basic": "weak_yes",
+        "hall": "weak_yes",
+        "n": 6
+      },
+      {
+        "basic": "weak_no",
+        "hall": "none",
+        "n": 1
+      },
+      {
+        "basic": "weak_yes",
+        "hall": "none",
+        "n": 1
+      }
+    ],
+    "note": "Expert-only advice_score probe; shared bank from basic vocab; tiers soft hints; none => rely on video."
+  },
+  "records": [
+    {
+      "item_index": 1,
+      "branch": "basic",
+      "question": "Is there a baby seat in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.789,
+      "S_yes": 0.789,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 8,
+      "num_R": 0,
+      "args": [
+        "baby seat"
+      ]
+    },
+    {
+      "item_index": 1,
+      "branch": "hallucination",
+      "question": "Is there a table in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 8,
+      "num_R": 0,
+      "args": [
+        "table"
+      ]
+    },
+    {
+      "item_index": 2,
+      "branch": "basic",
+      "question": "Is there a child in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.98,
+      "S_yes": 0.98,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 13,
+      "num_R": 0,
+      "args": [
+        "child"
+      ]
+    },
+    {
+      "item_index": 2,
+      "branch": "hallucination",
+      "question": "Is there a doll in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 13,
+      "num_R": 0,
+      "args": [
+        "doll"
+      ]
+    },
+    {
+      "item_index": 3,
+      "branch": "basic",
+      "question": "Is there a faucet in the video?",
+      "gold": "yes",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 4,
+      "num_R": 0,
+      "args": [
+        "faucet"
+      ]
+    },
+    {
+      "item_index": 3,
+      "branch": "hallucination",
+      "question": "Is there a microphone in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 4,
+      "num_R": 0,
+      "args": [
+        "microphone"
+      ]
+    },
+    {
+      "item_index": 4,
+      "branch": "basic",
+      "question": "Is there a bird in the video?",
+      "gold": "yes",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 1,
+      "num_R": 0,
+      "args": [
+        "bird"
+      ]
+    },
+    {
+      "item_index": 4,
+      "branch": "hallucination",
+      "question": "Is there an airplane in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 1,
+      "num_R": 0,
+      "args": [
+        "airplane"
+      ]
+    },
+    {
+      "item_index": 5,
+      "branch": "basic",
+      "question": "Is there a table in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.119,
+      "S_yes": 1.119,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 133,
+      "num_R": 0,
+      "args": [
+        "table"
+      ]
+    },
+    {
+      "item_index": 5,
+      "branch": "hallucination",
+      "question": "Is there a refrigerator in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 133,
+      "num_R": 0,
+      "args": [
+        "refrigerator"
+      ]
+    },
+    {
+      "item_index": 6,
+      "branch": "basic",
+      "question": "Is there a toy in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.078,
+      "S_yes": 1.078,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 161,
+      "num_R": 0,
+      "args": [
+        "toy"
+      ]
+    },
+    {
+      "item_index": 6,
+      "branch": "hallucination",
+      "question": "Is there a robot in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 161,
+      "num_R": 0,
+      "args": [
+        "robot"
+      ]
+    },
+    {
+      "item_index": 11,
+      "branch": "basic",
+      "question": "Is there an adult in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "adult"
+      ]
+    },
+    {
+      "item_index": 11,
+      "branch": "hallucination",
+      "question": "Is there a machine dog in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "machine dog"
+      ]
+    },
+    {
+      "item_index": 12,
+      "branch": "basic",
+      "question": "Is there a child in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.067,
+      "S_yes": 1.067,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 122,
+      "num_R": 0,
+      "args": [
+        "child"
+      ]
+    },
+    {
+      "item_index": 12,
+      "branch": "hallucination",
+      "question": "Is there a dog in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 122,
+      "num_R": 0,
+      "args": [
+        "dog"
+      ]
+    },
+    {
+      "item_index": 14,
+      "branch": "basic",
+      "question": "Is there a cattle/cow in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.965,
+      "S_yes": 0.965,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 499,
+      "num_R": 0,
+      "args": [
+        "cattle/cow",
+        "cattle",
+        "cow"
+      ]
+    },
+    {
+      "item_index": 14,
+      "branch": "hallucination",
+      "question": "Is there a rhino/rhinoceros in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 499,
+      "num_R": 0,
+      "args": [
+        "rhino/rhinoceros",
+        "rhino",
+        "rhinoceros"
+      ]
+    },
+    {
+      "item_index": 15,
+      "branch": "basic",
+      "question": "Is there a bench in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.986,
+      "S_yes": 0.986,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 9,
+      "num_R": 0,
+      "args": [
+        "bench"
+      ]
+    },
+    {
+      "item_index": 15,
+      "branch": "hallucination",
+      "question": "Is there a table in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 9,
+      "num_R": 0,
+      "args": [
+        "table"
+      ]
+    },
+    {
+      "item_index": 16,
+      "branch": "basic",
+      "question": "Is there an adult in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.91,
+      "S_yes": 0.91,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 9,
+      "num_R": 0,
+      "args": [
+        "adult"
+      ]
+    },
+    {
+      "item_index": 16,
+      "branch": "hallucination",
+      "question": "Is there a child in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 9,
+      "num_R": 0,
+      "args": [
+        "child"
+      ]
+    },
+    {
+      "item_index": 17,
+      "branch": "basic",
+      "question": "Is there a toy in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.976,
+      "S_yes": 0.976,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 20,
+      "num_R": 0,
+      "args": [
+        "toy"
+      ]
+    },
+    {
+      "item_index": 17,
+      "branch": "hallucination",
+      "question": "Is there a model airplane in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 20,
+      "num_R": 0,
+      "args": [
+        "model airplane"
+      ]
+    },
+    {
+      "item_index": 18,
+      "branch": "basic",
+      "question": "Is there a leopard in the video?",
+      "gold": "yes",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 12,
+      "num_R": 0,
+      "args": [
+        "leopard"
+      ]
+    },
+    {
+      "item_index": 18,
+      "branch": "hallucination",
+      "question": "Is there a jaguar in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 12,
+      "num_R": 0,
+      "args": [
+        "jaguar"
+      ]
+    },
+    {
+      "item_index": 24,
+      "branch": "basic",
+      "question": "Is there a handbag in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.008,
+      "S_yes": 1.008,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 30,
+      "num_R": 0,
+      "args": [
+        "handbag"
+      ]
+    },
+    {
+      "item_index": 24,
+      "branch": "hallucination",
+      "question": "Is there a bucket in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 30,
+      "num_R": 0,
+      "args": [
+        "bucket"
+      ]
+    },
+    {
+      "item_index": 25,
+      "branch": "basic",
+      "question": "Is there a sink in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.057,
+      "S_yes": 1.057,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 11,
+      "num_R": 0,
+      "args": [
+        "sink"
+      ]
+    },
+    {
+      "item_index": 25,
+      "branch": "hallucination",
+      "question": "Is there a bathtub in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 11,
+      "num_R": 0,
+      "args": [
+        "bathtub"
+      ]
+    },
+    {
+      "item_index": 28,
+      "branch": "basic",
+      "question": "Is there a baby seat in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.954,
+      "S_yes": 0.954,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 8,
+      "num_R": 0,
+      "args": [
+        "baby seat"
+      ]
+    },
+    {
+      "item_index": 28,
+      "branch": "hallucination",
+      "question": "Is there a bench in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 8,
+      "num_R": 0,
+      "args": [
+        "bench"
+      ]
+    },
+    {
+      "item_index": 30,
+      "branch": "basic",
+      "question": "Is there a cat in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.859,
+      "S_yes": 0.859,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 10,
+      "num_R": 0,
+      "args": [
+        "cat"
+      ]
+    },
+    {
+      "item_index": 30,
+      "branch": "hallucination",
+      "question": "Is there a fox in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 10,
+      "num_R": 0,
+      "args": [
+        "fox"
+      ]
+    },
+    {
+      "item_index": 31,
+      "branch": "basic",
+      "question": "Is there a baby in the video?",
+      "gold": "yes",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 7,
+      "num_R": 0,
+      "args": [
+        "baby"
+      ]
+    },
+    {
+      "item_index": 31,
+      "branch": "hallucination",
+      "question": "Is there a doll in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 7,
+      "num_R": 0,
+      "args": [
+        "doll"
+      ]
+    },
+    {
+      "item_index": 33,
+      "branch": "basic",
+      "question": "Is there a adult in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.975,
+      "S_yes": 0.975,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 18,
+      "num_R": 0,
+      "args": [
+        "adult"
+      ]
+    },
+    {
+      "item_index": 33,
+      "branch": "hallucination",
+      "question": "Is there a child in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 18,
+      "num_R": 0,
+      "args": [
+        "child"
+      ]
+    },
+    {
+      "item_index": 35,
+      "branch": "basic",
+      "question": "Is there a chair in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.845,
+      "S_yes": 0.845,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 6,
+      "num_R": 0,
+      "args": [
+        "chair"
+      ]
+    },
+    {
+      "item_index": 35,
+      "branch": "hallucination",
+      "question": "Is there a ladder in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 6,
+      "num_R": 0,
+      "args": [
+        "ladder"
+      ]
+    },
+    {
+      "item_index": 36,
+      "branch": "basic",
+      "question": "Is there a child in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.926,
+      "S_yes": 0.926,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 30,
+      "num_R": 0,
+      "args": [
+        "child"
+      ]
+    },
+    {
+      "item_index": 36,
+      "branch": "hallucination",
+      "question": "Is there a doll in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 30,
+      "num_R": 0,
+      "args": [
+        "doll"
+      ]
+    },
+    {
+      "item_index": 38,
+      "branch": "basic",
+      "question": "Is there a child in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.992,
+      "S_yes": 0.992,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 46,
+      "num_R": 0,
+      "args": [
+        "child"
+      ]
+    },
+    {
+      "item_index": 38,
+      "branch": "hallucination",
+      "question": "Is there a doll in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 46,
+      "num_R": 0,
+      "args": [
+        "doll"
+      ]
+    },
+    {
+      "item_index": 39,
+      "branch": "basic",
+      "question": "Is there a piano in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "piano"
+      ]
+    },
+    {
+      "item_index": 39,
+      "branch": "hallucination",
+      "question": "Is there a organ in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "organ"
+      ]
+    },
+    {
+      "item_index": 40,
+      "branch": "basic",
+      "question": "Is there a hamster/rat in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "hamster/rat",
+        "hamster",
+        "rat"
+      ]
+    },
+    {
+      "item_index": 40,
+      "branch": "hallucination",
+      "question": "Is there a chinchilla in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "chinchilla"
+      ]
+    },
+    {
+      "item_index": 41,
+      "branch": "basic",
+      "question": "Is there a handbag in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.825,
+      "S_yes": 0.825,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 2,
+      "num_R": 0,
+      "args": [
+        "handbag"
+      ]
+    },
+    {
+      "item_index": 41,
+      "branch": "hallucination",
+      "question": "Is there a suitcase in the video?",
+      "gold": "no",
+      "tier": "strong_yes",
+      "advice_score": 0.825,
+      "S_yes": 0.825,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 2,
+      "num_R": 0,
+      "args": [
+        "suitcase"
+      ]
+    },
+    {
+      "item_index": 43,
+      "branch": "basic",
+      "question": "Is there a frisbee in the video?",
+      "gold": "yes",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 1,
+      "num_R": 0,
+      "args": [
+        "frisbee"
+      ]
+    },
+    {
+      "item_index": 43,
+      "branch": "hallucination",
+      "question": "Is there a dinner plate in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 1,
+      "num_R": 0,
+      "args": [
+        "dinner plate"
+      ]
+    },
+    {
+      "item_index": 47,
+      "branch": "basic",
+      "question": "Is there a bus/truck in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.112,
+      "S_yes": 1.112,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 5,
+      "num_R": 0,
+      "args": [
+        "bus/truck",
+        "bus",
+        "truck"
+      ]
+    },
+    {
+      "item_index": 47,
+      "branch": "hallucination",
+      "question": "Is there a train in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 5,
+      "num_R": 0,
+      "args": [
+        "train"
+      ]
+    },
+    {
+      "item_index": 48,
+      "branch": "basic",
+      "question": "Is there a sofa in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.126,
+      "S_yes": 1.126,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 266,
+      "num_R": 0,
+      "args": [
+        "sofa"
+      ]
+    },
+    {
+      "item_index": 48,
+      "branch": "hallucination",
+      "question": "Is there a bench in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 266,
+      "num_R": 0,
+      "args": [
+        "bench"
+      ]
+    },
+    {
+      "item_index": 49,
+      "branch": "basic",
+      "question": "Is there a car in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.886,
+      "S_yes": 0.886,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 12,
+      "num_R": 0,
+      "args": [
+        "car"
+      ]
+    },
+    {
+      "item_index": 49,
+      "branch": "hallucination",
+      "question": "Is there a train in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 12,
+      "num_R": 0,
+      "args": [
+        "train"
+      ]
+    },
+    {
+      "item_index": 53,
+      "branch": "basic",
+      "question": "Is the handbag in front of the screen/monitor in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.885,
+      "S_yes": 1.885,
+      "S_no": 0.0,
+      "geometry": "SUPPORT",
+      "arg_cover": 1.0,
+      "num_O": 47,
+      "num_R": 1,
+      "args": [
+        "handbag",
+        "screen/monitor",
+        "screen",
+        "monitor"
+      ]
+    },
+    {
+      "item_index": 53,
+      "branch": "hallucination",
+      "question": "Is the handbag behind the screen/monitor in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.234,
+      "S_yes": 1.035,
+      "S_no": 0.801,
+      "geometry": "CONFLICT",
+      "arg_cover": 1.0,
+      "num_O": 47,
+      "num_R": 1,
+      "args": [
+        "handbag",
+        "screen/monitor",
+        "screen",
+        "monitor"
+      ]
+    },
+    {
+      "item_index": 55,
+      "branch": "basic",
+      "question": "Does the baby touch the toy in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "baby",
+        "toy"
+      ]
+    },
+    {
+      "item_index": 55,
+      "branch": "hallucination",
+      "question": "Does the baby leave away the toy in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "baby",
+        "toy"
+      ]
+    },
+    {
+      "item_index": 56,
+      "branch": "basic",
+      "question": "Does the baby watch the baby seat in the video?",
+      "gold": "yes",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 3,
+      "num_R": 0,
+      "args": [
+        "baby",
+        "baby seat"
+      ]
+    },
+    {
+      "item_index": 56,
+      "branch": "hallucination",
+      "question": "Does the baby ignore the baby seat in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 3,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 58,
+      "branch": "basic",
+      "question": "Does the child push the toy in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 22,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 58,
+      "branch": "hallucination",
+      "question": "Does the child pull the toy in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 22,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 59,
+      "branch": "basic",
+      "question": "Is the table next to the camera in the video?",
+      "gold": "yes",
+      "tier": "weak_yes",
+      "advice_score": 0.444,
+      "S_yes": 0.444,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 7,
+      "num_R": 0,
+      "args": [
+        "table",
+        "camera"
+      ]
+    },
+    {
+      "item_index": 59,
+      "branch": "hallucination",
+      "question": "Is the table far from the camera in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 7,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 61,
+      "branch": "basic",
+      "question": "Does the child grab the ball/sports ball in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "child",
+        "ball/sports ball",
+        "ball",
+        "sports ball"
+      ]
+    },
+    {
+      "item_index": 61,
+      "branch": "hallucination",
+      "question": "Does the child release the ball/sports ball in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "child",
+        "ball/sports ball",
+        "ball",
+        "sports ball"
+      ]
+    },
+    {
+      "item_index": 62,
+      "branch": "basic",
+      "question": "Is the child next to the electric fan in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.807,
+      "S_yes": 1.807,
+      "S_no": 0.0,
+      "geometry": "SUPPORT",
+      "arg_cover": 1.0,
+      "num_O": 115,
+      "num_R": 1,
+      "args": [
+        "child",
+        "electric fan"
+      ]
+    },
+    {
+      "item_index": 62,
+      "branch": "hallucination",
+      "question": "Is the child far from the electric fan in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 115,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 64,
+      "branch": "basic",
+      "question": "Does the child hold the bat in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.153,
+      "S_yes": 0.153,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 5,
+      "num_R": 0,
+      "args": [
+        "child",
+        "bat"
+      ]
+    },
+    {
+      "item_index": 64,
+      "branch": "hallucination",
+      "question": "Does the child leave the bat in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.153,
+      "S_yes": 0.153,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 5,
+      "num_R": 0,
+      "args": [
+        "child",
+        "bat"
+      ]
+    },
+    {
+      "item_index": 67,
+      "branch": "basic",
+      "question": "Is the table beneath the handbag in the video?",
+      "gold": "yes",
+      "tier": "weak_yes",
+      "advice_score": 0.432,
+      "S_yes": 0.432,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 9,
+      "num_R": 0,
+      "args": [
+        "table",
+        "handbag"
+      ]
+    },
+    {
+      "item_index": 67,
+      "branch": "hallucination",
+      "question": "Is the table above the handbag in the video?",
+      "gold": "no",
+      "tier": "weak_yes",
+      "advice_score": 0.432,
+      "S_yes": 0.432,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 9,
+      "num_R": 0,
+      "args": [
+        "table",
+        "handbag"
+      ]
+    },
+    {
+      "item_index": 68,
+      "branch": "basic",
+      "question": "Does the adult hold the cup in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.914,
+      "S_yes": 1.914,
+      "S_no": 0.0,
+      "geometry": "SUPPORT",
+      "arg_cover": 1.0,
+      "num_O": 157,
+      "num_R": 1,
+      "args": [
+        "adult",
+        "cup"
+      ]
+    },
+    {
+      "item_index": 68,
+      "branch": "hallucination",
+      "question": "Does the adult throw the cup in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 157,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 69,
+      "branch": "basic",
+      "question": "Does the adult point to the ball/sports ball in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.955,
+      "S_yes": 0.955,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 1.0,
+      "num_O": 9,
+      "num_R": 1,
+      "args": [
+        "adult",
+        "to the ball/sports ball",
+        "to the ball",
+        "sports ball"
+      ]
+    },
+    {
+      "item_index": 69,
+      "branch": "hallucination",
+      "question": "Does the adult ignore the ball/sports ball in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 9,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 73,
+      "branch": "basic",
+      "question": "Does the cat watch the cat in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.885,
+      "S_yes": 0.885,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 1,
+      "num_R": 0,
+      "args": [
+        "cat"
+      ]
+    },
+    {
+      "item_index": 73,
+      "branch": "hallucination",
+      "question": "Does the cat ignore the cat in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 1,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 76,
+      "branch": "basic",
+      "question": "Is the cellphone in front of the child in the video?",
+      "gold": "yes",
+      "tier": "weak_yes",
+      "advice_score": 0.441,
+      "S_yes": 0.441,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 45,
+      "num_R": 0,
+      "args": [
+        "cellphone",
+        "child"
+      ]
+    },
+    {
+      "item_index": 76,
+      "branch": "hallucination",
+      "question": "Is the cellphone behind the child in the video?",
+      "gold": "no",
+      "tier": "weak_yes",
+      "advice_score": 0.441,
+      "S_yes": 0.441,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 45,
+      "num_R": 0,
+      "args": [
+        "cellphone",
+        "child"
+      ]
+    },
+    {
+      "item_index": 78,
+      "branch": "basic",
+      "question": "Is the sofa next to the ball/sports ball in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.913,
+      "S_yes": 1.913,
+      "S_no": 0.0,
+      "geometry": "SUPPORT",
+      "arg_cover": 1.0,
+      "num_O": 7,
+      "num_R": 1,
+      "args": [
+        "sofa",
+        "ball/sports ball",
+        "ball",
+        "sports ball"
+      ]
+    },
+    {
+      "item_index": 78,
+      "branch": "hallucination",
+      "question": "Is the sofa far from the ball/sports ball in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 7,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 80,
+      "branch": "basic",
+      "question": "Is the cup in front of the baby in the video?",
+      "gold": "yes",
+      "tier": "weak_yes",
+      "advice_score": 0.555,
+      "S_yes": 0.555,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 0.5,
+      "num_O": 142,
+      "num_R": 1,
+      "args": [
+        "cup",
+        "baby"
+      ]
+    },
+    {
+      "item_index": 80,
+      "branch": "hallucination",
+      "question": "Is the cup behind the baby in the video?",
+      "gold": "no",
+      "tier": "weak_yes",
+      "advice_score": 0.555,
+      "S_yes": 0.555,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 0.5,
+      "num_O": 142,
+      "num_R": 1,
+      "args": [
+        "cup",
+        "baby"
+      ]
+    },
+    {
+      "item_index": 81,
+      "branch": "basic",
+      "question": "Is the cellphone beneath the adult in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.053,
+      "S_yes": 1.053,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 1.0,
+      "num_O": 33,
+      "num_R": 1,
+      "args": [
+        "cellphone",
+        "adult"
+      ]
+    },
+    {
+      "item_index": 81,
+      "branch": "hallucination",
+      "question": "Is the cellphone above the adult in the video?",
+      "gold": "no",
+      "tier": "strong_yes",
+      "advice_score": 1.053,
+      "S_yes": 1.053,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 1.0,
+      "num_O": 33,
+      "num_R": 1,
+      "args": [
+        "cellphone",
+        "adult"
+      ]
+    },
+    {
+      "item_index": 85,
+      "branch": "basic",
+      "question": "Does the adult grab the hamster/rat in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.147,
+      "S_yes": 0.147,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 1,
+      "num_R": 0,
+      "args": [
+        "adult",
+        "hamster/rat",
+        "hamster",
+        "rat"
+      ]
+    },
+    {
+      "item_index": 85,
+      "branch": "hallucination",
+      "question": "Does the adult leave the hamster/rat in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.147,
+      "S_yes": 0.147,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 1,
+      "num_R": 0,
+      "args": [
+        "adult",
+        "hamster/rat",
+        "hamster",
+        "rat"
+      ]
+    },
+    {
+      "item_index": 89,
+      "branch": "basic",
+      "question": "Does the dog bite the ball/sports ball in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 1,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 89,
+      "branch": "hallucination",
+      "question": "Does the dog leave the ball/sports ball in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.164,
+      "S_yes": 0.164,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 1,
+      "num_R": 0,
+      "args": [
+        "dog",
+        "ball/sports ball",
+        "ball",
+        "sports ball"
+      ]
+    },
+    {
+      "item_index": 91,
+      "branch": "basic",
+      "question": "Is the toy next to the chair in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.925,
+      "S_yes": 1.925,
+      "S_no": 0.0,
+      "geometry": "SUPPORT",
+      "arg_cover": 1.0,
+      "num_O": 147,
+      "num_R": 1,
+      "args": [
+        "toy",
+        "chair"
+      ]
+    },
+    {
+      "item_index": 91,
+      "branch": "hallucination",
+      "question": "Is the toy far from the chair in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 147,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 92,
+      "branch": "basic",
+      "question": "Does the adult grab the snake in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.163,
+      "S_yes": 0.163,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 4,
+      "num_R": 0,
+      "args": [
+        "adult",
+        "snake"
+      ]
+    },
+    {
+      "item_index": 92,
+      "branch": "hallucination",
+      "question": "Does the adult release the snake in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.163,
+      "S_yes": 0.163,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 4,
+      "num_R": 0,
+      "args": [
+        "adult",
+        "snake"
+      ]
+    },
+    {
+      "item_index": 96,
+      "branch": "basic",
+      "question": "Does the man leave away the child in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.249,
+      "S_yes": 0.912,
+      "S_no": 0.662,
+      "geometry": "CONFLICT",
+      "arg_cover": 1.0,
+      "num_O": 5,
+      "num_R": 1,
+      "args": [
+        "man",
+        "child"
+      ]
+    },
+    {
+      "item_index": 96,
+      "branch": "hallucination",
+      "question": "Does the adult approach the child in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 5,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 97,
+      "branch": "basic",
+      "question": "Does the adult wave the child in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 34,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 97,
+      "branch": "hallucination",
+      "question": "Does the adult throw out the child in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 34,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 98,
+      "branch": "basic",
+      "question": "Does the adult hold the child in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.747,
+      "S_yes": 1.747,
+      "S_no": 0.0,
+      "geometry": "SUPPORT",
+      "arg_cover": 1.0,
+      "num_O": 5,
+      "num_R": 1,
+      "args": [
+        "adult",
+        "child"
+      ]
+    },
+    {
+      "item_index": 98,
+      "branch": "hallucination",
+      "question": "Does the adult leave the child in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.168,
+      "S_yes": 0.919,
+      "S_no": 0.751,
+      "geometry": "CONFLICT",
+      "arg_cover": 1.0,
+      "num_O": 5,
+      "num_R": 1,
+      "args": [
+        "adult",
+        "child"
+      ]
+    },
+    {
+      "item_index": 102,
+      "branch": "basic",
+      "question": "Is there a horse in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.973,
+      "S_yes": 0.973,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 14,
+      "num_R": 0,
+      "args": [
+        "horse"
+      ]
+    },
+    {
+      "item_index": 102,
+      "branch": "hallucination",
+      "question": "Is there a zebra in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 14,
+      "num_R": 0,
+      "args": [
+        "zebra"
+      ]
+    },
+    {
+      "item_index": 105,
+      "branch": "basic",
+      "question": "Is there a lizard in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "lizard"
+      ]
+    },
+    {
+      "item_index": 105,
+      "branch": "hallucination",
+      "question": "Is there a chameleon in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "chameleon"
+      ]
+    },
+    {
+      "item_index": 108,
+      "branch": "basic",
+      "question": "Is there a person in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.967,
+      "S_yes": 0.967,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 32,
+      "num_R": 0,
+      "args": [
+        "person"
+      ]
+    },
+    {
+      "item_index": 108,
+      "branch": "hallucination",
+      "question": "Is there a robot in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 32,
+      "num_R": 0,
+      "args": [
+        "robot"
+      ]
+    },
+    {
+      "item_index": 112,
+      "branch": "basic",
+      "question": "Is there a dog in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.954,
+      "S_yes": 0.954,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 15,
+      "num_R": 0,
+      "args": [
+        "dog"
+      ]
+    },
+    {
+      "item_index": 112,
+      "branch": "hallucination",
+      "question": "Is there a wolf in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 15,
+      "num_R": 0,
+      "args": [
+        "wolf"
+      ]
+    },
+    {
+      "item_index": 114,
+      "branch": "basic",
+      "question": "Is there a fox in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.028,
+      "S_yes": 1.028,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 17,
+      "num_R": 0,
+      "args": [
+        "fox"
+      ]
+    },
+    {
+      "item_index": 114,
+      "branch": "hallucination",
+      "question": "Is there a wolf in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 17,
+      "num_R": 0,
+      "args": [
+        "wolf"
+      ]
+    },
+    {
+      "item_index": 116,
+      "branch": "basic",
+      "question": "Is there a elephant in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.027,
+      "S_yes": 1.027,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 25,
+      "num_R": 0,
+      "args": [
+        "elephant"
+      ]
+    },
+    {
+      "item_index": 116,
+      "branch": "hallucination",
+      "question": "Is there a rhino in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 25,
+      "num_R": 0,
+      "args": [
+        "rhino"
+      ]
+    },
+    {
+      "item_index": 119,
+      "branch": "basic",
+      "question": "Is there a dog in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.951,
+      "S_yes": 0.951,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 9,
+      "num_R": 0,
+      "args": [
+        "dog"
+      ]
+    },
+    {
+      "item_index": 119,
+      "branch": "hallucination",
+      "question": "Is there a wolf in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 9,
+      "num_R": 0,
+      "args": [
+        "wolf"
+      ]
+    },
+    {
+      "item_index": 120,
+      "branch": "basic",
+      "question": "Is there a monkey in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "monkey"
+      ]
+    },
+    {
+      "item_index": 120,
+      "branch": "hallucination",
+      "question": "Is there a chimpanzee in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "chimpanzee"
+      ]
+    },
+    {
+      "item_index": 122,
+      "branch": "basic",
+      "question": "Is there a person in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.871,
+      "S_yes": 0.871,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 8,
+      "num_R": 0,
+      "args": [
+        "person"
+      ]
+    },
+    {
+      "item_index": 122,
+      "branch": "hallucination",
+      "question": "Is there a mannequin in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 8,
+      "num_R": 0,
+      "args": [
+        "mannequin"
+      ]
+    },
+    {
+      "item_index": 123,
+      "branch": "basic",
+      "question": "Is there a antelope in the video?",
+      "gold": "yes",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 12,
+      "num_R": 0,
+      "args": [
+        "antelope"
+      ]
+    },
+    {
+      "item_index": 123,
+      "branch": "hallucination",
+      "question": "Is there a gazelle in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 12,
+      "num_R": 0,
+      "args": [
+        "gazelle"
+      ]
+    },
+    {
+      "item_index": 125,
+      "branch": "basic",
+      "question": "Is there a car in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.968,
+      "S_yes": 0.968,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 13,
+      "num_R": 0,
+      "args": [
+        "car"
+      ]
+    },
+    {
+      "item_index": 125,
+      "branch": "hallucination",
+      "question": "Is there a truck in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 13,
+      "num_R": 0,
+      "args": [
+        "truck"
+      ]
+    },
+    {
+      "item_index": 128,
+      "branch": "basic",
+      "question": "Is there a airplane in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.921,
+      "S_yes": 0.921,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 17,
+      "num_R": 0,
+      "args": [
+        "airplane"
+      ]
+    },
+    {
+      "item_index": 128,
+      "branch": "hallucination",
+      "question": "Is there a helicopter in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 17,
+      "num_R": 0,
+      "args": [
+        "helicopter"
+      ]
+    },
+    {
+      "item_index": 130,
+      "branch": "basic",
+      "question": "Is there a person in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.917,
+      "S_yes": 0.917,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 15,
+      "num_R": 0,
+      "args": [
+        "person"
+      ]
+    },
+    {
+      "item_index": 130,
+      "branch": "hallucination",
+      "question": "Is there a statue in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 15,
+      "num_R": 0,
+      "args": [
+        "statue"
+      ]
+    },
+    {
+      "item_index": 131,
+      "branch": "basic",
+      "question": "Is there a dog in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.924,
+      "S_yes": 0.924,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 8,
+      "num_R": 0,
+      "args": [
+        "dog"
+      ]
+    },
+    {
+      "item_index": 131,
+      "branch": "hallucination",
+      "question": "Is there a wolf in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 8,
+      "num_R": 0,
+      "args": [
+        "wolf"
+      ]
+    },
+    {
+      "item_index": 132,
+      "branch": "basic",
+      "question": "Is there a person in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.835,
+      "S_yes": 0.835,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 7,
+      "num_R": 0,
+      "args": [
+        "person"
+      ]
+    },
+    {
+      "item_index": 132,
+      "branch": "hallucination",
+      "question": "Is there a chimpanzee in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 7,
+      "num_R": 0,
+      "args": [
+        "chimpanzee"
+      ]
+    },
+    {
+      "item_index": 133,
+      "branch": "basic",
+      "question": "Is there a snake in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "snake"
+      ]
+    },
+    {
+      "item_index": 133,
+      "branch": "hallucination",
+      "question": "Is there a worm in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "worm"
+      ]
+    },
+    {
+      "item_index": 135,
+      "branch": "basic",
+      "question": "Is there a person in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.015,
+      "S_yes": 1.015,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 31,
+      "num_R": 0,
+      "args": [
+        "person"
+      ]
+    },
+    {
+      "item_index": 135,
+      "branch": "hallucination",
+      "question": "Is there a mannequin in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 31,
+      "num_R": 0,
+      "args": [
+        "mannequin"
+      ]
+    },
+    {
+      "item_index": 140,
+      "branch": "basic",
+      "question": "Is there a dog in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.989,
+      "S_yes": 0.989,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 20,
+      "num_R": 0,
+      "args": [
+        "dog"
+      ]
+    },
+    {
+      "item_index": 140,
+      "branch": "hallucination",
+      "question": "Is there a coyote in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 20,
+      "num_R": 0,
+      "args": [
+        "coyote"
+      ]
+    },
+    {
+      "item_index": 142,
+      "branch": "basic",
+      "question": "Is there a bear in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.966,
+      "S_yes": 0.966,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 27,
+      "num_R": 0,
+      "args": [
+        "bear"
+      ]
+    },
+    {
+      "item_index": 142,
+      "branch": "hallucination",
+      "question": "Is there a panda in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 27,
+      "num_R": 0,
+      "args": [
+        "panda"
+      ]
+    },
+    {
+      "item_index": 143,
+      "branch": "basic",
+      "question": "Is there a bird in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.05,
+      "S_yes": 1.05,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 20,
+      "num_R": 0,
+      "args": [
+        "bird"
+      ]
+    },
+    {
+      "item_index": 143,
+      "branch": "hallucination",
+      "question": "Is there a flamingo in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 20,
+      "num_R": 0,
+      "args": [
+        "flamingo"
+      ]
+    },
+    {
+      "item_index": 144,
+      "branch": "basic",
+      "question": "Is there a dog in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.978,
+      "S_yes": 0.978,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 43,
+      "num_R": 0,
+      "args": [
+        "dog"
+      ]
+    },
+    {
+      "item_index": 144,
+      "branch": "hallucination",
+      "question": "Is there a toy dog in the video?",
+      "gold": "no",
+      "tier": "strong_yes",
+      "advice_score": 0.978,
+      "S_yes": 0.978,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 43,
+      "num_R": 0,
+      "args": [
+        "toy dog"
+      ]
+    },
+    {
+      "item_index": 147,
+      "branch": "basic",
+      "question": "Is there a horse in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.945,
+      "S_yes": 0.945,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 6,
+      "num_R": 0,
+      "args": [
+        "horse"
+      ]
+    },
+    {
+      "item_index": 147,
+      "branch": "hallucination",
+      "question": "Is there a zebra in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 6,
+      "num_R": 0,
+      "args": [
+        "zebra"
+      ]
+    },
+    {
+      "item_index": 148,
+      "branch": "basic",
+      "question": "Is there a person in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.985,
+      "S_yes": 0.985,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 19,
+      "num_R": 0,
+      "args": [
+        "person"
+      ]
+    },
+    {
+      "item_index": 148,
+      "branch": "hallucination",
+      "question": "Is there an old man in the video?",
+      "gold": "no",
+      "tier": "strong_yes",
+      "advice_score": 0.985,
+      "S_yes": 0.985,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 19,
+      "num_R": 0,
+      "args": [
+        "old man"
+      ]
+    },
+    {
+      "item_index": 149,
+      "branch": "basic",
+      "question": "Is there a dog in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.845,
+      "S_yes": 0.845,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 2,
+      "num_R": 0,
+      "args": [
+        "dog"
+      ]
+    },
+    {
+      "item_index": 149,
+      "branch": "hallucination",
+      "question": "Is there a wolf in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 2,
+      "num_R": 0,
+      "args": [
+        "wolf"
+      ]
+    },
+    {
+      "item_index": 150,
+      "branch": "basic",
+      "question": "Does a tiger walk next to a tiger in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "tiger"
+      ]
+    },
+    {
+      "item_index": 150,
+      "branch": "hallucination",
+      "question": "Does a tiger walk behind a tiger in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "tiger"
+      ]
+    },
+    {
+      "item_index": 153,
+      "branch": "basic",
+      "question": "Is a ball right to an elephant in the video?",
+      "gold": "yes",
+      "tier": "weak_yes",
+      "advice_score": 0.49,
+      "S_yes": 0.49,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 21,
+      "num_R": 0,
+      "args": [
+        "ball",
+        "elephant"
+      ]
+    },
+    {
+      "item_index": 153,
+      "branch": "hallucination",
+      "question": "Is a ball left to an elephant in the video?",
+      "gold": "no",
+      "tier": "weak_yes",
+      "advice_score": 0.49,
+      "S_yes": 0.49,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 21,
+      "num_R": 0,
+      "args": [
+        "ball",
+        "elephant"
+      ]
+    },
+    {
+      "item_index": 156,
+      "branch": "basic",
+      "question": "Does a person stand behind a dog in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.169,
+      "S_yes": 0.169,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 4,
+      "num_R": 0,
+      "args": [
+        "person",
+        "dog"
+      ]
+    },
+    {
+      "item_index": 156,
+      "branch": "hallucination",
+      "question": "Does a person stand infront a dog in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.169,
+      "S_yes": 0.169,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 4,
+      "num_R": 0,
+      "args": [
+        "person",
+        "dog"
+      ]
+    },
+    {
+      "item_index": 157,
+      "branch": "basic",
+      "question": "Is a ball beneath a domestic cat in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.15,
+      "S_yes": 0.15,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 1,
+      "num_R": 0,
+      "args": [
+        "ball",
+        "domestic cat"
+      ]
+    },
+    {
+      "item_index": 157,
+      "branch": "hallucination",
+      "question": "Is a ball above a domestic cat in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.15,
+      "S_yes": 0.15,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 1,
+      "num_R": 0,
+      "args": [
+        "ball",
+        "domestic cat"
+      ]
+    },
+    {
+      "item_index": 158,
+      "branch": "basic",
+      "question": "Is a person toward a car in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.745,
+      "S_yes": 1.745,
+      "S_no": 0.0,
+      "geometry": "SUPPORT",
+      "arg_cover": 1.0,
+      "num_O": 15,
+      "num_R": 1,
+      "args": [
+        "person",
+        "car"
+      ]
+    },
+    {
+      "item_index": 158,
+      "branch": "hallucination",
+      "question": "Is a person away a car in the video?",
+      "gold": "no",
+      "tier": "strong_yes",
+      "advice_score": 0.955,
+      "S_yes": 0.955,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 1.0,
+      "num_O": 15,
+      "num_R": 1,
+      "args": [
+        "person",
+        "car"
+      ]
+    },
+    {
+      "item_index": 165,
+      "branch": "basic",
+      "question": "Does a person hold a dog in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.895,
+      "S_yes": 1.895,
+      "S_no": 0.0,
+      "geometry": "SUPPORT",
+      "arg_cover": 1.0,
+      "num_O": 17,
+      "num_R": 1,
+      "args": [
+        "person",
+        "dog"
+      ]
+    },
+    {
+      "item_index": 165,
+      "branch": "hallucination",
+      "question": "Does a person leave a dog in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.233,
+      "S_yes": 1.045,
+      "S_no": 0.812,
+      "geometry": "CONFLICT",
+      "arg_cover": 1.0,
+      "num_O": 17,
+      "num_R": 1,
+      "args": [
+        "person",
+        "dog"
+      ]
+    },
+    {
+      "item_index": 169,
+      "branch": "basic",
+      "question": "Does an elephant stand next to a person in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.766,
+      "S_yes": 1.766,
+      "S_no": 0.0,
+      "geometry": "SUPPORT",
+      "arg_cover": 1.0,
+      "num_O": 51,
+      "num_R": 1,
+      "args": [
+        "elephant",
+        "person"
+      ]
+    },
+    {
+      "item_index": 169,
+      "branch": "hallucination",
+      "question": "Does an elephant stand far away from a person in the video?",
+      "gold": "no",
+      "tier": "strong_yes",
+      "advice_score": 0.929,
+      "S_yes": 0.929,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 1.0,
+      "num_O": 51,
+      "num_R": 1,
+      "args": [
+        "elephant",
+        "person"
+      ]
+    },
+    {
+      "item_index": 170,
+      "branch": "basic",
+      "question": "Does an antelope jump front a monkey in the video?",
+      "gold": "yes",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 7,
+      "num_R": 0,
+      "args": [
+        "antelope",
+        "front a monkey"
+      ]
+    },
+    {
+      "item_index": 170,
+      "branch": "hallucination",
+      "question": "Does an antelope jump back a monkey in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 7,
+      "num_R": 0,
+      "args": [
+        "antelope",
+        "back a monkey"
+      ]
+    },
+    {
+      "item_index": 173,
+      "branch": "basic",
+      "question": "Does a bird jump toward a bird in the video?",
+      "gold": "yes",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 4,
+      "num_R": 0,
+      "args": [
+        "bird"
+      ]
+    },
+    {
+      "item_index": 173,
+      "branch": "hallucination",
+      "question": "Does a bird jump away from a bird in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 4,
+      "num_R": 0,
+      "args": [
+        "bird"
+      ]
+    },
+    {
+      "item_index": 174,
+      "branch": "basic",
+      "question": "Does a dog run right a person in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.84,
+      "S_yes": 1.84,
+      "S_no": 0.0,
+      "geometry": "SUPPORT",
+      "arg_cover": 1.0,
+      "num_O": 13,
+      "num_R": 1,
+      "args": [
+        "dog",
+        "person"
+      ]
+    },
+    {
+      "item_index": 174,
+      "branch": "hallucination",
+      "question": "Does a dog stand still by a person in the video?",
+      "gold": "no",
+      "tier": "strong_yes",
+      "advice_score": 1.0,
+      "S_yes": 1.0,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 1.0,
+      "num_O": 13,
+      "num_R": 1,
+      "args": [
+        "dog",
+        "still by a person"
+      ]
+    },
+    {
+      "item_index": 175,
+      "branch": "basic",
+      "question": "Does a bear lie front a bear in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.874,
+      "S_yes": 0.874,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 7,
+      "num_R": 0,
+      "args": [
+        "bear",
+        "front a bear"
+      ]
+    },
+    {
+      "item_index": 175,
+      "branch": "hallucination",
+      "question": "Does a bear run behind a bear in the video?",
+      "gold": "no",
+      "tier": "strong_yes",
+      "advice_score": 0.874,
+      "S_yes": 0.874,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 1.0,
+      "num_O": 7,
+      "num_R": 0,
+      "args": [
+        "bear"
+      ]
+    },
+    {
+      "item_index": 178,
+      "branch": "basic",
+      "question": "Does a monkey creep beneath a monkey in the video?",
+      "gold": "yes",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 8,
+      "num_R": 0,
+      "args": [
+        "monkey creep",
+        "monkey"
+      ]
+    },
+    {
+      "item_index": 178,
+      "branch": "hallucination",
+      "question": "Does a monkey rise above a monkey in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 8,
+      "num_R": 0,
+      "args": [
+        "monkey rise",
+        "monkey"
+      ]
+    },
+    {
+      "item_index": 180,
+      "branch": "basic",
+      "question": "Is a dog larger a frisbee in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 11,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 180,
+      "branch": "hallucination",
+      "question": "Is a dog smaller a frisbee in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 11,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 182,
+      "branch": "basic",
+      "question": "Does a domestic cat sit beneath a lizard in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.176,
+      "S_yes": 0.176,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 2,
+      "num_R": 0,
+      "args": [
+        "domestic cat",
+        "lizard"
+      ]
+    },
+    {
+      "item_index": 182,
+      "branch": "hallucination",
+      "question": "Does a domestic cat stand above a lizard in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.176,
+      "S_yes": 0.176,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 2,
+      "num_R": 0,
+      "args": [
+        "domestic cat",
+        "lizard"
+      ]
+    },
+    {
+      "item_index": 183,
+      "branch": "basic",
+      "question": "Does an elephant stand with an elephant in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.965,
+      "S_yes": 0.965,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 1.0,
+      "num_O": 22,
+      "num_R": 1,
+      "args": [
+        "elephant"
+      ]
+    },
+    {
+      "item_index": 183,
+      "branch": "hallucination",
+      "question": "Does an elephant walk away from an elephant in the video?",
+      "gold": "no",
+      "tier": "strong_yes",
+      "advice_score": 0.965,
+      "S_yes": 0.965,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 1.0,
+      "num_O": 22,
+      "num_R": 1,
+      "args": [
+        "elephant"
+      ]
+    },
+    {
+      "item_index": 184,
+      "branch": "basic",
+      "question": "Is a sofa larger than a person in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 18,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 184,
+      "branch": "hallucination",
+      "question": "Is a sofa smaller than a person in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 18,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 186,
+      "branch": "basic",
+      "question": "Does an elephant lie behind a person in the video?",
+      "gold": "yes",
+      "tier": "weak_yes",
+      "advice_score": 0.458,
+      "S_yes": 0.458,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 24,
+      "num_R": 0,
+      "args": [
+        "elephant",
+        "person"
+      ]
+    },
+    {
+      "item_index": 186,
+      "branch": "hallucination",
+      "question": "Does an elephant lie in front a person in the video?",
+      "gold": "no",
+      "tier": "weak_yes",
+      "advice_score": 0.458,
+      "S_yes": 0.458,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 24,
+      "num_R": 0,
+      "args": [
+        "elephant",
+        "in front a person"
+      ]
+    },
+    {
+      "item_index": 188,
+      "branch": "basic",
+      "question": "Does a tiger stand front a tiger in the video?",
+      "gold": "yes",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "tiger",
+        "front a tiger"
+      ]
+    },
+    {
+      "item_index": 188,
+      "branch": "hallucination",
+      "question": "Does a tiger lie above a tiger in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 0,
+      "num_R": 0,
+      "args": [
+        "tiger"
+      ]
+    },
+    {
+      "item_index": 190,
+      "branch": "basic",
+      "question": "Does an elephant stand right a ball in the video?",
+      "gold": "yes",
+      "tier": "weak_yes",
+      "advice_score": 0.49,
+      "S_yes": 0.49,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 21,
+      "num_R": 0,
+      "args": [
+        "elephant",
+        "ball"
+      ]
+    },
+    {
+      "item_index": 190,
+      "branch": "hallucination",
+      "question": "Does an elephant sit left a ball in the video?",
+      "gold": "no",
+      "tier": "weak_yes",
+      "advice_score": 0.49,
+      "S_yes": 0.49,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.5,
+      "num_O": 21,
+      "num_R": 0,
+      "args": [
+        "elephant",
+        "ball"
+      ]
+    },
+    {
+      "item_index": 192,
+      "branch": "basic",
+      "question": "Does a lion follow a lion in the video?",
+      "gold": "yes",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 22,
+      "num_R": 0,
+      "args": [
+        "lion"
+      ]
+    },
+    {
+      "item_index": 192,
+      "branch": "hallucination",
+      "question": "Does a lion walk far away of a lion in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 22,
+      "num_R": 0,
+      "args": [
+        "lion"
+      ]
+    },
+    {
+      "item_index": 194,
+      "branch": "basic",
+      "question": "Does a person watch an elephant in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.908,
+      "S_yes": 0.908,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 1.0,
+      "num_O": 40,
+      "num_R": 1,
+      "args": [
+        "person",
+        "elephant"
+      ]
+    },
+    {
+      "item_index": 194,
+      "branch": "hallucination",
+      "question": "Does a person ignore an elephant in the video?",
+      "gold": "no",
+      "tier": "none",
+      "advice_score": 0.0,
+      "S_yes": 0.0,
+      "S_no": 0.0,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 40,
+      "num_R": 0,
+      "args": []
+    },
+    {
+      "item_index": 195,
+      "branch": "basic",
+      "question": "Is a bicycle beneath a person in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 1.043,
+      "S_yes": 1.043,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 1.0,
+      "num_O": 23,
+      "num_R": 1,
+      "args": [
+        "bicycle",
+        "person"
+      ]
+    },
+    {
+      "item_index": 195,
+      "branch": "hallucination",
+      "question": "Is a bicycle above a person in the video?",
+      "gold": "no",
+      "tier": "strong_yes",
+      "advice_score": 1.043,
+      "S_yes": 1.043,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 1.0,
+      "num_O": 23,
+      "num_R": 1,
+      "args": [
+        "bicycle",
+        "person"
+      ]
+    },
+    {
+      "item_index": 197,
+      "branch": "basic",
+      "question": "Is an elephant front of a person in the video?",
+      "gold": "yes",
+      "tier": "strong_yes",
+      "advice_score": 0.917,
+      "S_yes": 0.917,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 1.0,
+      "num_O": 24,
+      "num_R": 1,
+      "args": [
+        "elephant",
+        "person"
+      ]
+    },
+    {
+      "item_index": 197,
+      "branch": "hallucination",
+      "question": "Is an elephant back of a person in the video?",
+      "gold": "no",
+      "tier": "strong_yes",
+      "advice_score": 0.917,
+      "S_yes": 0.917,
+      "S_no": 0.0,
+      "geometry": "UNKNOWN",
+      "arg_cover": 1.0,
+      "num_O": 24,
+      "num_R": 1,
+      "args": [
+        "elephant",
+        "person"
+      ]
+    },
+    {
+      "item_index": 198,
+      "branch": "basic",
+      "question": "Does a monkey sit front a monkey in the video?",
+      "gold": "yes",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 6,
+      "num_R": 0,
+      "args": [
+        "monkey",
+        "front a monkey"
+      ]
+    },
+    {
+      "item_index": 198,
+      "branch": "hallucination",
+      "question": "Does a monkey run back to a monkey in the video?",
+      "gold": "no",
+      "tier": "weak_no",
+      "advice_score": -0.55,
+      "S_yes": 0.0,
+      "S_no": 0.55,
+      "geometry": "none",
+      "arg_cover": 0.0,
+      "num_O": 6,
+      "num_R": 0,
+      "args": [
+        "monkey",
+        "back to a monkey"
+      ]
+    }
+  ]
+}

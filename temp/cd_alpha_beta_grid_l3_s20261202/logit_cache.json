@@ -1,0 +1,1712 @@
+{
+  "cache_version": "l3_fallback_v1",
+  "n": 30,
+  "indices": [
+    7,
+    15,
+    18,
+    35,
+    40,
+    55,
+    59,
+    61,
+    62,
+    64,
+    68,
+    76,
+    85,
+    86,
+    92,
+    98,
+    108,
+    112,
+    135,
+    139,
+    148,
+    155,
+    156,
+    159,
+    165,
+    167,
+    170,
+    173,
+    187,
+    193
+  ],
+  "caches": [
+    {
+      "item_index": 7,
+      "mode": "object",
+      "video": "1110_4372494989_871_917.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 26.75,
+          "no_logit_pos": 24.75,
+          "yes_logit_neg": 25.5,
+          "no_logit_neg": 24.375,
+          "max_logit_pos": 26.75
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "mask_object_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.4318420886993408,
+            0.27830193837483724,
+            0.5910150051116944,
+            0.5596850713094076
+          ]
+        },
+        "question": "Is there a chair in the video?",
+        "question_mode": "object"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.875,
+          "no_logit_pos": 28.125,
+          "yes_logit_neg": 25.0,
+          "no_logit_neg": 27.875,
+          "max_logit_pos": 28.125
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is there a ladder in the video?",
+        "question_mode": "object"
+      }
+    },
+    {
+      "item_index": 15,
+      "mode": "object",
+      "video": "1200_3402648543_19_71.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.125,
+          "no_logit_pos": 22.125,
+          "yes_logit_neg": 23.125,
+          "no_logit_neg": 23.0,
+          "max_logit_pos": 24.125
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "mask_object_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.0,
+            0.18575269381205242,
+            0.17606477737426757,
+            0.6689528783162435
+          ]
+        },
+        "question": "Is there a bench in the video?",
+        "question_mode": "object"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 22.0,
+          "no_logit_pos": 23.25,
+          "yes_logit_neg": 23.0,
+          "no_logit_neg": 24.125,
+          "max_logit_pos": 23.25
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is there a table in the video?",
+        "question_mode": "object"
+      }
+    },
+    {
+      "item_index": 18,
+      "mode": "object",
+      "video": "0093_3861485381_780_870.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 27.5,
+          "no_logit_pos": 24.75,
+          "yes_logit_neg": 26.5,
+          "no_logit_neg": 24.625,
+          "max_logit_pos": 27.5
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is there a leopard in the video?",
+        "question_mode": "object"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.25,
+          "no_logit_pos": 24.125,
+          "yes_logit_neg": 25.25,
+          "no_logit_neg": 24.5,
+          "max_logit_pos": 24.25
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is there a jaguar in the video?",
+        "question_mode": "object"
+      }
+    },
+    {
+      "item_index": 35,
+      "mode": "object",
+      "video": "1201_5344655615_540_588.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 25.0,
+          "no_logit_pos": 23.625,
+          "yes_logit_neg": 24.0,
+          "no_logit_neg": 23.25,
+          "max_logit_pos": 25.0
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "mask_object_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            7.009506225585937e-06,
+            0.5231576601664225,
+            0.11632053852081299,
+            0.9439698537190755
+          ]
+        },
+        "question": "Is there a chair in the video?",
+        "question_mode": "object"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.0,
+          "no_logit_pos": 26.625,
+          "yes_logit_neg": 24.0,
+          "no_logit_neg": 26.25,
+          "max_logit_pos": 26.625
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is there a ladder in the video?",
+        "question_mode": "object"
+      }
+    },
+    {
+      "item_index": 40,
+      "mode": "object",
+      "video": "1015_3603906729_120_207.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.75,
+          "no_logit_pos": 24.375,
+          "yes_logit_neg": 25.0,
+          "no_logit_neg": 25.5,
+          "max_logit_pos": 24.75
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is there a hamster/rat in the video?",
+        "question_mode": "object"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.875,
+          "no_logit_pos": 24.125,
+          "yes_logit_neg": 25.125,
+          "no_logit_neg": 25.375,
+          "max_logit_pos": 24.875
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is there a chinchilla in the video?",
+        "question_mode": "object"
+      }
+    },
+    {
+      "item_index": 55,
+      "mode": "action",
+      "video": "1007_7533369046_787_803.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 23.625,
+          "no_logit_pos": 23.75,
+          "yes_logit_neg": 23.5,
+          "no_logit_neg": 23.25,
+          "max_logit_pos": 23.75
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            0.6666666666666666
+          ],
+          "frame_span": [
+            0,
+            15
+          ]
+        },
+        "question": "Does the baby touch the toy in the video?",
+        "question_mode": "action"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 23.625,
+          "no_logit_pos": 24.375,
+          "yes_logit_neg": 24.0,
+          "no_logit_neg": 24.625,
+          "max_logit_pos": 24.375
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Does the baby leave away the toy in the video?",
+        "question_mode": "spatial"
+      }
+    },
+    {
+      "item_index": 59,
+      "mode": "spatial",
+      "video": "0060_5608194207_360_450.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 23.875,
+          "no_logit_pos": 23.125,
+          "yes_logit_neg": 23.5,
+          "no_logit_neg": 24.0,
+          "max_logit_pos": 23.875
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.0,
+            0.8295827229817708,
+            0.3678232908248901,
+            0.9999895731608073
+          ]
+        },
+        "question": "Is the table next to the camera in the video?",
+        "question_mode": "spatial"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 22.125,
+          "no_logit_pos": 23.0,
+          "yes_logit_neg": 22.25,
+          "no_logit_neg": 22.75,
+          "max_logit_pos": 23.0
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.0,
+            0.8295827229817708,
+            0.3678232908248901,
+            0.9999895731608073
+          ]
+        },
+        "question": "Is the table far from the camera in the video?",
+        "question_mode": "spatial"
+      }
+    },
+    {
+      "item_index": 61,
+      "mode": "action",
+      "video": "1025_8787109801_270_314.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.125,
+          "no_logit_pos": 24.875,
+          "yes_logit_neg": 24.0,
+          "no_logit_neg": 24.5,
+          "max_logit_pos": 24.875
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            1.5015015015015016
+          ],
+          "frame_span": [
+            0,
+            31
+          ]
+        },
+        "question": "Does the child grab the ball/sports ball in the video?",
+        "question_mode": "action"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.25,
+          "no_logit_pos": 24.375,
+          "yes_logit_neg": 24.125,
+          "no_logit_neg": 24.125,
+          "max_logit_pos": 24.375
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            1.5015015015015016
+          ],
+          "frame_span": [
+            0,
+            31
+          ]
+        },
+        "question": "Does the child release the ball/sports ball in the video?",
+        "question_mode": "action"
+      }
+    },
+    {
+      "item_index": 62,
+      "mode": "spatial",
+      "video": "1150_10042935613_0_450.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 23.125,
+          "no_logit_pos": 23.0,
+          "yes_logit_neg": 24.5,
+          "no_logit_neg": 23.5,
+          "max_logit_pos": 23.125
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.20342817306518554,
+            0.3587041219075521,
+            0.42293663024902345,
+            0.7458252800835503
+          ]
+        },
+        "question": "Is the child next to the electric fan in the video?",
+        "question_mode": "spatial"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 23.375,
+          "no_logit_pos": 24.125,
+          "yes_logit_neg": 23.125,
+          "no_logit_neg": 23.875,
+          "max_logit_pos": 24.125
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.20342817306518554,
+            0.3587041219075521,
+            0.42293663024902345,
+            0.7458252800835503
+          ]
+        },
+        "question": "Is the child far from the electric fan in the video?",
+        "question_mode": "spatial"
+      }
+    },
+    {
+      "item_index": 64,
+      "mode": "action",
+      "video": "1123_4410839941_0_86.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 23.375,
+          "no_logit_pos": 24.25,
+          "yes_logit_neg": 23.625,
+          "no_logit_neg": 24.25,
+          "max_logit_pos": 24.25
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            2.8695333333333335
+          ],
+          "frame_span": [
+            0,
+            31
+          ]
+        },
+        "question": "Does the child hold the bat in the video?",
+        "question_mode": "action"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 23.875,
+          "no_logit_pos": 24.75,
+          "yes_logit_neg": 24.125,
+          "no_logit_neg": 24.5,
+          "max_logit_pos": 24.75
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            2.8695333333333335
+          ],
+          "frame_span": [
+            0,
+            31
+          ]
+        },
+        "question": "Does the child leave the bat in the video?",
+        "question_mode": "action"
+      }
+    },
+    {
+      "item_index": 68,
+      "mode": "action",
+      "video": "1021_2925298951_0_355.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.875,
+          "no_logit_pos": 24.25,
+          "yes_logit_neg": 25.375,
+          "no_logit_neg": 24.5,
+          "max_logit_pos": 24.875
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            14.889874999999998
+          ],
+          "frame_span": [
+            0,
+            31
+          ]
+        },
+        "question": "Does the adult hold the cup in the video?",
+        "question_mode": "action"
+      },
+      "hallucination": {
+        "mode": "fallback",
+        "fallback_pred": "no",
+        "cd_meta": {
+          "question_mode": "other",
+          "cd_mode": "skip",
+          "applied": false,
+          "reason": "question_mode_not_cd",
+          "cd_tier": ""
+        },
+        "question": "Does the adult throw the cup in the video?",
+        "question_mode": "other"
+      }
+    },
+    {
+      "item_index": 76,
+      "mode": "spatial",
+      "video": "1010_4915733559_540_889.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.625,
+          "no_logit_pos": 23.5,
+          "yes_logit_neg": 24.25,
+          "no_logit_neg": 24.5,
+          "max_logit_pos": 24.625
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is the cellphone in front of the child in the video?",
+        "question_mode": "spatial"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 23.625,
+          "no_logit_pos": 23.75,
+          "yes_logit_neg": 25.0,
+          "no_logit_neg": 24.625,
+          "max_logit_pos": 23.75
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is the cellphone behind the child in the video?",
+        "question_mode": "spatial"
+      }
+    },
+    {
+      "item_index": 85,
+      "mode": "action",
+      "video": "0048_3846475848_1063_1078.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.25,
+          "no_logit_pos": 24.125,
+          "yes_logit_neg": 24.375,
+          "no_logit_neg": 24.375,
+          "max_logit_pos": 24.25
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            0.5338666666666667
+          ],
+          "frame_span": [
+            0,
+            15
+          ]
+        },
+        "question": "Does the adult grab the hamster/rat in the video?",
+        "question_mode": "action"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.375,
+          "no_logit_pos": 24.75,
+          "yes_logit_neg": 24.375,
+          "no_logit_neg": 24.75,
+          "max_logit_pos": 24.75
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            0.5338666666666667
+          ],
+          "frame_span": [
+            0,
+            15
+          ]
+        },
+        "question": "Does the adult leave the hamster/rat in the video?",
+        "question_mode": "action"
+      }
+    },
+    {
+      "item_index": 86,
+      "mode": "spatial",
+      "video": "1010_4915733559_40_1068.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 26.125,
+          "no_logit_pos": 24.125,
+          "yes_logit_neg": 24.0,
+          "no_logit_neg": 23.0,
+          "max_logit_pos": 26.125
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            4.746913909912109e-05,
+            0.24017779032389322,
+            0.3896682024002075,
+            0.7516123453776041
+          ]
+        },
+        "question": "Is the table in front of the sofa in the video?",
+        "question_mode": "spatial"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.25,
+          "no_logit_pos": 23.625,
+          "yes_logit_neg": 22.75,
+          "no_logit_neg": 22.875,
+          "max_logit_pos": 24.25
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            4.746913909912109e-05,
+            0.24017779032389322,
+            0.3896682024002075,
+            0.7516123453776041
+          ]
+        },
+        "question": "Is the table behind the sofa in the video?",
+        "question_mode": "spatial"
+      }
+    },
+    {
+      "item_index": 92,
+      "mode": "action",
+      "video": "1019_4612723694_523_546.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 25.0,
+          "no_logit_pos": 24.25,
+          "yes_logit_neg": 24.875,
+          "no_logit_neg": 24.375,
+          "max_logit_pos": 25.0
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            0.8008000000000001
+          ],
+          "frame_span": [
+            0,
+            23
+          ]
+        },
+        "question": "Does the adult grab the snake in the video?",
+        "question_mode": "action"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 25.125,
+          "no_logit_pos": 24.75,
+          "yes_logit_neg": 25.125,
+          "no_logit_neg": 24.75,
+          "max_logit_pos": 25.125
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            0.8008000000000001
+          ],
+          "frame_span": [
+            0,
+            23
+          ]
+        },
+        "question": "Does the adult release the snake in the video?",
+        "question_mode": "action"
+      }
+    },
+    {
+      "item_index": 98,
+      "mode": "action",
+      "video": "1009_2975784201_219_242.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 25.25,
+          "no_logit_pos": 23.875,
+          "yes_logit_neg": 25.0,
+          "no_logit_neg": 23.5,
+          "max_logit_pos": 25.25
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            0.8341666666666667
+          ],
+          "frame_span": [
+            0,
+            23
+          ]
+        },
+        "question": "Does the adult hold the child in the video?",
+        "question_mode": "action"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 23.5,
+          "no_logit_pos": 24.125,
+          "yes_logit_neg": 23.375,
+          "no_logit_neg": 24.5,
+          "max_logit_pos": 24.125
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            0.8341666666666667
+          ],
+          "frame_span": [
+            0,
+            23
+          ]
+        },
+        "question": "Does the adult leave the child in the video?",
+        "question_mode": "action"
+      }
+    },
+    {
+      "item_index": 108,
+      "mode": "object",
+      "video": "ILSVRC2015_train_00887001_0_165.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 26.0,
+          "no_logit_pos": 23.375,
+          "yes_logit_neg": 24.5,
+          "no_logit_neg": 26.0,
+          "max_logit_pos": 26.0
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "mask_object_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.22574282122087908,
+            0.1072212142944336,
+            0.5261732565390097,
+            1.0
+          ]
+        },
+        "question": "Is there a person in the video?",
+        "question_mode": "object"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.25,
+          "no_logit_pos": 27.875,
+          "yes_logit_neg": 24.625,
+          "no_logit_neg": 26.0,
+          "max_logit_pos": 27.875
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is there a robot in the video?",
+        "question_mode": "object"
+      }
+    },
+    {
+      "item_index": 112,
+      "mode": "object",
+      "video": "ILSVRC2015_val_00072000_60_180.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 28.75,
+          "no_logit_pos": 24.5,
+          "yes_logit_neg": 23.25,
+          "no_logit_neg": 25.0,
+          "max_logit_pos": 28.75
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "mask_object_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.27455959320068357,
+            0.32286287943522135,
+            0.5214262008666992,
+            0.5155745188395182
+          ]
+        },
+        "question": "Is there a dog in the video?",
+        "question_mode": "object"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.0,
+          "no_logit_pos": 27.25,
+          "yes_logit_neg": 24.5,
+          "no_logit_neg": 27.75,
+          "max_logit_pos": 27.25
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is there a wolf in the video?",
+        "question_mode": "object"
+      }
+    },
+    {
+      "item_index": 135,
+      "mode": "object",
+      "video": "ILSVRC2015_train_01083001_180_345.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 26.75,
+          "no_logit_pos": 23.625,
+          "yes_logit_neg": 26.875,
+          "no_logit_neg": 24.0,
+          "max_logit_pos": 26.75
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "mask_object_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.35653047561645507,
+            0.32097913953993057,
+            0.7791677474975586,
+            0.7292271931966146
+          ]
+        },
+        "question": "Is there a person in the video?",
+        "question_mode": "object"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.125,
+          "no_logit_pos": 25.375,
+          "yes_logit_neg": 24.0,
+          "no_logit_neg": 24.375,
+          "max_logit_pos": 25.375
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is there a mannequin in the video?",
+        "question_mode": "object"
+      }
+    },
+    {
+      "item_index": 139,
+      "mode": "object",
+      "video": "ILSVRC2015_train_01144003_810_840.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 27.125,
+          "no_logit_pos": 24.125,
+          "yes_logit_neg": 25.75,
+          "no_logit_neg": 24.875,
+          "max_logit_pos": 27.125
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is there a person in the video?",
+        "question_mode": "object"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.0,
+          "no_logit_pos": 25.75,
+          "yes_logit_neg": 24.875,
+          "no_logit_neg": 25.875,
+          "max_logit_pos": 25.75
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Is there a mannequin in the video?",
+        "question_mode": "object"
+      }
+    },
+    {
+      "item_index": 148,
+      "mode": "object",
+      "video": "ILSVRC2015_train_00025031_15_45.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 26.5,
+          "no_logit_pos": 24.25,
+          "yes_logit_neg": 26.5,
+          "no_logit_neg": 24.0,
+          "max_logit_pos": 26.5
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "mask_object_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.25273985862731935,
+            1.949734157986111e-06,
+            0.42420339584350586,
+            0.4893608093261719
+          ]
+        },
+        "question": "Is there a person in the video?",
+        "question_mode": "object"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.375,
+          "no_logit_pos": 26.875,
+          "yes_logit_neg": 24.625,
+          "no_logit_neg": 27.875,
+          "max_logit_pos": 26.875
+        },
+        "cd_meta": {
+          "question_mode": "object",
+          "cd_mode": "object",
+          "applied": true,
+          "reason": "mask_object_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.25273985862731935,
+            1.949734157986111e-06,
+            0.42420339584350586,
+            0.4893608093261719
+          ]
+        },
+        "question": "Is there an old man in the video?",
+        "question_mode": "object"
+      }
+    },
+    {
+      "item_index": 155,
+      "mode": "action",
+      "video": "ILSVRC2015_val_00046001_0_210.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 25.25,
+          "no_logit_pos": 24.75,
+          "yes_logit_neg": 25.375,
+          "no_logit_neg": 24.625,
+          "max_logit_pos": 25.25
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            7.033333333333333
+          ],
+          "frame_span": [
+            0,
+            31
+          ]
+        },
+        "question": "Does a giant panda play a giant panda in the video?",
+        "question_mode": "action"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 25.25,
+          "no_logit_pos": 25.375,
+          "yes_logit_neg": 25.25,
+          "no_logit_neg": 25.375,
+          "max_logit_pos": 25.375
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            7.033333333333333
+          ],
+          "frame_span": [
+            0,
+            31
+          ]
+        },
+        "question": "Does a giant panda leave a giant panda in the video?",
+        "question_mode": "action"
+      }
+    },
+    {
+      "item_index": 156,
+      "mode": "spatial",
+      "video": "ILSVRC2015_val_00072000_165_195.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 26.5,
+          "no_logit_pos": 24.25,
+          "yes_logit_neg": 23.875,
+          "no_logit_neg": 25.375,
+          "max_logit_pos": 26.5
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Does a person stand behind a dog in the video?",
+        "question_mode": "spatial"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 25.75,
+          "no_logit_pos": 23.75,
+          "yes_logit_neg": 23.75,
+          "no_logit_neg": 24.75,
+          "max_logit_pos": 25.75
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Does a person stand infront a dog in the video?",
+        "question_mode": "spatial"
+      }
+    },
+    {
+      "item_index": 159,
+      "mode": "action",
+      "video": "ILSVRC2015_train_00267002_210_270.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.125,
+          "no_logit_pos": 24.25,
+          "yes_logit_neg": 24.0,
+          "no_logit_neg": 24.25,
+          "max_logit_pos": 24.25
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            2.0
+          ],
+          "frame_span": [
+            0,
+            31
+          ]
+        },
+        "question": "Does a tiger play with a tiger in the video?",
+        "question_mode": "action"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.0,
+          "no_logit_pos": 25.125,
+          "yes_logit_neg": 24.125,
+          "no_logit_neg": 25.125,
+          "max_logit_pos": 25.125
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            2.0
+          ],
+          "frame_span": [
+            0,
+            31
+          ]
+        },
+        "question": "Does a tiger beat a tiger in the video?",
+        "question_mode": "action"
+      }
+    },
+    {
+      "item_index": 165,
+      "mode": "action",
+      "video": "ILSVRC2015_train_00253023_0_60.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 28.125,
+          "no_logit_pos": 24.75,
+          "yes_logit_neg": 28.125,
+          "no_logit_neg": 24.875,
+          "max_logit_pos": 28.125
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            2.0
+          ],
+          "frame_span": [
+            0,
+            31
+          ]
+        },
+        "question": "Does a person hold a dog in the video?",
+        "question_mode": "action"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 25.25,
+          "no_logit_pos": 24.875,
+          "yes_logit_neg": 24.75,
+          "no_logit_neg": 25.625,
+          "max_logit_pos": 25.25
+        },
+        "cd_meta": {
+          "question_mode": "action",
+          "cd_mode": "action",
+          "applied": true,
+          "reason": "reverse_action_window",
+          "cd_tier": "L1",
+          "action_span_sec": [
+            0.0,
+            2.0
+          ],
+          "frame_span": [
+            0,
+            31
+          ]
+        },
+        "question": "Does a person leave a dog in the video?",
+        "question_mode": "action"
+      }
+    },
+    {
+      "item_index": 167,
+      "mode": "spatial",
+      "video": "ILSVRC2015_train_00057005_0_45.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 25.25,
+          "no_logit_pos": 25.0,
+          "yes_logit_neg": 25.25,
+          "no_logit_neg": 25.75,
+          "max_logit_pos": 25.25
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.23130488395690918,
+            0.15502938164605035,
+            0.4206657409667969,
+            0.4839063008626302
+          ]
+        },
+        "question": "Does a red panda walk toward a red panda in the video?",
+        "question_mode": "spatial"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.75,
+          "no_logit_pos": 24.75,
+          "yes_logit_neg": 24.75,
+          "no_logit_neg": 25.625,
+          "max_logit_pos": 24.75
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.23130488395690918,
+            0.15502938164605035,
+            0.4206657409667969,
+            0.4839063008626302
+          ]
+        },
+        "question": "Does a red panda walk away a red panda in the video?",
+        "question_mode": "spatial"
+      }
+    },
+    {
+      "item_index": 170,
+      "mode": "spatial",
+      "video": "ILSVRC2015_train_00309003_15_45.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.125,
+          "no_logit_pos": 23.125,
+          "yes_logit_neg": 24.5,
+          "no_logit_neg": 25.125,
+          "max_logit_pos": 24.125
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Does an antelope jump front a monkey in the video?",
+        "question_mode": "spatial"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.25,
+          "no_logit_pos": 23.5,
+          "yes_logit_neg": 24.75,
+          "no_logit_neg": 25.375,
+          "max_logit_pos": 24.25
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "l3_center_mask",
+          "cd_tier": "L3",
+          "mask_box": [
+            0.25,
+            0.25,
+            0.75,
+            0.75
+          ]
+        },
+        "question": "Does an antelope jump back a monkey in the video?",
+        "question_mode": "spatial"
+      }
+    },
+    {
+      "item_index": 173,
+      "mode": "spatial",
+      "video": "ILSVRC2015_train_00869000_270_315.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.75,
+          "no_logit_pos": 25.25,
+          "yes_logit_neg": 24.875,
+          "no_logit_neg": 25.375,
+          "max_logit_pos": 25.25
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.3318672180175781,
+            0.41375723944769965,
+            0.4440277576446533,
+            0.6027569240993924
+          ]
+        },
+        "question": "Does a bird jump toward a bird in the video?",
+        "question_mode": "spatial"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.625,
+          "no_logit_pos": 25.375,
+          "yes_logit_neg": 24.625,
+          "no_logit_neg": 25.5,
+          "max_logit_pos": 25.375
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.3318672180175781,
+            0.41375723944769965,
+            0.4440277576446533,
+            0.6027569240993924
+          ]
+        },
+        "question": "Does a bird jump away from a bird in the video?",
+        "question_mode": "spatial"
+      }
+    },
+    {
+      "item_index": 187,
+      "mode": "spatial",
+      "video": "ILSVRC2015_train_00290007_0_90.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.875,
+          "no_logit_pos": 26.0,
+          "yes_logit_neg": 24.625,
+          "no_logit_neg": 26.25,
+          "max_logit_pos": 26.0
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.2870396614074707,
+            0.13019383748372396,
+            0.7277264595031738,
+            0.9233930799696181
+          ]
+        },
+        "question": "Does a person sit front of a dog in the video?",
+        "question_mode": "spatial"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 27.0,
+          "no_logit_pos": 25.125,
+          "yes_logit_neg": 24.625,
+          "no_logit_neg": 26.0,
+          "max_logit_pos": 27.0
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.2870396614074707,
+            0.13019383748372396,
+            0.7277264595031738,
+            0.9233930799696181
+          ]
+        },
+        "question": "Does a person sit back of a dog in the video?",
+        "question_mode": "spatial"
+      }
+    },
+    {
+      "item_index": 193,
+      "mode": "spatial",
+      "video": "ILSVRC2015_val_00072000_15_45.mp4",
+      "basic": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.375,
+          "no_logit_pos": 24.5,
+          "yes_logit_neg": 24.375,
+          "no_logit_neg": 25.625,
+          "max_logit_pos": 24.5
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.20916476249694824,
+            0.3043167538113064,
+            0.5392519950866699,
+            0.6332317352294922
+          ]
+        },
+        "question": "Does a dog walk left a person in the video?",
+        "question_mode": "spatial"
+      },
+      "hallucination": {
+        "mode": "cd",
+        "logits": {
+          "yes_logit_pos": 24.625,
+          "no_logit_pos": 24.625,
+          "yes_logit_neg": 24.25,
+          "no_logit_neg": 25.625,
+          "max_logit_pos": 24.625
+        },
+        "cd_meta": {
+          "question_mode": "spatial",
+          "cd_mode": "spatial",
+          "applied": true,
+          "reason": "mask_subject_box",
+          "cd_tier": "L1",
+          "mask_box": [
+            0.20916476249694824,
+            0.3043167538113064,
+            0.5392519950866699,
+            0.6332317352294922
+          ]
+        },
+        "question": "Does a dog walk right a person in the video?",
+        "question_mode": "spatial"
+      }
+    }
+  ]
+}

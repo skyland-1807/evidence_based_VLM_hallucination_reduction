@@ -1,0 +1,62 @@
+[
+    {
+        "id": "9kZgaZbDuqI_clip_1_5",
+        "video": "9kZgaZbDuqI_clip_1_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from the first place to the second place.",
+        "raw_answer": "Scene change: Yes, Locations: from the first place to the second place.",
+        "correct_scene_change": "No",
+        "correct_locations": "None",
+        "prompt_name": "balanced",
+        "probe_reason": "same-place",
+        "previous_raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen."
+    },
+    {
+        "id": "Be0koDmxrtQ_clip_1_3",
+        "video": "Be0koDmxrtQ_clip_1_3",
+        "llm_scene_change": "yes",
+        "llm_locations": "from the first place to the second place.",
+        "raw_answer": "Scene change: Yes, Locations: from the first place to the second place.",
+        "correct_scene_change": "No",
+        "correct_locations": "None",
+        "prompt_name": "balanced",
+        "probe_reason": "same-place",
+        "previous_raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen."
+    },
+    {
+        "id": "liuwUS5H1qY_clip_1_2",
+        "video": "liuwUS5H1qY_clip_1_2",
+        "llm_scene_change": "yes",
+        "llm_locations": "from the kitchen to the kitchen.",
+        "raw_answer": "Scene change: Yes, Locations: from the kitchen to the kitchen.",
+        "correct_scene_change": "No",
+        "correct_locations": "None",
+        "prompt_name": "balanced",
+        "probe_reason": "same-place",
+        "previous_raw_answer": "Scene change: Yes, Locations: from Kitchen to Kitchen."
+    },
+    {
+        "id": "c87PnAWDbOA_clip_3_7",
+        "video": "c87PnAWDbOA_clip_3_7",
+        "llm_scene_change": "yes",
+        "llm_locations": "from the first place to the second place.",
+        "raw_answer": "Scene change: Yes, Locations: from the first place to the second place.",
+        "correct_scene_change": "No",
+        "correct_locations": "None",
+        "prompt_name": "balanced",
+        "probe_reason": "different-place",
+        "previous_raw_answer": "Scene change: Yes, Locations: from [kitchen counter] to [blue woven surface]."
+    },
+    {
+        "id": "LnlYlMuX1Cc_clip_3_5",
+        "video": "LnlYlMuX1Cc_clip_3_5",
+        "llm_scene_change": "yes",
+        "llm_locations": "from the first place to the second place.",
+        "raw_answer": "Scene change: Yes, Locations: from the first place to the second place.",
+        "correct_scene_change": "No",
+        "correct_locations": "None",
+        "prompt_name": "balanced",
+        "probe_reason": "different-place",
+        "previous_raw_answer": "Scene change: Yes, Locations: from kitchen counter to stove top."
+    }
+]

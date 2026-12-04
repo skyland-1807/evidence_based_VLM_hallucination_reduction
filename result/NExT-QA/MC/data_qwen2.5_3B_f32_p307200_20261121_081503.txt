@@ -1,0 +1,17 @@
+NExT-QA multiple-choice baseline
+split: MC test
+model: Qwen2.5-VL-3B-Instruct
+frames: 32
+max_pixels: 307200
+time: 2026-11-21 08:15:03
+questions: 8564
+
+A question is correct when the parsed option letter equals the gold letter.
+Rates use the number of questions in that group as the denominator.
+
+Acc: 6593/8564 (0.7699)
+Acc@C: 3450/4502 (0.7663)
+Acc@T: 1981/2657 (0.7456)
+Acc@D: 1162/1405 (0.8270)
+wrong: 1971/8564 (0.2301)
+unparsed: 0/8564 (0.0000)

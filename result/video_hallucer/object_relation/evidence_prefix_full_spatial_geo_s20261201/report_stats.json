@@ -1,0 +1,81 @@
+{
+  "metrics": {
+    "n_questions": 400,
+    "question_acc": 0.81,
+    "n_correct_questions": 324,
+    "basic_acc": 0.745,
+    "hall_acc": 0.875,
+    "n_pairs": 200,
+    "both_correct": 134,
+    "both_correct_acc": 0.67,
+    "baseline_both_correct": 121,
+    "baseline_both_correct_acc": 0.605,
+    "question_agree_with_baseline": 0.7525,
+    "n_compared_to_baseline": 400,
+    "evidence_fixes_baseline": 54,
+    "evidence_breaks_baseline": 45,
+    "net_question_delta": 9
+  },
+  "tier_all": {
+    "weak_no": 129,
+    "strong_yes": 134,
+    "none": 91,
+    "strong_no": 29,
+    "weak_yes": 17
+  },
+  "tier_basic": {
+    "weak_no": 31,
+    "strong_yes": 114,
+    "none": 42,
+    "weak_yes": 9,
+    "strong_no": 4
+  },
+  "tier_hall": {
+    "weak_no": 98,
+    "none": 49,
+    "strong_yes": 20,
+    "strong_no": 25,
+    "weak_yes": 8
+  },
+  "tier_acc": {
+    "weak_no": {
+      "correct": 113,
+      "n": 129,
+      "acc": 0.876
+    },
+    "strong_yes": {
+      "correct": 115,
+      "n": 134,
+      "acc": 0.8582
+    },
+    "none": {
+      "correct": 64,
+      "n": 91,
+      "acc": 0.7033
+    },
+    "strong_no": {
+      "correct": 24,
+      "n": 29,
+      "acc": 0.8276
+    },
+    "weak_yes": {
+      "correct": 8,
+      "n": 17,
+      "acc": 0.4706
+    }
+  },
+  "geometry_all": {
+    "none": 300,
+    "SUPPORT": 42,
+    "CONFLICT": 38,
+    "UNKNOWN": 20
+  },
+  "geometry_hall": {
+    "none": 153,
+    "CONFLICT": 35,
+    "UNKNOWN": 7,
+    "SUPPORT": 5
+  },
+  "n_with_raw_A": 29,
+  "n_errors": 76
+}

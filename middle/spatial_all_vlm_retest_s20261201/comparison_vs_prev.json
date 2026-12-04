@@ -1,0 +1,32 @@
+{
+  "n_pairs": 69,
+  "spatial_weights": {
+    "W_ARG_SPATIAL": 0.5,
+    "W_GEO_SPATIAL": 1.5
+  },
+  "basic": {
+    "n": 69,
+    "acc_new": 0.5797,
+    "acc_prev": 0.7101,
+    "fixed": 0,
+    "broken": 9,
+    "net": -9
+  },
+  "hallucination": {
+    "n": 69,
+    "acc_new": 0.8116,
+    "acc_prev": 0.6087,
+    "fixed": 15,
+    "broken": 1,
+    "net": 14
+  },
+  "question": {
+    "n": 138,
+    "acc_new": 0.6957,
+    "acc_prev": 0.6594
+  },
+  "both_correct_new": 33,
+  "both_correct_prev": 25,
+  "expert_support_conflict_pairs": 32,
+  "expert_hall_no_tier": 40
+}

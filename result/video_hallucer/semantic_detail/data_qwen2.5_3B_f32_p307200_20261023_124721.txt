@@ -1,0 +1,16 @@
+VideoHallucer baseline
+split: semantic_detail
+model: Qwen2.5-VL-3B-Instruct
+frames: 32
+max_pixels: 307200
+time: 2026-10-23 12:47:21
+items: 200
+
+An item is correct only when both questions are correct.
+Rates use the number of items as the denominator.
+
+both correct: 136/200 (0.6800)
+both yes: 45/200 (0.2250)
+both no: 19/200 (0.0950)
+basic no, hallucination yes: 0/200 (0.0000)
+items with an unparsed answer: 0

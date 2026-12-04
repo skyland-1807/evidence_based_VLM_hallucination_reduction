@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/model/ActionFormer/actionformer_release" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/model/ActionFormer/pytorch_i3d" vcs="Git" />
+  </component>
+</project>

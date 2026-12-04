@@ -1,0 +1,15 @@
+VidHalluc action four-choice baseline
+split: action_4
+model: Qwen2.5-VL-3B-Instruct
+frames: 32
+max_pixels: 307200
+time: 2026-11-06 04:17:07
+questions: 4276
+
+A question is correct when the parsed letter set equals the gold letter.
+This is the accuracy computed by eval/evaluation/eval_mcq.py.
+Rates use the number of questions as the denominator.
+
+accuracy: 3547/4276 (0.8295)
+wrong letter: 556/4276 (0.1300)
+unparsed: 173/4276 (0.0405)

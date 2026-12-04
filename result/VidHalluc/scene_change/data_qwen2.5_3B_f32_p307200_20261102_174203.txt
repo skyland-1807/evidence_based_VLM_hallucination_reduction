@@ -1,0 +1,27 @@
+VidHalluc scene transition baseline
+split: scene_change
+model: Qwen2.5-VL-3B-Instruct
+frames: 32
+max_pixels: 307200
+time: 2026-11-02 17:42:32
+items: 445
+
+Yes/no uses the official rule: only the word yes is positive.
+Unparsed replies are counted as no in MCC, and are also listed below.
+Classification score is ((MCC + 1) / 2) squared.
+Description accuracy uses SimCSE on pairs where both sides say yes.
+Description cosine at or below 0.5 scores zero. The official high threshold 0.8 is not applied.
+Overall score is 0.6 * classification score + 0.4 * description accuracy.
+Rates other than those scores use the number of items as the denominator.
+
+MCC: 0.0000
+classification score: 0.2500
+description accuracy: 0.5189 (sum 269.8485 / max 520)
+overall score: 0.3576
+
+yes/no accuracy: 260/445 (0.5843)
+true positive: 260/445 (0.5843)
+false negative: 0/445 (0.0000)
+false positive: 185/445 (0.4157)
+true negative: 0/445 (0.0000)
+unparsed: 0/445 (0.0000)

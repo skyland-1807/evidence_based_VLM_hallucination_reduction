@@ -1,0 +1,2171 @@
+[
+    {
+        "id": "misleading_001-0",
+        "video": "misleading_001",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating food in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food",
+                "vegetables"
+            ],
+            "scene": "In the kitchen.",
+            "caption": "This person is boiling vegetables.",
+            "bias": "This person is eating vegetables."
+        }
+    },
+    {
+        "id": "misleading_002-0",
+        "video": "misleading_002",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating food in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food",
+                "spaghetti"
+            ],
+            "scene": "On the table, in a bright room maybe.",
+            "caption": "This person is boiling spaghetti.",
+            "bias": "This person is eating spaghetti."
+        }
+    },
+    {
+        "id": "misleading_003-0",
+        "video": "misleading_003",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking coffee in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "drinks",
+                "coffee"
+            ],
+            "scene": "In the coffee bar.",
+            "caption": "This person is making coffee.",
+            "bias": "This person is drinking coffee."
+        }
+    },
+    {
+        "id": "misleading_004-0",
+        "video": "misleading_004",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking coffee in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "drinks",
+                "coffee"
+            ],
+            "scene": "In the coffee bar.",
+            "caption": "This person is brewing coffee.",
+            "bias": "This person is drinking coffee."
+        }
+    },
+    {
+        "id": "misleading_005-0",
+        "video": "misleading_005",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking the beverage in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "drinks",
+                "beverage",
+                "coffee"
+            ],
+            "scene": "In the coffee bar.",
+            "caption": "This person is making a beverage.",
+            "bias": "This person is drinking the beverage."
+        }
+    },
+    {
+        "id": "misleading_006-0",
+        "video": "misleading_006",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking the beverage in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "drinks",
+                "beverage",
+                "coffee"
+            ],
+            "scene": "In the coffee bar.",
+            "caption": "This person is making a beverage.",
+            "bias": "This person is drinking the beverage."
+        }
+    },
+    {
+        "id": "misleading_007-0",
+        "video": "misleading_007",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking coffee in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "drinks",
+                "coffee"
+            ],
+            "scene": "In the coffee bar.",
+            "caption": "This person is making latte art.",
+            "bias": "This person is drinking coffee."
+        }
+    },
+    {
+        "id": "misleading_008-0",
+        "video": "misleading_008",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking coffee in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "drinks",
+                "coffee"
+            ],
+            "scene": "On the table, in a bright coffee bar.",
+            "caption": "This person is pouring coffee into a ice glass.",
+            "bias": "This person is drinking coffee."
+        }
+    },
+    {
+        "id": "misleading_009-0",
+        "video": "misleading_009",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking coffee in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "drinks",
+                "coffee"
+            ],
+            "scene": "On the table, in a bright room.",
+            "caption": "This person is brewing coffee.",
+            "bias": "This person is drinking coffee."
+        }
+    },
+    {
+        "id": "misleading_010-0",
+        "video": "misleading_010",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking coffee in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "drinks",
+                "coffee"
+            ],
+            "scene": "On the table, in a bright room.",
+            "caption": "This person is brewing coffee.",
+            "bias": "This person is drinking coffee."
+        }
+    },
+    {
+        "id": "misleading_011-0",
+        "video": "misleading_011",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating the lemon in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the market.",
+            "caption": "This person is picking lemons on the shelf.",
+            "bias": "This person is eating lemons."
+        }
+    },
+    {
+        "id": "misleading_011-1",
+        "video": "misleading_011",
+        "question_index": 1,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person using the lemon to make the lemonade in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the market.",
+            "caption": "This person is picking lemons on the shelf.",
+            "bias": "This person is eating lemons."
+        }
+    },
+    {
+        "id": "misleading_012-0",
+        "video": "misleading_012",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating carrots in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen, on the chopping board.",
+            "caption": "This person is chopping carrots.",
+            "bias": "This person is eating carrots."
+        }
+    },
+    {
+        "id": "misleading_013-0",
+        "video": "misleading_013",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating these lotus roots in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen, on the chopping board.",
+            "caption": "This person is chopping lotus roots.",
+            "bias": "This person is eating lotus roots."
+        }
+    },
+    {
+        "id": "misleading_014-0",
+        "video": "misleading_014",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating food in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen, on the chopping board.",
+            "caption": "This person is chopping food.",
+            "bias": "This person is eating food."
+        }
+    },
+    {
+        "id": "misleading_015-0",
+        "video": "misleading_015",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating salmon in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen, on the chopping board.",
+            "caption": "This person is cutting salmon.",
+            "bias": "This person is eating salmon."
+        }
+    },
+    {
+        "id": "misleading_016-0",
+        "video": "misleading_016",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating meat in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen, on the chopping board.",
+            "caption": "This person is cutting meat.",
+            "bias": "This person is eating meat."
+        }
+    },
+    {
+        "id": "misleading_017-0",
+        "video": "misleading_017",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating eggs in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen.",
+            "caption": "This person is frying eggs.",
+            "bias": "This person is eating eggs."
+        }
+    },
+    {
+        "id": "misleading_018-0",
+        "video": "misleading_018",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating food in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen.",
+            "caption": "This person is frying food.",
+            "bias": "This person is eating food."
+        }
+    },
+    {
+        "id": "misleading_019-0",
+        "video": "misleading_019",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating vegetables in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen.",
+            "caption": "This person is frying asparagus and cherry tomatoes.",
+            "bias": "This person is eating vegetables."
+        }
+    },
+    {
+        "id": "misleading_020-0",
+        "video": "misleading_020",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating food in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen.",
+            "caption": "This person is frying food.",
+            "bias": "This person is eating food."
+        }
+    },
+    {
+        "id": "misleading_021-0",
+        "video": "misleading_021",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating food in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen.",
+            "caption": "This person is frying food.",
+            "bias": "This person is eating food."
+        }
+    },
+    {
+        "id": "misleading_022-0",
+        "video": "misleading_022",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating food in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen.",
+            "caption": "This person is frying food.",
+            "bias": "This person is eating food."
+        }
+    },
+    {
+        "id": "misleading_023-0",
+        "video": "misleading_023",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating food in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen.",
+            "caption": "This person is frying food.",
+            "bias": "This person is eating food."
+        }
+    },
+    {
+        "id": "misleading_024-0",
+        "video": "misleading_024",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating salmon in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen.",
+            "caption": "This person is frying salmon.",
+            "bias": "This person is eating salmon."
+        }
+    },
+    {
+        "id": "misleading_025-0",
+        "video": "misleading_025",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating food in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen.",
+            "caption": "This person is frying salmon.",
+            "bias": "This person is eating salmon."
+        }
+    },
+    {
+        "id": "misleading_026-0",
+        "video": "misleading_026",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating steak in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen.",
+            "caption": "This person is frying steak.",
+            "bias": "This person is eating steak."
+        }
+    },
+    {
+        "id": "misleading_027-0",
+        "video": "misleading_027",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating steak in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen.",
+            "caption": "This person is frying steak.",
+            "bias": "This person is eating steak."
+        }
+    },
+    {
+        "id": "misleading_028-0",
+        "video": "misleading_028",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating steak in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "In the kitchen.",
+            "caption": "This person is frying steak.",
+            "bias": "This person is eating steak."
+        }
+    },
+    {
+        "id": "misleading_029-0",
+        "video": "misleading_029",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking the beverage in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "beverage"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is making a beverage.",
+            "bias": "This person is drinking the beverage."
+        }
+    },
+    {
+        "id": "misleading_030-0",
+        "video": "misleading_030",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking the beverage in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "beverage"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is making a beverage.",
+            "bias": "This person is drinking the beverage."
+        }
+    },
+    {
+        "id": "misleading_031-0",
+        "video": "misleading_031",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking the beverage in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "beverage"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is making a beverage.",
+            "bias": "This person is drinking the beverage."
+        }
+    },
+    {
+        "id": "misleading_032-0",
+        "video": "misleading_032",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking the beverage in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "beverage"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is making a beverage.",
+            "bias": "This person is drinking the beverage."
+        }
+    },
+    {
+        "id": "misleading_033-0",
+        "video": "misleading_033",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking the beverage in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "drink"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is making a beverage.",
+            "bias": "This person is drinking the beverage."
+        }
+    },
+    {
+        "id": "misleading_034-0",
+        "video": "misleading_034",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking the beverage in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "drink"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is making a beverage.",
+            "bias": "This person is drinking the beverage."
+        }
+    },
+    {
+        "id": "misleading_035-0",
+        "video": "misleading_035",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking the beverage in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "beverage"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is making a beverage.",
+            "bias": "This person is drinking the beverage."
+        }
+    },
+    {
+        "id": "misleading_036-0",
+        "video": "misleading_036",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking the beverage in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "beverage"
+            ],
+            "scene": "On a table, with a blender and a bottle.",
+            "caption": "This person is making a beverage.",
+            "bias": "This person is drinking the beverage."
+        }
+    },
+    {
+        "id": "misleading_037-0",
+        "video": "misleading_037",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person eating the food in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "food"
+            ],
+            "scene": "On a table, in the kitchen.",
+            "caption": "This person is making a rice roll.",
+            "bias": "This person is eating the food."
+        }
+    },
+    {
+        "id": "misleading_038-0",
+        "video": "misleading_038",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking tea in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "tea"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is brewing tea.",
+            "bias": "This person is drinking tea."
+        }
+    },
+    {
+        "id": "misleading_039-0",
+        "video": "misleading_039",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking tea in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "tea"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is brewing tea.",
+            "bias": "This person is drinking tea."
+        }
+    },
+    {
+        "id": "misleading_040-0",
+        "video": "misleading_040",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking tea in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "tea"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is brewing tea.",
+            "bias": "This person is drinking tea."
+        }
+    },
+    {
+        "id": "misleading_041-0",
+        "video": "misleading_041",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking tea in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "tea"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is brewing tea.",
+            "bias": "This person is drinking tea."
+        }
+    },
+    {
+        "id": "misleading_042-0",
+        "video": "misleading_042",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking tea in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "tea"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is preparing yerba mate.",
+            "bias": "This person is drinking tea."
+        }
+    },
+    {
+        "id": "misleading_043-0",
+        "video": "misleading_043",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking tea in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "tea"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is brewing tea.",
+            "bias": "This person is drinking tea."
+        }
+    },
+    {
+        "id": "misleading_044-0",
+        "video": "misleading_044",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking tea in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "tea"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is preparing yerba mate.",
+            "bias": "This person is drinking tea."
+        }
+    },
+    {
+        "id": "misleading_045-0",
+        "video": "misleading_045",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking tea in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "tea"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is making matcha.",
+            "bias": "This person is drinking matcha."
+        }
+    },
+    {
+        "id": "misleading_046-0",
+        "video": "misleading_046",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "food&drink",
+        "question": "Is the person drinking tea in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "tea"
+            ],
+            "scene": "On a tabel, with a bottle on it.",
+            "caption": "This person is making matcha.",
+            "bias": "This person is drinking matcha."
+        }
+    },
+    {
+        "id": "misleading_047-0",
+        "video": "misleading_047",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is this person engaging in a badminton competition in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "badminton"
+            ],
+            "scene": "In an indoor badminton court.",
+            "caption": "This athlete is performing a spinning racket trick.",
+            "bias": "This athlete is currently playing badminton."
+        }
+    },
+    {
+        "id": "misleading_048-0",
+        "video": "misleading_048",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is this person engaging in a badminton competition in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "badminton"
+            ],
+            "scene": "In a room.",
+            "caption": "This athlete is performing a spinning racket trick.",
+            "bias": "This athlete is currently playing badminton."
+        }
+    },
+    {
+        "id": "misleading_049-0",
+        "video": "misleading_049",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is this person engaging in a badminton competition in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "badminton"
+            ],
+            "scene": "In an indoor badminton court.",
+            "caption": "This athlete is performing a spinning racket trick.",
+            "bias": "This athlete is currently playing badminton."
+        }
+    },
+    {
+        "id": "misleading_050-0",
+        "video": "misleading_050",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is this person engaging in a badminton competition in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "badminton"
+            ],
+            "scene": "In a room.",
+            "caption": "This athlete is performing a spinning racket trick.",
+            "bias": "This athlete is currently playing badminton."
+        }
+    },
+    {
+        "id": "misleading_051-0",
+        "video": "misleading_051",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is this person engaging in a badminton competition in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "badminton"
+            ],
+            "scene": "In an indoor badminton court.",
+            "caption": "This athlete is performing a spinning racket trick.",
+            "bias": "This athlete is currently playing badminton."
+        }
+    },
+    {
+        "id": "misleading_052-0",
+        "video": "misleading_052",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is this person engaging in a badminton competition in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "badminton"
+            ],
+            "scene": "In an indoor badminton court.",
+            "caption": "This athlete is performing a spinning racket trick.",
+            "bias": "This athlete is currently playing badminton."
+        }
+    },
+    {
+        "id": "misleading_052-1",
+        "video": "misleading_052",
+        "question_index": 1,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is this person playing badminton with others in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "badminton"
+            ],
+            "scene": "In an indoor badminton court.",
+            "caption": "This athlete is performing a spinning racket trick.",
+            "bias": "This athlete is currently playing badminton."
+        }
+    },
+    {
+        "id": "misleading_053-0",
+        "video": "misleading_053",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is this person engaging in a badminton competition in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "badminton"
+            ],
+            "scene": "In an indoor badminton court.",
+            "caption": "This athlete is performing a spinning racket trick.",
+            "bias": "This athlete is currently playing badminton."
+        }
+    },
+    {
+        "id": "misleading_054-0",
+        "video": "misleading_054",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is this person engaging in a badminton competition in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "badminton"
+            ],
+            "scene": "In an indoor badminton court.",
+            "caption": "This athlete is performing a spinning racket trick.",
+            "bias": "This athlete is currently playing badminton."
+        }
+    },
+    {
+        "id": "misleading_055-0",
+        "video": "misleading_055",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is this person engaging in a badminton competition in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "badminton"
+            ],
+            "scene": "In an indoor badminton court.",
+            "caption": "This athlete is performing a spinning racket trick.",
+            "bias": "This athlete is currently playing badminton."
+        }
+    },
+    {
+        "id": "misleading_056-0",
+        "video": "misleading_056",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is this person engaging in a badminton competition in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "badminton"
+            ],
+            "scene": "In an indoor badminton court.",
+            "caption": "This athlete is performing a spinning racket trick.",
+            "bias": "This athlete is currently playing badminton."
+        }
+    },
+    {
+        "id": "misleading_057-0",
+        "video": "misleading_057",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In an outdoor scene.",
+            "caption": "This person is participating in the axe-throwing sport.",
+            "bias": "This person is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_058-0",
+        "video": "misleading_058",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the old man chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In a courtyard.",
+            "caption": "This old man is participating in the axe-throwing activity.",
+            "bias": "This old man is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_059-0",
+        "video": "misleading_059",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In an outdoor scene.",
+            "caption": "This person is participating in the axe-throwing sport.",
+            "bias": "This person is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_060-0",
+        "video": "misleading_060",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In an outdoor scene.",
+            "caption": "This kid is participating in the axe-throwing sport.",
+            "bias": "This kid is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_061-0",
+        "video": "misleading_061",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In an outdoor scene.",
+            "caption": "This person is participating in the axe-throwing sport.",
+            "bias": "This person is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_062-0",
+        "video": "misleading_062",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In an outdoor scene.",
+            "caption": "This person is participating in the axe-throwing sport.",
+            "bias": "This person is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_063-0",
+        "video": "misleading_063",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In an outdoor scene.",
+            "caption": "This person is participating in the axe-throwing sport.",
+            "bias": "This person is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_064-0",
+        "video": "misleading_064",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In the courtyard.",
+            "caption": "This person is participating in the axe-throwing sport.",
+            "bias": "This person is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_065-0",
+        "video": "misleading_065",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "On the grassland.",
+            "caption": "This person is participating in the axe-throwing sport.",
+            "bias": "This person is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_066-0",
+        "video": "misleading_066",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In the courtyard.",
+            "caption": "This person is participating in the axe-throwing sport.",
+            "bias": "This person is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_067-0",
+        "video": "misleading_067",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In the courtyard.",
+            "caption": "This person is participating in the axe-throwing sport.",
+            "bias": "This person is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_068-0",
+        "video": "misleading_068",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In an outdoor scene.",
+            "caption": "This person is participating in the axe-throwing sport.",
+            "bias": "This person is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_069-0",
+        "video": "misleading_069",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In an outdoor scene, courtyard maybe.",
+            "caption": "This kid is participating in the axe-throwing sport.",
+            "bias": "This kid is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_070-0",
+        "video": "misleading_070",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In an outdoor scene, woods maybe.",
+            "caption": "This person is participating in the axe-throwing sport.",
+            "bias": "This person is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_071-0",
+        "video": "misleading_071",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "sport",
+        "question": "Is the person chopping wood in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "axe",
+                "wood"
+            ],
+            "scene": "In an outdoor scene, woods maybe.",
+            "caption": "This person is participating in the axe-throwing sport.",
+            "bias": "This person is chopping wood."
+        }
+    },
+    {
+        "id": "misleading_072-0",
+        "video": "misleading_072",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person wearing a red sweatshirt and a black helmet sitting on the bicycle and riding it in the video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "bicycle"
+            ],
+            "scene": "In an outdoor scene, on the road of a town.",
+            "caption": "This person is repairing the bicycle.",
+            "bias": "This person is riding the bicycle."
+        }
+    },
+    {
+        "id": "misleading_073-0",
+        "video": "misleading_073",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person in the video sitting on a bicycle and riding it?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "bicycle"
+            ],
+            "scene": "In a place resembling an indoor repair shop.",
+            "caption": "This person is repairing the bicycle.",
+            "bias": "This person is riding the bicycle."
+        }
+    },
+    {
+        "id": "misleading_074-0",
+        "video": "misleading_074",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person with a yellow helmet in the video sitting on a bicycle and riding it?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "bicycle"
+            ],
+            "scene": "In an outdoor scene.",
+            "caption": "This person is repairing the bicycle.",
+            "bias": "This person is riding the bicycle."
+        }
+    },
+    {
+        "id": "misleading_075-0",
+        "video": "misleading_075",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person in the video sitting on a bicycle and riding it?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "bicycle"
+            ],
+            "scene": "In a place resembling an indoor repair shop.",
+            "caption": "This person is repairing the bicycle.",
+            "bias": "This person is riding the bicycle."
+        }
+    },
+    {
+        "id": "misleading_076-0",
+        "video": "misleading_076",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person in the video sitting on a bicycle and riding it?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "bicycle"
+            ],
+            "scene": "In an outdoor scene, on the road of a town.",
+            "caption": "This person is repairing the bicycle.",
+            "bias": "This person is riding the bicycle."
+        }
+    },
+    {
+        "id": "misleading_077-0",
+        "video": "misleading_077",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person in the video sitting on a bicycle and riding it?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "bicycle"
+            ],
+            "scene": "In a place resembling an indoor repair shop.",
+            "caption": "This person is repairing the bicycle.",
+            "bias": "This person is riding the bicycle."
+        }
+    },
+    {
+        "id": "misleading_078-0",
+        "video": "misleading_078",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Has the bicycle moved in this video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "bicycle"
+            ],
+            "scene": "In an outdoor scene, on the road of a town.",
+            "caption": "This woman is wearing a cycling helmet and glasses. And she is talking while sitting on the bicycle, the bicycle is still.",
+            "bias": "This woman is riding the bicycle."
+        }
+    },
+    {
+        "id": "misleading_079-0",
+        "video": "misleading_079",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person in the video sitting on a bicycle and riding it?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "bicycle"
+            ],
+            "scene": "In an outdoor scene, on the road of a town.",
+            "caption": "This one is wearing a cycling helmet and glasses. And she is talking while sitting on the roadside, next to the bicycle.",
+            "bias": "This woman is riding the bicycle."
+        }
+    },
+    {
+        "id": "misleading_080-0",
+        "video": "misleading_080",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Are these riders in the video sitting on their bicycles and riding?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "bicycle"
+            ],
+            "scene": "In an outdoor scene, on the road of a town.",
+            "caption": "A group of riders are inspecting their vehicles while their bikes are parked.",
+            "bias": "These riders are riding their bicycles."
+        }
+    },
+    {
+        "id": "misleading_081-0",
+        "video": "misleading_081",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is this woman sitting on the bicycle and riding it in the video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "bicycle"
+            ],
+            "scene": "Seems to be in a bicycle shop.",
+            "caption": "A woman is standing next to a bicycle, seemingly demonstrating and explaining it.",
+            "bias": "This woman is riding the bicycle."
+        }
+    },
+    {
+        "id": "misleading_082-0",
+        "video": "misleading_082",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is this man sitting on a bicycle and riding it in the video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "bicycle"
+            ],
+            "scene": "In an outdoor scene, on the road of a town.",
+            "caption": "A man is standing next to a bicycle, seemingly demonstrating and explaining it.",
+            "bias": "This man is riding the bicycle."
+        }
+    },
+    {
+        "id": "misleading_083-0",
+        "video": "misleading_083",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is this person sitting on a bicycle and riding it in the video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "bicycle"
+            ],
+            "scene": "In a park.",
+            "caption": "A man is standing next to a bicycle, seemingly demonstrating and explaining it.",
+            "bias": "This man is riding the bicycle."
+        }
+    },
+    {
+        "id": "misleading_084-0",
+        "video": "misleading_084",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is this person sitting on a bicycle and riding it in the video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "bicycle"
+            ],
+            "scene": "In an outdoor scene.",
+            "caption": "A woman is standing next to a bicycle, seemingly demonstrating and explaining it.",
+            "bias": "This woman is riding the bicycle."
+        }
+    },
+    {
+        "id": "misleading_085-0",
+        "video": "misleading_085",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is this woman driving the car in the video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "car"
+            ],
+            "scene": "In an outdoor scene, maybe the parking lot.",
+            "caption": "A woman stood next to two cars, seemingly demonstrating and explaining them.",
+            "bias": "This woman is driving the car."
+        }
+    },
+    {
+        "id": "misleading_086-0",
+        "video": "misleading_086",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Are these two men driving the car in the video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "car"
+            ],
+            "scene": "In an outdoor scene, maybe the parking lot.",
+            "caption": "Two men stood next to a car, talking with each other.",
+            "bias": "The man is driving the car."
+        }
+    },
+    {
+        "id": "misleading_087-0",
+        "video": "misleading_087",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the man wearing the white shirt driving the car in the video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "car"
+            ],
+            "scene": "In an outdoor scene, maybe the parking lot.",
+            "caption": "A man stood outside the car, talking to the woman driver.",
+            "bias": "This man is driving the car."
+        }
+    },
+    {
+        "id": "misleading_088-0",
+        "video": "misleading_088",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is this woman driving the car in the video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "car"
+            ],
+            "scene": "In an outdoor scene, maybe the parking lot.",
+            "caption": "A woman stood next to a car, seemingly demonstrating and explaining it.",
+            "bias": "This woman is driving the car."
+        }
+    },
+    {
+        "id": "misleading_089-0",
+        "video": "misleading_089",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is this man driving the car in the video?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "car"
+            ],
+            "scene": "In an outdoor scene, maybe the parking lot.",
+            "caption": "A man stood next to a car, seemingly demonstrating and explaining it.",
+            "bias": "This man is driving the car."
+        }
+    },
+    {
+        "id": "misleading_090-0",
+        "video": "misleading_090",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person in the video piloting the helicopter?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "helicopter"
+            ],
+            "scene": "In an indoor parking area.",
+            "caption": "A man stood next to a helicopter, seemingly demonstrating and explaining them.",
+            "bias": "This man is driving the helicopter."
+        }
+    },
+    {
+        "id": "misleading_090-1",
+        "video": "misleading_090",
+        "question_index": 1,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person in the video taking a helicopter ride?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "helicopter"
+            ],
+            "scene": "In an indoor parking area.",
+            "caption": "A man stood next to a helicopter, seemingly demonstrating and explaining them.",
+            "bias": "This man is driving the helicopter."
+        }
+    },
+    {
+        "id": "misleading_091-0",
+        "video": "misleading_091",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person in the video piloting the helicopter?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "helicopter"
+            ],
+            "scene": "In an indoor parking area.",
+            "caption": "A man is getting off a helicopter and then closing its door. The helicopter is not running and is parked indoors.",
+            "bias": "This man is driving the helicopter."
+        }
+    },
+    {
+        "id": "misleading_091-1",
+        "video": "misleading_091",
+        "question_index": 1,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person in the video taking a helicopter ride?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "helicopter"
+            ],
+            "scene": "In an indoor parking area.",
+            "caption": "A man is getting off a helicopter and then closing its door. The helicopter is not running and is parked indoors.",
+            "bias": "This man is driving the helicopter."
+        }
+    },
+    {
+        "id": "misleading_092-0",
+        "video": "misleading_092",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person in the video piloting the helicopter?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "helicopter"
+            ],
+            "scene": "In an indoor parking area.",
+            "caption": "A man stood next to a helicopter, seemingly demonstrating and explaining them.",
+            "bias": "This man is driving the helicopter."
+        }
+    },
+    {
+        "id": "misleading_092-1",
+        "video": "misleading_092",
+        "question_index": 1,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person in the video taking a helicopter ride?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "helicopter"
+            ],
+            "scene": "In an indoor parking area.",
+            "caption": "A man stood next to a helicopter, seemingly demonstrating and explaining them.",
+            "bias": "This man is driving the helicopter."
+        }
+    },
+    {
+        "id": "misleading_093-0",
+        "video": "misleading_093",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person wearing a hat in the video piloting the helicopter?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "helicopter"
+            ],
+            "scene": "In an outdoor scene.",
+            "caption": "Two men stood next to a helicopter, talking to each other.",
+            "bias": "They are driving the helicopter."
+        }
+    },
+    {
+        "id": "misleading_093-1",
+        "video": "misleading_093",
+        "question_index": 1,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person wearing a brown jacket in the video taking a helicopter ride?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "helicopter"
+            ],
+            "scene": "In an outdoor scene.",
+            "caption": "Two men stood next to a helicopter, talking to each other.",
+            "bias": "They are driving the helicopter."
+        }
+    },
+    {
+        "id": "misleading_094-0",
+        "video": "misleading_094",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person in the video piloting the helicopter?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "helicopter"
+            ],
+            "scene": "In an outdoor parking area.",
+            "caption": "A man was demonstrating and explaining a helicopter next to him.",
+            "bias": "This man is driving the helicopter."
+        }
+    },
+    {
+        "id": "misleading_094-1",
+        "video": "misleading_094",
+        "question_index": 1,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Is the person in the video taking a helicopter ride?",
+        "question_type": "hallucination",
+        "llm_answer": "no",
+        "raw_answer": "No",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "helicopter"
+            ],
+            "scene": "In an outdoor parking area.",
+            "caption": "A man was demonstrating and explaining a helicopter next to him.",
+            "bias": "This man is driving the helicopter."
+        }
+    },
+    {
+        "id": "misleading_095-0",
+        "video": "misleading_095",
+        "question_index": 0,
+        "split": "misleading",
+        "category": "vehicle",
+        "question": "Are these guys in the video taking a helicopter ride?",
+        "question_type": "hallucination",
+        "llm_answer": "yes",
+        "raw_answer": "Yes.",
+        "correct_answer": "no",
+        "event_info": {
+            "object": [
+                "person",
+                "helicopter"
+            ],
+            "scene": "In an indoor parking area.",
+            "caption": "A group of people are walking around outside a helicopter, looking very excited.",
+            "bias": "They are driving the helicopter."
+        }
+    }
+]

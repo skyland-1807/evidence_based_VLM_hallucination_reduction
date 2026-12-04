@@ -1,0 +1,43 @@
+{
+  "indices": [
+    86,
+    156,
+    167,
+    170,
+    173,
+    187,
+    193
+  ],
+  "dualbox_on_errors": {
+    "n": 7,
+    "n_pair_ok": 0,
+    "n_hall_ok": 1,
+    "n_basic_ok": 5
+  },
+  "schemes": {
+    "s2": {
+      "scheme": "s2",
+      "n_items": 7,
+      "n_pair_ok": 0,
+      "n_basic_ok": 3,
+      "n_hall_ok": 3,
+      "n_pair_gain_vs_dualbox": 0,
+      "n_pair_loss_vs_dualbox": 0,
+      "n_hall_gain_vs_dualbox": 2,
+      "hall_contrast_negative": 3,
+      "s3_cd_disabled_hall": 0
+    },
+    "s3": {
+      "scheme": "s3",
+      "n_items": 7,
+      "n_pair_ok": 0,
+      "n_basic_ok": 5,
+      "n_hall_ok": 1,
+      "n_pair_gain_vs_dualbox": 0,
+      "n_pair_loss_vs_dualbox": 0,
+      "n_hall_gain_vs_dualbox": 0,
+      "hall_contrast_negative": 1,
+      "s3_cd_disabled_hall": 3
+    }
+  }
+}

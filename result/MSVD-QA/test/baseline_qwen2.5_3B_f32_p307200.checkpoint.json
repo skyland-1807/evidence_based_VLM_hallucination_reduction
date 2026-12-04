@@ -1,0 +1,9 @@
+{
+    "split": "test",
+    "frames": 32,
+    "max_pixels": 307200,
+    "result_file": "baseline_qwen2.5_3B_f32_p307200.json",
+    "completed_items": 13157,
+    "next_index": 13157,
+    "total_items": 13157
+}

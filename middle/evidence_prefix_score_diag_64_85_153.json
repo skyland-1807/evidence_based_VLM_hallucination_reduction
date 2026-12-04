@@ -1,0 +1,347 @@
+[
+  {
+    "item_index": 64,
+    "question": "Does the child hold the bat in the video?",
+    "video": "1123_4410839941_0_86.mp4",
+    "parsed": {
+      "subject": "child",
+      "object": "bat",
+      "spatial": null,
+      "verb": "hold"
+    },
+    "thresholds": {
+      "detect_conf": 0.15,
+      "TAU_OBJ": 0.3,
+      "TAU_TRACK": 0.3,
+      "TAU_SEL": 0.05,
+      "TOP_K": 10
+    },
+    "vocab_classes": [
+      "child",
+      "kid",
+      "boy",
+      "girl",
+      "bat",
+      "baseball bat",
+      "baseball",
+      "hand",
+      "hands",
+      "children",
+      "cricket bat"
+    ],
+    "O_raw": {
+      "n": 28,
+      "min": 0.15122954547405243,
+      "p25": 0.17749391496181488,
+      "p50": 0.22296471893787384,
+      "p75": 0.2658354341983795,
+      "max": 0.4411589801311493,
+      "hist": {
+        "[0.15,0.20)": 12,
+        "[0.20,0.25)": 6,
+        "[0.25,0.30)": 6,
+        "[0.30,0.40)": 3,
+        "[0.40,0.50)": 1,
+        "[0.50,0.70)": 0,
+        ">=0.70": 0
+      },
+      "categories": {
+        "hands": 15,
+        "boy": 6,
+        "kid": 4,
+        "children": 3
+      }
+    },
+    "O_after_TAU_OBJ": {
+      "n": 4,
+      "min": 0.3394344747066498,
+      "p50": 0.372200071811676,
+      "max": 0.4411589801311493,
+      "hist": {
+        "[0.30,0.40)": 3,
+        "[0.40,0.50)": 1,
+        "[0.50,0.70)": 0,
+        ">=0.70": 0
+      },
+      "categories": {
+        "hands": 2,
+        "kid": 2
+      }
+    },
+    "T_after_denoise": {
+      "n": 2,
+      "scores": [
+        0.441,
+        0.359
+      ],
+      "categories": [
+        "hands",
+        "hands"
+      ]
+    },
+    "selected": {
+      "O": 4,
+      "T": 2,
+      "R": []
+    },
+    "pairing": {
+      "n_nodes": 6,
+      "subject_matches_top": [
+        {
+          "category": "kid",
+          "match": 1.0,
+          "det_score": 0.372,
+          "source": "O"
+        },
+        {
+          "category": "kid",
+          "match": 1.0,
+          "det_score": 0.339,
+          "source": "O"
+        }
+      ],
+      "object_matches_top": [],
+      "pair_found": false,
+      "pair_categories": null
+    },
+    "why_no_R": "no object-category match after denoise"
+  },
+  {
+    "item_index": 85,
+    "question": "Does the adult grab the hamster/rat in the video?",
+    "video": "0048_3846475848_1063_1078.mp4",
+    "parsed": {
+      "subject": "adult",
+      "object": "hamster/rat",
+      "spatial": null,
+      "verb": "grab"
+    },
+    "thresholds": {
+      "detect_conf": 0.15,
+      "TAU_OBJ": 0.3,
+      "TAU_TRACK": 0.3,
+      "TAU_SEL": 0.05,
+      "TOP_K": 10
+    },
+    "vocab_classes": [
+      "adult",
+      "person",
+      "man",
+      "woman",
+      "hamster",
+      "rat",
+      "rodent",
+      "small animal",
+      "small",
+      "animal",
+      "hand",
+      "arm",
+      "hamster rat",
+      "people",
+      "human",
+      "someone",
+      "somebody",
+      "grown-up",
+      "mouse"
+    ],
+    "O_raw": {
+      "n": 7,
+      "min": 0.16518738865852356,
+      "p25": 0.19279992580413818,
+      "p50": 0.1952683925628662,
+      "p75": 0.2209673672914505,
+      "max": 0.30895161628723145,
+      "hist": {
+        "[0.15,0.20)": 4,
+        "[0.20,0.25)": 1,
+        "[0.25,0.30)": 1,
+        "[0.30,0.40)": 1,
+        "[0.40,0.50)": 0,
+        "[0.50,0.70)": 0,
+        ">=0.70": 0
+      },
+      "categories": {
+        "human": 4,
+        "arm": 2,
+        "hand": 1
+      }
+    },
+    "O_after_TAU_OBJ": {
+      "n": 1,
+      "min": 0.30895161628723145,
+      "p50": 0.30895161628723145,
+      "max": 0.30895161628723145,
+      "hist": {
+        "[0.30,0.40)": 1,
+        "[0.40,0.50)": 0,
+        "[0.50,0.70)": 0,
+        ">=0.70": 0
+      },
+      "categories": {
+        "human": 1
+      }
+    },
+    "T_after_denoise": {
+      "n": 0,
+      "scores": [],
+      "categories": []
+    },
+    "selected": {
+      "O": 1,
+      "T": 0,
+      "R": []
+    },
+    "pairing": {
+      "n_nodes": 1,
+      "subject_matches_top": [
+        {
+          "category": "human",
+          "match": 0.75,
+          "det_score": 0.309,
+          "source": "O"
+        }
+      ],
+      "object_matches_top": [],
+      "pair_found": false,
+      "pair_categories": null
+    },
+    "why_no_R": "no object-category match after denoise"
+  },
+  {
+    "item_index": 153,
+    "question": "Is a ball right to an elephant in the video?",
+    "video": "ILSVRC2015_train_01141000_0_45.mp4",
+    "parsed": {
+      "subject": "ball",
+      "object": "to an elephant",
+      "spatial": "right_of",
+      "verb": null
+    },
+    "thresholds": {
+      "detect_conf": 0.15,
+      "TAU_OBJ": 0.3,
+      "TAU_TRACK": 0.3,
+      "TAU_SEL": 0.05,
+      "TOP_K": 10
+    },
+    "vocab_classes": [
+      "ball",
+      "elephant",
+      "to an elephant",
+      "football",
+      "sports ball",
+      "basketball",
+      "soccer ball"
+    ],
+    "O_raw": {
+      "n": 21,
+      "min": 0.8748619556427002,
+      "p25": 0.8935880661010742,
+      "p50": 0.911510169506073,
+      "p75": 0.9237374067306519,
+      "max": 0.9420590400695801,
+      "hist": {
+        "[0.15,0.20)": 0,
+        "[0.20,0.25)": 0,
+        "[0.25,0.30)": 0,
+        "[0.30,0.40)": 0,
+        "[0.40,0.50)": 0,
+        "[0.50,0.70)": 0,
+        ">=0.70": 21
+      },
+      "categories": {
+        "elephant": 21
+      }
+    },
+    "O_after_TAU_OBJ": {
+      "n": 21,
+      "min": 0.8748619556427002,
+      "p50": 0.911510169506073,
+      "max": 0.9420590400695801,
+      "hist": {
+        "[0.30,0.40)": 0,
+        "[0.40,0.50)": 0,
+        "[0.50,0.70)": 0,
+        ">=0.70": 21
+      },
+      "categories": {
+        "elephant": 21
+      }
+    },
+    "T_after_denoise": {
+      "n": 3,
+      "scores": [
+        0.927,
+        0.915,
+        0.886
+      ],
+      "categories": [
+        "elephant",
+        "elephant",
+        "elephant"
+      ]
+    },
+    "selected": {
+      "O": 7,
+      "T": 3,
+      "R": []
+    },
+    "pairing": {
+      "n_nodes": 24,
+      "subject_matches_top": [],
+      "object_matches_top": [
+        {
+          "category": "elephant",
+          "match": 1.0,
+          "det_score": 0.942,
+          "source": "O"
+        },
+        {
+          "category": "elephant",
+          "match": 1.0,
+          "det_score": 0.939,
+          "source": "O"
+        },
+        {
+          "category": "elephant",
+          "match": 1.0,
+          "det_score": 0.934,
+          "source": "O"
+        },
+        {
+          "category": "elephant",
+          "match": 1.0,
+          "det_score": 0.927,
+          "source": "T"
+        },
+        {
+          "category": "elephant",
+          "match": 1.0,
+          "det_score": 0.927,
+          "source": "O"
+        },
+        {
+          "category": "elephant",
+          "match": 1.0,
+          "det_score": 0.926,
+          "source": "O"
+        },
+        {
+          "category": "elephant",
+          "match": 1.0,
+          "det_score": 0.924,
+          "source": "O"
+        },
+        {
+          "category": "elephant",
+          "match": 1.0,
+          "det_score": 0.923,
+          "source": "O"
+        }
+      ],
+      "pair_found": false,
+      "pair_categories": null
+    },
+    "why_no_R": "no subject-category match after denoise"
+  }
+]

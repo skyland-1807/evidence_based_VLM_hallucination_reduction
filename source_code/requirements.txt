@@ -1,0 +1,18 @@
+# Qwen2.5-VL smoke test.
+# Install the Intel GPU build of PyTorch first. A later pip install from
+# the default index can replace it with a CPU wheel, so keep this index.
+#   python -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/xpu
+# Then:
+#   python -m pip install -r source_code/requirements.txt
+transformers>=4.49.0
+accelerate
+qwen-vl-utils
+av
+ultralytics>=8.3.0
+# YOLO-World smoke uses yolov8s-worldv2.pt (auto-downloaded on first run).
+# ActionFormer release extras (inference import chain):
+pandas
+joblib
+PyYAML
+gdown
+opencv-python

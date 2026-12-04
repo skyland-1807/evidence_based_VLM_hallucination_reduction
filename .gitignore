@@ -1,0 +1,20 @@
+# Files larger than 100MB, plus local datasets and model checkpoints.
+# Generated 2026-12-04 from a full tree scan of E:/Essay.
+# GitHub rejects blobs above 100MB.
+
+# Datasets, downloaded models, and local paper copies (not pushed).
+dataset/
+model/
+Reference/
+
+# Local API credentials.
+API_KEY/
+
+# Python bytecode.
+__pycache__/
+*.pyc
+
+# Other files larger than 100MB outside those directories.
+weights/clip/ViT-B-32.pt
+source_code/evidence_prefix/weights/clip/ViT-B-32.pt
+source_code/confirmed/evidence_prefix_pair_contrast_20261126/weights/clip/ViT-B-32.pt

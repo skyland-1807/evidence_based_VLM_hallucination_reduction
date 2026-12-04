@@ -1,0 +1,47 @@
+[
+  {
+    "sample_index": 409,
+    "id": 37757,
+    "video_id": 1467,
+    "question": "who is shooting a machine gun?",
+    "correct_answer": "man",
+    "llm_answer": "man",
+    "raw_answer": "man",
+    "predicted_for_judge": "man",
+    "exact_match": true,
+    "judge_pred": "yes",
+    "judge_score": 5,
+    "judge_raw": "{'pred': 'yes', 'score': 5}",
+    "semantic_correct": true
+  },
+  {
+    "sample_index": 1824,
+    "id": 39172,
+    "video_id": 1510,
+    "question": "who is adding drinks in the jug?",
+    "correct_answer": "man",
+    "llm_answer": "man",
+    "raw_answer": "man",
+    "predicted_for_judge": "man",
+    "exact_match": true,
+    "judge_pred": "yes",
+    "judge_score": 5,
+    "judge_raw": "{'pred': 'yes', 'score': 5}",
+    "semantic_correct": true
+  },
+  {
+    "sample_index": 10476,
+    "id": 47824,
+    "video_id": 1860,
+    "question": "who is pushing a car across a parking lot while someone sits in the drivers seat?",
+    "correct_answer": "man",
+    "llm_answer": "person",
+    "raw_answer": "person",
+    "predicted_for_judge": "person",
+    "exact_match": false,
+    "judge_pred": "yes",
+    "judge_score": 4,
+    "judge_raw": "{'pred': 'yes', 'score': 4}",
+    "semantic_correct": true
+  }
+]

@@ -1,0 +1,232 @@
+{
+  "seed": 20261202,
+  "n_per_mode": 10,
+  "selected": {
+    "object": [
+      7,
+      15,
+      18,
+      35,
+      40,
+      108,
+      112,
+      135,
+      139,
+      148
+    ],
+    "spatial": [
+      59,
+      62,
+      76,
+      86,
+      156,
+      167,
+      170,
+      173,
+      187,
+      193
+    ],
+    "action": [
+      55,
+      61,
+      64,
+      68,
+      85,
+      92,
+      98,
+      155,
+      159,
+      165
+    ]
+  },
+  "flat_indices": [
+    7,
+    15,
+    18,
+    35,
+    40,
+    55,
+    59,
+    61,
+    62,
+    64,
+    68,
+    76,
+    85,
+    86,
+    92,
+    98,
+    108,
+    112,
+    135,
+    139,
+    148,
+    155,
+    156,
+    159,
+    165,
+    167,
+    170,
+    173,
+    187,
+    193
+  ],
+  "notes": {
+    "object": [
+      {
+        "item_index": 7,
+        "basic": "Is there a chair in the video?",
+        "hall": "Is there a ladder in the video?"
+      },
+      {
+        "item_index": 15,
+        "basic": "Is there a bench in the video?",
+        "hall": "Is there a table in the video?"
+      },
+      {
+        "item_index": 18,
+        "basic": "Is there a leopard in the video?",
+        "hall": "Is there a jaguar in the video?"
+      },
+      {
+        "item_index": 35,
+        "basic": "Is there a chair in the video?",
+        "hall": "Is there a ladder in the video?"
+      },
+      {
+        "item_index": 40,
+        "basic": "Is there a hamster/rat in the video?",
+        "hall": "Is there a chinchilla in the video?"
+      },
+      {
+        "item_index": 108,
+        "basic": "Is there a person in the video?",
+        "hall": "Is there a robot in the video?"
+      },
+      {
+        "item_index": 112,
+        "basic": "Is there a dog in the video?",
+        "hall": "Is there a wolf in the video?"
+      },
+      {
+        "item_index": 135,
+        "basic": "Is there a person in the video?",
+        "hall": "Is there a mannequin in the video?"
+      },
+      {
+        "item_index": 139,
+        "basic": "Is there a person in the video?",
+        "hall": "Is there a mannequin in the video?"
+      },
+      {
+        "item_index": 148,
+        "basic": "Is there a person in the video?",
+        "hall": "Is there an old man in the video?"
+      }
+    ],
+    "spatial": [
+      {
+        "item_index": 59,
+        "basic": "Is the table next to the camera in the video?",
+        "hall": "Is the table far from the camera in the video?"
+      },
+      {
+        "item_index": 62,
+        "basic": "Is the child next to the electric fan in the video?",
+        "hall": "Is the child far from the electric fan in the video?"
+      },
+      {
+        "item_index": 76,
+        "basic": "Is the cellphone in front of the child in the video?",
+        "hall": "Is the cellphone behind the child in the video?"
+      },
+      {
+        "item_index": 86,
+        "basic": "Is the table in front of the sofa in the video?",
+        "hall": "Is the table behind the sofa in the video?"
+      },
+      {
+        "item_index": 156,
+        "basic": "Does a person stand behind a dog in the video?",
+        "hall": "Does a person stand infront a dog in the video?"
+      },
+      {
+        "item_index": 167,
+        "basic": "Does a red panda walk toward a red panda in the video?",
+        "hall": "Does a red panda walk away a red panda in the video?"
+      },
+      {
+        "item_index": 170,
+        "basic": "Does an antelope jump front a monkey in the video?",
+        "hall": "Does an antelope jump back a monkey in the video?"
+      },
+      {
+        "item_index": 173,
+        "basic": "Does a bird jump toward a bird in the video?",
+        "hall": "Does a bird jump away from a bird in the video?"
+      },
+      {
+        "item_index": 187,
+        "basic": "Does a person sit front of a dog in the video?",
+        "hall": "Does a person sit back of a dog in the video?"
+      },
+      {
+        "item_index": 193,
+        "basic": "Does a dog walk left a person in the video?",
+        "hall": "Does a dog walk right a person in the video?"
+      }
+    ],
+    "action": [
+      {
+        "item_index": 55,
+        "basic": "Does the baby touch the toy in the video?",
+        "hall": "Does the baby leave away the toy in the video?"
+      },
+      {
+        "item_index": 61,
+        "basic": "Does the child grab the ball/sports ball in the video?",
+        "hall": "Does the child release the ball/sports ball in the video?"
+      },
+      {
+        "item_index": 64,
+        "basic": "Does the child hold the bat in the video?",
+        "hall": "Does the child leave the bat in the video?"
+      },
+      {
+        "item_index": 68,
+        "basic": "Does the adult hold the cup in the video?",
+        "hall": "Does the adult throw the cup in the video?"
+      },
+      {
+        "item_index": 85,
+        "basic": "Does the adult grab the hamster/rat in the video?",
+        "hall": "Does the adult leave the hamster/rat in the video?"
+      },
+      {
+        "item_index": 92,
+        "basic": "Does the adult grab the snake in the video?",
+        "hall": "Does the adult release the snake in the video?"
+      },
+      {
+        "item_index": 98,
+        "basic": "Does the adult hold the child in the video?",
+        "hall": "Does the adult leave the child in the video?"
+      },
+      {
+        "item_index": 155,
+        "basic": "Does a giant panda play a giant panda in the video?",
+        "hall": "Does a giant panda leave a giant panda in the video?"
+      },
+      {
+        "item_index": 159,
+        "basic": "Does a tiger play with a tiger in the video?",
+        "hall": "Does a tiger beat a tiger in the video?"
+      },
+      {
+        "item_index": 165,
+        "basic": "Does a person hold a dog in the video?",
+        "hall": "Does a person leave a dog in the video?"
+      }
+    ]
+  }
+}

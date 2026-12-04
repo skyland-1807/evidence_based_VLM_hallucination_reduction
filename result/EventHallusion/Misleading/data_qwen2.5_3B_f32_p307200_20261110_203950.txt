@@ -1,0 +1,16 @@
+EventHallusion binary baseline
+split: misleading
+model: Qwen2.5-VL-3B-Instruct
+frames: 32
+max_pixels: 307200
+time: 2026-11-10 20:39:50
+questions: 102
+
+Scoring follows eval_binary.py: the reply must start with yes or no.
+Rates use the number of questions as the denominator.
+
+accuracy: 82/102 (0.8039)
+wrong: 20/102 (0.1961)
+unparsed: 0/102 (0.0000)
+predicted yes: 20/102 (0.1961)
+predicted no: 82/102 (0.8039)
